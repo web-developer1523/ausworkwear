@@ -1819,7 +1819,7 @@ theme.recentlyViewed = {
         var qty = evt.detail[1];
         var el = evt.detail[2];
   
-        if (!key || !qty) {
+        if (!key || qty == null || qty < 0) {
           return;
         }
   
@@ -3047,7 +3047,10 @@ theme.recentlyViewed = {
       this.plus = el.querySelector(selectors.plus);
       this.minus = el.querySelector(selectors.minus);
       this.input = el.querySelector(selectors.input);
-      this.minValue = this.input.getAttribute('min') || 1;
+      this.minValue = parseInt(this.input.getAttribute('min') || 1, 10);
+      this.stepValue = parseInt(this.input.getAttribute('data-step') || 1, 10);
+      var packMin = parseInt(this.input.getAttribute('data-min-qty'), 10);
+      this.packMinQty = isNaN(packMin) ? this.minValue : packMin;
   
       var defaults = {
         namespace: null,
@@ -3064,12 +3067,12 @@ theme.recentlyViewed = {
       init: function() {
         this.plus.addEventListener('click', function() {
           var qty = this._getQty();
-          this._change(qty + 1);
+          this._change(qty + this.stepValue);
         }.bind(this));
-  
+
         this.minus.addEventListener('click', function() {
           var qty = this._getQty();
-          this._change(qty - 1);
+          this._change(qty - this.stepValue);
         }.bind(this));
   
         this.input.addEventListener('change', function(evt) {
@@ -3089,10 +3092,25 @@ theme.recentlyViewed = {
       },
   
       _change: function(qty) {
-        if (qty <= this.minValue) {
+        if (qty === 0 && this.options.isCart) {
+          this.input.value = 0;
+          document.dispatchEvent(new CustomEvent('cart:quantity' + this.options.namespace, {
+            detail: [this.options.key, 0, this.wrapper]
+          }));
+          return;
+        }
+
+        if (qty < this.minValue) {
           qty = this.minValue;
         }
-  
+
+        if (this.stepValue > 1 && qty > 0) {
+          qty = Math.round(qty / this.stepValue) * this.stepValue;
+          if (qty === 0 || qty < this.packMinQty) {
+            qty = this.packMinQty;
+          }
+        }
+
         this.input.value = qty;
   
         if (this.options.isCart) {

@@ -1,8 +1,14 @@
+{%- liquid
+  unless step
+    assign step = 1
+  endunless
+-%}
 <div class="js-qty__wrapper">
   <input type="text" id="Quantity-{{ id }}"
     class="js-qty__num"
     value="{{ qty }}"
     min="{{ min }}"
+    data-step="{{ step }}"
     aria-label="quantity"
     pattern="[0-9]*"
     form="{{ form_id }}"

@@ -32,7 +32,14 @@
   assign product_img_structure = product.featured_media | img_url: '1x1' | replace: '_1x1.', '_{width}x.'
 -%}
 
+{%- capture bulk_handles_raw -%}{%- render 'bulk-quantity-handles' -%}{%- endcapture -%}
 {%- liquid
+  assign bulk_quantity_handles = bulk_handles_raw | strip | split: ','
+  assign is_bulk_quantity_product = false
+  if bulk_quantity_handles contains product.handle
+    assign is_bulk_quantity_product = true
+  endif
+
   assign connect_to_sizechart = false
 
   for block in section.blocks
@@ -350,7 +357,11 @@
                       <div class="product__quantity">
                         {% assign qty_id = section_id | append: product.id %}
                         <label for="Quantity-{{ qty_id }}">{{ 'products.product.quantity' | t }}</label>
-                        {%- render 'quantity-input', form_id: form_id, id: qty_id, qty: 1, min: 12 -%}
+                        {%- if is_bulk_quantity_product -%}
+                          {%- render 'quantity-input', form_id: form_id, id: qty_id, qty: 12, min: 12, step: 12 -%}
+                        {%- else -%}
+                          {%- render 'quantity-input', form_id: form_id, id: qty_id, qty: 1, min: 1, step: 1 -%}
+                        {%- endif -%}
                       </div>
                     </div>
                   {%- when 'size_chart' -%}
