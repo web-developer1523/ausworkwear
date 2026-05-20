@@ -1,0 +1,551 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "slideshow_w4cNLX": {
+      "type": "slideshow",
+      "blocks": {
+        "image_eiE73f": {
+          "type": "image",
+          "settings": {
+            "top_subheading": "",
+            "title": "B2B Ordering Platform",
+            "title_size": 60,
+            "subheading": "",
+            "link": "",
+            "link_text": "",
+            "link_2": "",
+            "link_text_2": "",
+            "color_accent": "rgba(0,0,0,0)",
+            "text_align": "vertical-center horizontal-center",
+            "image": "shopify://shop_images/Ausworkwear_Safety.jpg",
+            "parallax_direction": "top",
+            "overlay_opacity": 0
+          }
+        }
+      },
+      "block_order": [
+        "image_eiE73f"
+      ],
+      "disabled": true,
+      "custom_css": [],
+      "settings": {
+        "section_height": "450px",
+        "mobile_height": "250px",
+        "parallax": true,
+        "style": "bars",
+        "autoplay": false,
+        "autoplay_speed": 5,
+        "lazyload_images": true
+      }
+    },
+    "text_and_image_fDVxwp": {
+      "type": "text-and-image",
+      "custom_css": [],
+      "settings": {
+        "image": "shopify://shop_images/Uniform-PPE-Management-System.png",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Uniform PPE Management System",
+        "text": "<p>At Ausworkwear & Safety, we understand the complexities of managing corporate uniforms and PPE. Our Uniform PPE Management System (UPMS) is designed to simplify and streamline the entire process, offering a comprehensive solution tailored to meet the unique needs of your organisation.</p><p>With custom branding options, flexible allocations, and an easy-to-use interface, our UPMS empowers you to manage uniforms and PPE efficiently and effectively. Whether it's allocating products based on staff roles, setting quantity or price limits, or providing flexible delivery options, our system is built to adapt to your specific requirements.</p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "66",
+        "layout": "left",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true,
+        "lazyload_images": true
+      }
+    },
+    "rich_text_HxxXJb": {
+      "type": "rich-text",
+      "blocks": {
+        "text_QJVPxq": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<h3><em>Simplify processes, ensure brand consistency, and provide flexibility and control to meet your unique needs.</em></h3>"
+          }
+        }
+      },
+      "block_order": [
+        "text_QJVPxq"
+      ],
+      "custom_css": [
+        "{background-color: #ec2128; padding: 40px 0;}",
+        "h3 {color: #ffffff;}"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    },
+    "slideshow_mknYXF": {
+      "type": "slideshow",
+      "blocks": {
+        "image_mwPfhy": {
+          "type": "image",
+          "settings": {
+            "top_subheading": "",
+            "title": "Uniform & PPE Management",
+            "title_size": 60,
+            "subheading": "MADE EASY - ANYTIME, ANYWHERE.",
+            "link": "",
+            "link_text": "",
+            "link_2": "",
+            "link_text_2": "",
+            "color_accent": "rgba(0,0,0,0)",
+            "text_align": "vertical-center horizontal-center",
+            "image": "shopify://shop_images/Uniform-Management-System-Mobile.jpg",
+            "parallax_direction": "top",
+            "overlay_opacity": 10
+          }
+        }
+      },
+      "block_order": [
+        "image_mwPfhy"
+      ],
+      "custom_css": [
+        "{margin-top: -80px;}"
+      ],
+      "settings": {
+        "section_height": "650px",
+        "mobile_height": "auto",
+        "parallax": true,
+        "style": "bars",
+        "autoplay": false,
+        "autoplay_speed": 5,
+        "lazyload_images": true
+      }
+    },
+    "rich_text_re4LRX": {
+      "type": "rich-text",
+      "blocks": {
+        "text_nJnyBe": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<h3>Apply for a Trade Credit Account</h3><p><strong>Need uniforms or workwear for your team on an ongoing basis? We offer trade credit accounts to approved businesses, making it easier to manage bulk orders and streamline your purchasing.</strong></p><p> <a href=\"https://bundarapark.applyeasy.com.au/credit/introduction\">Apply for a Credit Account Here</a></p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_nJnyBe"
+      ],
+      "custom_css": [
+        "{background-color: #ec2128; padding: 40px 0;}",
+        "h3 {color: #ffffff;}"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    },
+    "advanced_content_83tXGm": {
+      "type": "advanced-content",
+      "blocks": {
+        "image_BXmGze": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Uniform-Management-System-Mobile.jpg",
+            "link": "",
+            "width": "100%",
+            "alignment": "center"
+          }
+        }
+      },
+      "block_order": [
+        "image_BXmGze"
+      ],
+      "disabled": true,
+      "custom_css": [
+        "{margin-top: -80px; margin-bottom: 0px;}"
+      ],
+      "settings": {
+        "custom-class": "",
+        "full_width": true,
+        "space_around": false,
+        "lazyload_images": true
+      }
+    },
+    "rich_text_NbLqTF": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_MWhtYY": {
+          "type": "heading",
+          "settings": {
+            "title": "Role-Based Access"
+          }
+        }
+      },
+      "block_order": [
+        "heading_MWhtYY"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    },
+    "text_columns_kUGTCc": {
+      "type": "text-columns",
+      "blocks": {
+        "text_block_CagkBC": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": false,
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "Managers",
+            "text": "<p>Our Uniform PPE Management System empowers managers to streamline uniform and PPE management for their teams with ease and efficiency. While their primary role is to assist staff members who may be unable to order products for themselves, managers have access to a variety of tools designed to simplify the uniform and PPE ordering process across multiple branches.</p><p>Managers can place orders on behalf of staff members in any branch they oversee, ensuring timely delivery of essential workwear and PPE. With the ability to manage multiple branches, they can oversee uniform needs across different locations seamlessly.</p><p>In addition to placing orders, managers have the authority to approve or deny employee requests, manage employee accounts by adding or deactivating users, and adjust allocations or allowances when required. This level of control ensures that every team member is equipped with the appropriate gear, while also maintaining flexibility for the unique needs of each branch.</p>",
+            "button_label": "",
+            "button_link": "",
+            "map": "",
+            "show-map": false
+          }
+        },
+        "text_block_eaLF8i": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": false,
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "Employees",
+            "text": "<p>Employees are assigned specific roles within the Uniform PPE Management System, which define the products they can access and the allowances or allocations they receive. These role-based assignments ensure that each employee can only order the workwear and gear relevant to their job requirements.</p><p>All employees within the same role have access to the same product range and allowances, ensuring consistency across teams and locations. Should employees wish to purchase additional items beyond their set allocation or allowance, they have the flexibility to do so using their own credit card.</p><p>Employees also have the ability to update their own personal details within the system, ensuring accuracy and convenience. The Uniform PPE Management System is designed for flexibility and accessibility, allowing employees to place orders and manage their accounts from a PC, smartphone, or tablet—anytime, anywhere.</p>",
+            "button_label": "",
+            "button_link": "",
+            "map": "",
+            "show-map": false
+          }
+        }
+      },
+      "block_order": [
+        "text_block_CagkBC",
+        "text_block_eaLF8i"
+      ],
+      "custom_css": [
+        "{padding: 0 40px;}"
+      ],
+      "settings": {
+        "custom-class": "",
+        "title": "",
+        "align_text": "left",
+        "divider": false
+      }
+    },
+    "text_columns_w4hU83": {
+      "type": "text-columns",
+      "blocks": {
+        "text_block_BUF6nT": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/Centralised-Control.png",
+            "image_mask": "rounded",
+            "image_width": 150,
+            "title": "Centralised Control",
+            "text": "<p>Managers can limit an employee's product offering to specific items based on their role, job description, or work location. Custom approval processes can also be implemented for added control.</p>",
+            "button_label": "",
+            "button_link": "",
+            "map": "",
+            "show-map": false
+          }
+        },
+        "text_block_9D4Akq": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/Budget-Options.png",
+            "image_mask": "rounded",
+            "image_width": 150,
+            "title": "Budget Options",
+            "text": "<p>Streamline uniform distribution by assigning specific products based on staff roles. Set precise quantities for product allocations to manage resources effectively, or allocate products within predefined price limits for budget control.</p>",
+            "button_label": "",
+            "button_link": "",
+            "map": "",
+            "show-map": false
+          }
+        },
+        "text_block_FnfnGe": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/Self-Ordering.png",
+            "image_mask": "rounded",
+            "image_width": 150,
+            "title": "Self-Ordering",
+            "text": "<p>Employees can easily place their own uniform and PPE orders through their personalised access, including custom enhancement options such as their name or company logo.</p>",
+            "button_label": "",
+            "button_link": "",
+            "map": "",
+            "show-map": false
+          }
+        },
+        "text_block_cmwEy8": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/Self-Managing.png",
+            "image_mask": "rounded",
+            "image_width": 150,
+            "title": "Self-Management",
+            "text": "<p>Employees can view their order history and track their remaining uniform allowance or allocation limits in real-time.</p>",
+            "button_label": "",
+            "button_link": "",
+            "map": "",
+            "show-map": false
+          }
+        },
+        "text_block_qmhkkG": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/Bulk-Ordering.png",
+            "image_mask": "rounded",
+            "image_width": 150,
+            "title": "Bulk Ordering",
+            "text": "<p>Simplify large orders with a bulk ordering interface that allows managers to place orders for multiple employees. Each order can be packaged individually for each employee, ensuring easy distribution upon arrival.</p>",
+            "button_label": "",
+            "button_link": "",
+            "map": "",
+            "show-map": false
+          }
+        },
+        "text_block_3Fhan7": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/Reporting.png",
+            "image_mask": "rounded",
+            "image_width": 150,
+            "title": "Reporting",
+            "text": "<p>Leverage custom period reporting by role, branch, and other criteria to gain insights. Effortlessly track employee consumption data, as well as monitor remaining allowances or allocations.</p>",
+            "button_label": "",
+            "button_link": "",
+            "map": "",
+            "show-map": false
+          }
+        },
+        "text_block_ihiTgP": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/Custom-Branding.png",
+            "image_mask": "rounded",
+            "image_width": 150,
+            "title": "Custom Branding",
+            "text": "<p>We customise the UPMS with your branding to strengthen your corporate identity, ensuring that only pre-approved products and enhancements are displayed.</p>",
+            "button_label": "",
+            "button_link": "",
+            "map": "",
+            "show-map": false
+          }
+        },
+        "text_block_VdAC7V": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/Enhancements.png",
+            "image_mask": "rounded",
+            "image_width": 150,
+            "title": "Enhancements",
+            "text": "<p>We include your personalise Embroidery & Heat Seal information to eliminate any doubt about what is included, and how much it will cost.</p>",
+            "button_label": "",
+            "button_link": "",
+            "map": "",
+            "show-map": false
+          }
+        },
+        "text_block_kwRKAk": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/Support.png",
+            "image_mask": "rounded",
+            "image_width": 150,
+            "title": "Support",
+            "text": "<p>We have a dedicated support team ready to assist you every step of the way from planning, onboarding and maintenance.</p>",
+            "button_label": "",
+            "button_link": "",
+            "map": "",
+            "show-map": false
+          }
+        }
+      },
+      "block_order": [
+        "text_block_BUF6nT",
+        "text_block_9D4Akq",
+        "text_block_FnfnGe",
+        "text_block_cmwEy8",
+        "text_block_qmhkkG",
+        "text_block_3Fhan7",
+        "text_block_ihiTgP",
+        "text_block_VdAC7V",
+        "text_block_kwRKAk"
+      ],
+      "custom_css": [
+        "{background-color: #f9f9f9; padding: 60px 0;}"
+      ],
+      "settings": {
+        "custom-class": "",
+        "title": "Features",
+        "align_text": "center",
+        "divider": false
+      }
+    },
+    "faq_kr9MAX": {
+      "type": "faq",
+      "blocks": {
+        "question_YGiVxU": {
+          "type": "question",
+          "settings": {
+            "title": "<h3>Custom Branding</h3>",
+            "text": "<ul><li><strong>Add Your Own Branding</strong>:<br/>We personalise the system with your own branding to enhance corporate identity.</li></ul>"
+          }
+        },
+        "question_K6mUjf": {
+          "type": "question",
+          "settings": {
+            "title": "<h3>Staff Allocations</h3>",
+            "text": "<ul><li><strong>Allocate Products to Staff via Roles</strong>:<br/>Streamline uniform distribution by assigning specific products based on staff roles.<br/></li><li><strong>Quantity Allocation Options</strong>:<br/>Set precise quantities for product allocations to manage resources effectively.<br/></li><li><strong>Price Allocation Options</strong>:<br/>Allocate products within predefined price limits for budget control.</li></ul>"
+          }
+        },
+        "question_MFGfkj": {
+          "type": "question",
+          "settings": {
+            "title": "<h3>Bulk Ordering Interface</h3>",
+            "text": "<ul><li><strong>No Allocation Limits</strong>:<br/>Simplify large orders with a bulk ordering interface, ideal for contracts without allocation limits.</li></ul>"
+          }
+        },
+        "question_jEBdXH": {
+          "type": "question",
+          "settings": {
+            "title": "<h3>User-Friendly Interface</h3>",
+            "text": "<ul><li><strong>Easy to Use UI</strong>:<br/>An intuitive design ensures a smooth user experience for all clients.<br/></li><li><strong>Mobile Friendly</strong>:<br/>Access the system effortlessly from any device, including smartphones and tablets.</li></ul>"
+          }
+        },
+        "question_TFfdKV": {
+          "type": "question",
+          "settings": {
+            "title": "<h3>Order Flexibility</h3>",
+            "text": "<ul><li><strong>Managers Order for Staff</strong>:<br/>Empower managers to order products on behalf of their team members.<br/></li><li><strong>Staff Order for Themselves</strong>:<br/>Allow staff to fulfil their own allocations independently.</li></ul>"
+          }
+        },
+        "question_bwUVzU": {
+          "type": "question",
+          "settings": {
+            "title": "<h3>Delivery Options</h3>",
+            "text": "<ul><li><strong>Flexible Delivery Options</strong>:<br/>Choose which branch to deliver orders to for convenience.</li></ul>"
+          }
+        },
+        "question_UKKMPg": {
+          "type": "question",
+          "settings": {
+            "title": "<h3>Price & Embroidery Options</h3>",
+            "text": "<ul><li><strong>Contract Pricing</strong>:<br/>Pre-approved contract pricing will be loaded into the portal to ensure continuity throughout your organisation across all branches and departments.<br/></li><li><strong>Embroidery Services</strong>:<br/>Embroidery options can be included to provide a fully customised experience.</li></ul>"
+          }
+        },
+        "question_eeQGNx": {
+          "type": "question",
+          "settings": {
+            "title": "<h3>Approval Process</h3>",
+            "text": "<ul><li><strong>Optional Approval Process</strong>:<br/>Implement an approval process for orders to ensure compliance and control.</li></ul>"
+          }
+        }
+      },
+      "block_order": [
+        "question_YGiVxU",
+        "question_K6mUjf",
+        "question_MFGfkj",
+        "question_jEBdXH",
+        "question_TFfdKV",
+        "question_bwUVzU",
+        "question_UKKMPg",
+        "question_eeQGNx"
+      ],
+      "disabled": true,
+      "custom_css": [
+        "h3 {font-size: 16px; margin-top: 10px; margin-bottom: 10px; margin-left: 10px; margin-right: 10px;}",
+        " {background-color: #f9f9f9; padding: 60px 0;}"
+      ],
+      "settings": {
+        "title": "Features & Benefits"
+      }
+    },
+    "rich_text_k7NbzU": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_96kRMt": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "title": "Rich text"
+          }
+        },
+        "text_gyBcBb": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>Enhance your uniform management experience with Ausworkwear & Safety's Uniform Management System. Simplify processes, ensure brand consistency, and provide flexibility and control to meet your unique needs. Contact us today to learn more!</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_96kRMt",
+        "text_gyBcBb"
+      ],
+      "disabled": true,
+      "custom_css": [
+        "{background-color: #f9f9f9; padding: 40px 0;}"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    },
+    "form": {
+      "type": "contact-form",
+      "custom_css": [],
+      "settings": {
+        "title": "Request a Demo",
+        "text": "<p>To learn more about our Uniform PPE Management System and how it can streamline your branding needs,<br/>please complete the form below. Our specialist team will contact you shortly.</p>",
+        "show_phone": true,
+        "narrow_column": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "slideshow_w4cNLX",
+    "text_and_image_fDVxwp",
+    "rich_text_HxxXJb",
+    "slideshow_mknYXF",
+    "rich_text_re4LRX",
+    "advanced_content_83tXGm",
+    "rich_text_NbLqTF",
+    "text_columns_kUGTCc",
+    "text_columns_w4hU83",
+    "faq_kr9MAX",
+    "rich_text_k7NbzU",
+    "form"
+  ]
+}

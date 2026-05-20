@@ -1,0 +1,789 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "slideshow": {
+      "type": "slideshow",
+      "blocks": {
+        "slideshow-0": {
+          "type": "image",
+          "settings": {
+            "top_subheading": "",
+            "title": "",
+            "title_size": 65,
+            "subheading": "",
+            "link": "shopify://collections/all",
+            "link_text": "Shop Mens",
+            "link_2": "shopify://collections/all",
+            "link_text_2": "Shop Womens",
+            "color_accent": "#f6cf0d",
+            "text_align": "vertical-bottom horizontal-center",
+            "image": "shopify://shop_images/BANNER_1280_x_720_mm_2048_x_640_mm_3.png",
+            "image_mobile": "shopify://shop_images/BANNER_1280_x_720_mm_2048_x_640_mm.png",
+            "parallax_direction": "top",
+            "overlay_opacity": 0
+          }
+        },
+        "slideshow-1": {
+          "type": "image",
+          "settings": {
+            "top_subheading": "",
+            "title": "",
+            "title_size": 80,
+            "subheading": "",
+            "link": "shopify://collections/all",
+            "link_text": "Shop Mens",
+            "link_2": "shopify://collections/all",
+            "link_text_2": "Shop Womens",
+            "color_accent": "#f1cb0e",
+            "text_align": "vertical-bottom horizontal-center",
+            "image": "shopify://shop_images/BANNER_1280_x_720_mm_2048_x_640_mm_1200_x_600_mm.png",
+            "parallax_direction": "top",
+            "overlay_opacity": 0
+          }
+        },
+        "image_AqRUdn": {
+          "type": "image",
+          "settings": {
+            "top_subheading": "",
+            "title": "",
+            "title_size": 80,
+            "subheading": "",
+            "link": "",
+            "link_text": "",
+            "link_2": "",
+            "link_text_2": "",
+            "color_accent": "rgba(0,0,0,0)",
+            "text_align": "vertical-center horizontal-center",
+            "image": "shopify://shop_images/XDMG-UP1T-TAPE.jpg",
+            "parallax_direction": "top",
+            "overlay_opacity": 0
+          }
+        }
+      },
+      "block_order": [
+        "slideshow-0",
+        "slideshow-1",
+        "image_AqRUdn"
+      ],
+      "disabled": true,
+      "settings": {
+        "custom-class": "",
+        "section_height": "550px",
+        "mobile_height": "300px",
+        "parallax": false,
+        "style": "dots",
+        "autoplay": true,
+        "autoplay_speed": 5,
+        "lazyload_images": true
+      }
+    },
+    "banner_slider_w9GtRh": {
+      "type": "banner-slider",
+      "blocks": {
+        "slide_HAmnww": {
+          "type": "slide",
+          "settings": {
+            "background_image": "shopify://shop_images/Aussie_s_New_Worwear_Desitination_1.png",
+            "heading": "",
+            "desc": "",
+            "button1_text": "Shop Now",
+            "button1_link": "",
+            "button2_text": "",
+            "button2_link": ""
+          }
+        },
+        "slide_WAcPfz": {
+          "type": "slide",
+          "settings": {
+            "background_image": "shopify://shop_images/WINTER_Banner_Landscape_2.png",
+            "heading": "",
+            "desc": "",
+            "button1_text": "",
+            "button1_link": "https://www.ausworkwear.com.au/collections/jackets",
+            "button2_text": "",
+            "button2_link": ""
+          }
+        },
+        "slide_nNh4rC": {
+          "type": "slide",
+          "settings": {
+            "background_image": "shopify://shop_images/Red_White_and_Black_Modern_Fashion_Course_Email_Newsletter_1902_x_720_px_Facebook_Cover_6.png",
+            "heading": "",
+            "desc": "",
+            "button1_text": "",
+            "button1_link": "https://www.ausworkwear.com.au/products/fxd-wb-7-evo-1-next-gen-workboot?_pos=1&_sid=c71386fe2&_ss=r",
+            "button2_text": "SHOP NOW",
+            "button2_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "slide_HAmnww",
+        "slide_WAcPfz",
+        "slide_nNh4rC"
+      ],
+      "custom_css": [],
+      "name": "Banner slider",
+      "settings": {}
+    },
+    "featured_collection_gnDrQQ": {
+      "type": "featured-collection",
+      "settings": {
+        "title": "New Products",
+        "home_featured_products": "new-products",
+        "per_row": 3,
+        "rows": 1,
+        "mobile_scrollable": true,
+        "view_all": true,
+        "divider": false
+      }
+    },
+    "advanced_content_QNykyK": {
+      "type": "advanced-content",
+      "blocks": {
+        "image_KiUQfT": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/shop-pay-banner-1.png",
+            "link": "https://shop.app/shop-pay",
+            "width": "33%",
+            "alignment": "center"
+          }
+        },
+        "image_AJKff4": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/afterpay-banner-1.png",
+            "link": "shopify://pages/afterpay-pay-it-in-4-interest-free",
+            "width": "33%",
+            "alignment": "center"
+          }
+        },
+        "image_zAmU68": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/zip-banner-1.png",
+            "link": "shopify://pages/zip",
+            "width": "33%",
+            "alignment": "center"
+          }
+        }
+      },
+      "block_order": [
+        "image_KiUQfT",
+        "image_AJKff4",
+        "image_zAmU68"
+      ],
+      "disabled": true,
+      "settings": {
+        "custom-class": "cst-content-img",
+        "full_width": false,
+        "space_around": true,
+        "lazyload_images": true
+      }
+    },
+    "logo_list_traiyg": {
+      "type": "logo-list",
+      "blocks": {
+        "logo_image_VKQFft": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/Anthem.png",
+            "link": "shopify://collections/anthem"
+          }
+        },
+        "logo_image_tjhLNk": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/Biz-Collection.jpg",
+            "link": "shopify://collections/biz-collection"
+          }
+        },
+        "logo_image_mYfgbf": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/Blundstone.jpg",
+            "link": "shopify://collections/blundstone"
+          }
+        },
+        "logo_image_kRiLM7": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/City-Collection.jpg",
+            "link": "shopify://collections/city-collection"
+          }
+        },
+        "logo_image_UUUMxt": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/FXD.jpg",
+            "link": "shopify://collections/fxd"
+          }
+        },
+        "logo_image_GUkt7F": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/Hard-Yakka.jpg",
+            "link": "shopify://collections/hard-yakka"
+          }
+        },
+        "logo_image_9jmWDH": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/KingGee.jpg",
+            "link": "shopify://collections/kinggee"
+          }
+        },
+        "logo_image_qCKkBg": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/Magnum.jpg",
+            "link": "shopify://collections/magnum"
+          }
+        },
+        "logo_image_p3fBRw": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/Mongrel.png",
+            "link": "shopify://collections/mongrel"
+          }
+        },
+        "logo_image_MGDD9V": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/NNT.jpg",
+            "link": "shopify://collections/nnt"
+          }
+        },
+        "logo_image_cwntgf": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/NXP.WRK.jpg",
+            "link": "shopify://collections/nxp-wrk"
+          }
+        },
+        "logo_image_LXpFd4": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/Oliver.jpg",
+            "link": "shopify://collections/oliver"
+          }
+        },
+        "logo_image_xxxc3j": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/Steel-Blue.jpg",
+            "link": "shopify://collections/steel-blue"
+          }
+        },
+        "logo_image_Ahci7r": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/Syzmik.jpg",
+            "link": "shopify://collections/syzmik"
+          }
+        },
+        "logo_image_nGxz6z": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/xdmg-workwear-logo.jpg",
+            "link": "shopify://collections/x-dmg"
+          }
+        },
+        "logo_image_xPDhV3": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/Zadie.jpg",
+            "link": "shopify://collections/zadie"
+          }
+        }
+      },
+      "block_order": [
+        "logo_image_VKQFft",
+        "logo_image_tjhLNk",
+        "logo_image_mYfgbf",
+        "logo_image_kRiLM7",
+        "logo_image_UUUMxt",
+        "logo_image_GUkt7F",
+        "logo_image_9jmWDH",
+        "logo_image_qCKkBg",
+        "logo_image_p3fBRw",
+        "logo_image_MGDD9V",
+        "logo_image_cwntgf",
+        "logo_image_LXpFd4",
+        "logo_image_xxxc3j",
+        "logo_image_Ahci7r",
+        "logo_image_nGxz6z",
+        "logo_image_xPDhV3"
+      ],
+      "custom_css": [],
+      "settings": {
+        "title": "Shop by Brand",
+        "logo_opacity": 100,
+        "divider": false
+      }
+    },
+    "rich_text_WHEX7G": {
+      "type": "rich-text",
+      "blocks": {
+        "button_7xREKq": {
+          "type": "button",
+          "settings": {
+            "link": "shopify://pages/our-brands",
+            "link_text": "Explore All Brands",
+            "link1": "",
+            "link_text1": "Button"
+          }
+        }
+      },
+      "block_order": [
+        "button_7xREKq"
+      ],
+      "settings": {
+        "custom-class": "",
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    },
+    "promo_grid_T7V4bj": {
+      "type": "promo-grid",
+      "blocks": {
+        "advanced_3cRwdU": {
+          "type": "advanced",
+          "settings": {
+            "subheading": "",
+            "heading": "",
+            "textarea": "",
+            "cta_text1": "Men's Collection",
+            "cta_link1": "shopify://collections/mens",
+            "cta_text2": "",
+            "cta_link2": "",
+            "image": "shopify://shop_images/Mens-Collection.jpg",
+            "video_url": "",
+            "width": "50",
+            "height": 500,
+            "text_size": 100,
+            "text_align": "vertical-center horizontal-center",
+            "color_accent": "rgba(0,0,0,0)",
+            "boxed": false,
+            "framed": false
+          }
+        },
+        "advanced_JXiPP3": {
+          "type": "advanced",
+          "settings": {
+            "subheading": "",
+            "heading": "",
+            "textarea": "",
+            "cta_text1": "Women's Collection",
+            "cta_link1": "shopify://collections/womens",
+            "cta_text2": "",
+            "cta_link2": "",
+            "image": "shopify://shop_images/Womens-Collection-1.jpg",
+            "video_url": "",
+            "width": "50",
+            "height": 500,
+            "text_size": 100,
+            "text_align": "vertical-center horizontal-center",
+            "color_accent": "rgba(0,0,0,0)",
+            "boxed": false,
+            "framed": false
+          }
+        },
+        "advanced_cDRrim": {
+          "type": "advanced",
+          "settings": {
+            "subheading": "",
+            "heading": "",
+            "textarea": "",
+            "cta_text1": "High Visibility",
+            "cta_link1": "shopify://collections/high-visibility-workwear",
+            "cta_text2": "",
+            "cta_link2": "",
+            "image": "shopify://shop_images/IMG_DB51A529DE29-1.jpg",
+            "video_url": "",
+            "width": "50",
+            "height": 500,
+            "text_size": 100,
+            "text_align": "vertical-center horizontal-center",
+            "color_accent": "rgba(0,0,0,0)",
+            "boxed": false,
+            "framed": false
+          }
+        },
+        "advanced_gdRN3B": {
+          "type": "advanced",
+          "settings": {
+            "subheading": "",
+            "heading": "",
+            "textarea": "",
+            "cta_text1": "Boots",
+            "cta_link1": "shopify://collections/work-boots-safety-shoes",
+            "cta_text2": "",
+            "cta_link2": "",
+            "image": "shopify://shop_images/IMG_13E00B7D9FB3-1.jpg",
+            "video_url": "",
+            "width": "50",
+            "height": 500,
+            "text_size": 120,
+            "text_align": "vertical-center horizontal-center",
+            "color_accent": "rgba(0,0,0,0)",
+            "boxed": false,
+            "framed": false
+          }
+        }
+      },
+      "block_order": [
+        "advanced_3cRwdU",
+        "advanced_JXiPP3",
+        "advanced_cDRrim",
+        "advanced_gdRN3B"
+      ],
+      "custom_css": [
+        "{margin-bottom: 60px;}"
+      ],
+      "settings": {
+        "full_width": false,
+        "gutter_size": 20,
+        "space_above": false,
+        "space_below": false,
+        "lazyload_images": true
+      }
+    },
+    "advanced_content_xh8RfV": {
+      "type": "advanced-content",
+      "blocks": {
+        "image_9GHwV7": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Uniform-PPE-Management-System-Banner-Red2.jpg",
+            "link": "shopify://pages/uniform-ppe-management-system",
+            "width": "100%",
+            "alignment": "center"
+          }
+        }
+      },
+      "block_order": [
+        "image_9GHwV7"
+      ],
+      "settings": {
+        "custom-class": "",
+        "full_width": true,
+        "space_around": false,
+        "lazyload_images": true
+      }
+    },
+    "featured-collections": {
+      "type": "featured-collections",
+      "blocks": {
+        "featured-collections-1": {
+          "type": "collection",
+          "settings": {
+            "collection": "flame-resistant",
+            "title": "Flame Resistant",
+            "focal_point": "center center"
+          }
+        },
+        "featured-collections-0": {
+          "type": "collection",
+          "settings": {
+            "collection": "healthcare",
+            "title": "Healthcare",
+            "focal_point": "center center"
+          }
+        },
+        "collection_TwbPyY": {
+          "type": "collection",
+          "settings": {
+            "collection": "high-visibility",
+            "title": "High Visibility",
+            "focal_point": "center center"
+          }
+        },
+        "featured-collections-3": {
+          "type": "collection",
+          "settings": {
+            "collection": "corporate",
+            "title": "",
+            "focal_point": "center center"
+          }
+        },
+        "collection_J4UxTL": {
+          "type": "collection",
+          "settings": {
+            "collection": "hospitality",
+            "title": "Hospitality",
+            "focal_point": "center center"
+          }
+        },
+        "featured-collections-2": {
+          "type": "collection",
+          "settings": {
+            "collection": "tradie",
+            "title": "Tradie",
+            "focal_point": "center center"
+          }
+        }
+      },
+      "block_order": [
+        "featured-collections-1",
+        "featured-collections-0",
+        "collection_TwbPyY",
+        "featured-collections-3",
+        "collection_J4UxTL",
+        "featured-collections-2"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "Shop by Industry",
+        "divider": false,
+        "per_row": 3,
+        "enable_gutter": true
+      }
+    },
+    "text_and_image_nWC9Nf": {
+      "type": "text-and-image",
+      "settings": {
+        "custom-class": "",
+        "image": "shopify://shop_images/Screenshot_2025-08-05_at_9.49.06_am.png",
+        "image_mask": "none",
+        "image2": "shopify://shop_images/IMG_B829BCB40974-1.jpg",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Fire Resistant & Arc Flash Specialists",
+        "text": "<p>Ausworkwear & Safety are specialists in Flame Resistant (FR) and Arc Rated (ARC) clothing and accessories.</p><p>We offer a range of safety solutions meticulously designed for the harsh environments of industries such as oil and gas, electrical, welding, and firefighting across Australia.</p>",
+        "button_label": "Learn More",
+        "button_link": "shopify://pages/fr-arc-specialists",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "right",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true,
+        "lazyload_images": true
+      }
+    },
+    "advanced_content_UfADDR": {
+      "type": "advanced-content",
+      "blocks": {
+        "image_mbFRPY": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Custom-Hard-Hats-Banner-Red2.jpg",
+            "link": "",
+            "width": "100%",
+            "alignment": "center"
+          }
+        }
+      },
+      "block_order": [
+        "image_mbFRPY"
+      ],
+      "custom_css": [],
+      "settings": {
+        "custom-class": "",
+        "full_width": true,
+        "space_around": false,
+        "lazyload_images": true
+      }
+    },
+    "featured_collection_NHLVRC": {
+      "type": "featured-collection",
+      "settings": {
+        "title": "Australian Made",
+        "home_featured_products": "australian-made",
+        "per_row": 5,
+        "rows": 1,
+        "mobile_scrollable": true,
+        "view_all": true,
+        "divider": false
+      }
+    },
+    "blog_posts_g4aNdX": {
+      "type": "blog-posts",
+      "custom_css": [
+        ".article__title {font-weight: 600;}"
+      ],
+      "name": "t:sections.blog-posts.presets.blog_posts.name",
+      "settings": {
+        "custom-class": "blog-post-section",
+        "title": "Latest Blogs",
+        "blog": "news",
+        "post_limit": 3,
+        "blog_show_excerpt": true,
+        "blog_show_tags": false,
+        "blog_show_date": true,
+        "blog_show_comments": false,
+        "blog_show_author": false,
+        "view_all": true,
+        "blog_image_size": "wide",
+        "divider": false
+      }
+    },
+    "text_columns_fdUDVN": {
+      "type": "text-columns",
+      "blocks": {
+        "text_block_eKtgXJ": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/Ausworkwear-Embroidery-Services.jpg",
+            "image_mask": "rounded",
+            "image_width": 250,
+            "title": "Our Capabilities",
+            "text": "<p>At Ausworkwear & Safety, our extensive experience enables us to offer bespoke solutions that not only comply with the highest Australian standards of safety but also align seamlessly with the distinct brand identities of our diverse clientele. <a href=\"/pages/our-capabilities\" title=\"Our Capabilities\">[MORE]</a></p>",
+            "button_label": "",
+            "button_link": "shopify://pages/our-capabilities",
+            "map": "",
+            "show-map": false
+          }
+        },
+        "text_block_VcKpxT": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/Uniform-Management-System-Mobile-Home.jpg",
+            "image_mask": "rounded",
+            "image_width": 250,
+            "title": "B2B Online Portal",
+            "text": "<p>Looking to maintain oversight of your stock and manage employee orders for both standard and bespoke uniforms and PPE? Then look no further and speak to us about our sophisticated procurement portal that streamlines this task for you. <a href=\"/pages/b2b-online-portal\" title=\"B2B Online Portal\">[MORE]</a></p>",
+            "button_label": "",
+            "button_link": "shopify://pages/uniform-ppe-management-system",
+            "map": "",
+            "show-map": false
+          }
+        },
+        "text_block_KAqtLx": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/Fire-Resistant-ARC-Rated-Clothing-Banner.jpg",
+            "image_mask": "rounded",
+            "image_width": 250,
+            "title": "FR/ARC Specialists",
+            "text": "<p>Ausworkwear & Safety is a specialist in Flame Resistant (FR) and Arc Rated (ARC) clothing and accessories, offering a range of safety solutions meticulously designed for the harsh environments of industries such as oil and gas, electrical, welding, and firefighting across Australia. <a href=\"/pages/fr-arc-specialists\" title=\"FR/ARC Specialists\">[MORE]</a></p>",
+            "button_label": "",
+            "button_link": "shopify://pages/fr-arc-specialists",
+            "map": "",
+            "show-map": false
+          }
+        }
+      },
+      "block_order": [
+        "text_block_eKtgXJ",
+        "text_block_VcKpxT",
+        "text_block_KAqtLx"
+      ],
+      "disabled": true,
+      "custom_css": [
+        "{background-color: #f7cf0f; padding-top: 60px; padding-bottom: 40px;}"
+      ],
+      "settings": {
+        "custom-class": "",
+        "title": "",
+        "align_text": "center",
+        "divider": false
+      }
+    },
+    "rich_text_BtwXc6": {
+      "type": "rich-text",
+      "blocks": {
+        "text_nKQc4h": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<h3>In-store | On-site | Online | Delivery | Click & Collect</h3><p>Ausworkwear & Safety has one of the largest range of Workwear, Safety Boots & PPE throughout Australia. With 13 retail stores to shop from, our workwear experts are ready to help you select the right gear for any job.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_nKQc4h"
+      ],
+      "custom_css": [
+        "{background-color: #ed1f26; margin: 0px; padding: 40px;}",
+        "h3 {color: #ffffff;}"
+      ],
+      "settings": {
+        "custom-class": "",
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    },
+    "text_with_icons_mTW3dT": {
+      "type": "text-with-icons",
+      "blocks": {
+        "text_block_HkfPf7": {
+          "type": "text_block",
+          "settings": {
+            "icon": "truck",
+            "title": "",
+            "text": "<p><strong>Free Delivery</strong></p><p>Free traceable shipping Australia-wide on all orders over $98*</p>"
+          }
+        },
+        "text_block_tRmP37": {
+          "type": "text_block",
+          "settings": {
+            "icon": "wallet",
+            "title": "",
+            "text": "<p><strong>Secure Payments</strong></p><p>Shop online safely thanks to AfterPay, PayPal, ZipPay & more</p>"
+          }
+        },
+        "text_block_f7kYG6": {
+          "type": "text_block",
+          "settings": {
+            "icon": "phone",
+            "title": "",
+            "text": "<p><strong>Customer Support</strong></p><p><a href=\"tel:1300287723\" title=\"tel:1300287723\">Call us</a> today for expert advice about fittings, embroidery & more</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_HkfPf7",
+        "text_block_tRmP37",
+        "text_block_f7kYG6"
+      ],
+      "custom_css": [
+        "{background-color: #ffffff; margin: 0px; padding: 5px;}"
+      ],
+      "settings": {
+        "custom-class": "",
+        "title": "",
+        "align_text": "center",
+        "desktop_columns_per_row": 4,
+        "icon_color": "#f6cf0d",
+        "button_label": "",
+        "button_link": "",
+        "divider": false
+      }
+    }
+  },
+  "order": [
+    "slideshow",
+    "banner_slider_w9GtRh",
+    "featured_collection_gnDrQQ",
+    "advanced_content_QNykyK",
+    "logo_list_traiyg",
+    "rich_text_WHEX7G",
+    "promo_grid_T7V4bj",
+    "advanced_content_xh8RfV",
+    "featured-collections",
+    "text_and_image_nWC9Nf",
+    "advanced_content_UfADDR",
+    "featured_collection_NHLVRC",
+    "blog_posts_g4aNdX",
+    "text_columns_fdUDVN",
+    "rich_text_BtwXc6",
+    "text_with_icons_mTW3dT"
+  ]
+}

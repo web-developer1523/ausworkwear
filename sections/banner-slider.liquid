@@ -1,0 +1,115 @@
+{% schema %}
+{
+  "name": "Banner slider",
+  "settings": [],
+  "blocks": [
+    {
+      "type": "slide",
+      "name": "Slide",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "background_image",
+          "label": "Background Image"
+        },
+        {
+          "type": "text",
+          "id": "heading",
+          "label": "Heading"
+        },
+        {
+          "type": "richtext",
+          "id": "desc",
+          "label": "Description"
+        },
+        {
+          "type": "text",
+          "id": "button1_text",
+          "label": "Button 1 Text"
+        },
+        {
+          "type": "url",
+          "id": "button1_link",
+          "label": "Button 1 Link"
+        },
+        {
+          "type": "text",
+          "id": "button2_text",
+          "label": "Button 2 Text"
+        },
+        {
+          "type": "url",
+          "id": "button2_link",
+          "label": "Button 2 Link"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Banner slider"
+    }
+  ]
+}
+{% endschema %}
+
+<section class="slideshow-banner">
+  <div class="cst-slides-container">
+    {% for block in section.blocks %}
+      {% case block.type %}
+        {% when 'slide' %}
+            <div>
+                <div class="cst-slides">
+                  <img src="{{ block.settings.background_image | img_url: 'master' }}" alt="">
+                  <div class="slide-content">
+                      <h2 class="cst-slide-heading">{{ block.settings.heading }}</h2>
+                      <div>{{ block.settings.desc }}</div>
+                      <div class="cst-slide-btns hero__link">
+                        {% if block.settings.button1_text != blank %}
+                      <a href="{{ block.settings.button1_link }}" class="btn cst-slide-button">{{ block.settings.button1_text }}</a>
+                      {% endif %}
+                      {% if block.settings.button2_text != blank %}
+                      <a href="{{ block.settings.button2_link }}" class="btn cst-slide-button">{{ block.settings.button2_text }}</a>
+                      {% endif %}
+                      </div>
+                  </div>
+                </div>
+            </div>
+      {% endcase %}
+    {% endfor %}
+  </div>
+</section>
+
+<script>
+  $(document).ready(function(){
+
+     $('.cst-slides-container').slick({
+     dots: true,
+     autoplay:false,
+     slidesToShow: 1,
+     slidesToScroll: 1,
+     infinite : true,
+     autoplaySpeed: 1000,
+     speed: 1000,
+     arrows: true,
+     responsive: [
+       {
+         breakpoint:991,
+         settings: {
+           arrows: false,
+
+           slidesToShow: 1
+         }
+       },
+       {
+         breakpoint: 480,
+         settings: {
+           arrows: false,
+
+           slidesToShow: 1
+         }
+       }
+     ]
+   });
+   });
+</script>

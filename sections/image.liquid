@@ -1,0 +1,37 @@
+<div class="img-section">
+    <img src="{{ section.settings.image | img_url:'master' }}" alt="{{ page.title }}" width="500" height="500">
+</div>
+<style>
+body.template-page.career-image .index-section {
+    margin: 0  0 50px 0;
+}
+   .img-section {
+    text-align: center;
+    margin-top: 70px;
+}
+
+.img-section img {
+    width: 100%;
+    max-width: 400px;
+    margin: auto;
+    display: block;
+}
+</style>
+{% schema %}
+{
+  "name": "image",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "image"
+    },
+  ],
+  "presets": [
+    {
+      "name": "image",
+    }
+  ],
+  
+}
+{% endschema %}

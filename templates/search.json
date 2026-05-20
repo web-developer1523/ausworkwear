@@ -1,0 +1,108 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-search",
+      "settings": {
+        "enable_sidebar": true,
+        "collapsed": true,
+        "filter_style": "sidebar",
+        "enable_color_swatches": false,
+        "enable_swatch_labels": true,
+        "per_row": 4,
+        "rows_per_page": 7,
+        "mobile_flush_grid": false
+      }
+    },
+    "rich_text_Hi7LUh": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_9e4gf9": {
+          "type": "heading",
+          "settings": {
+            "title": "Can't Find What You're Looking For?"
+          }
+        },
+        "text_a77NF9": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p><strong>Let us help! </strong>Fill out the form below, and our team will get back to you with product availability, alternatives, or special order options.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_9e4gf9",
+        "text_a77NF9"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    },
+    "contact_form_D6WiWF": {
+      "type": "contact-form",
+      "settings": {
+        "title": "",
+        "text": "",
+        "show_phone": false,
+        "narrow_column": true
+      }
+    },
+    "logo_list_Hbdi7t": {
+      "type": "logo-list",
+      "blocks": {
+        "logo_image_9Lhiei": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/Instagram.png",
+            "link": "https://instagram.com/ausworkwear"
+          }
+        },
+        "logo_image_Mx7KaX": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/Facebook.png",
+            "link": "https://facebook.com/ausworkwear"
+          }
+        },
+        "logo_image_MPtkJP": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/LinkedIn.png",
+            "link": "https://www.linkedin.com/company/ausworkwear-&-safety"
+          }
+        }
+      },
+      "block_order": [
+        "logo_image_9Lhiei",
+        "logo_image_Mx7KaX",
+        "logo_image_MPtkJP"
+      ],
+      "custom_css": [
+        "{background-color: #f9f9f9; margin: 0px; padding: 60px;}",
+        "img {width: auto; height: 100px; /* Keeps the aspect ratio */}"
+      ],
+      "settings": {
+        "title": "Follow Us",
+        "logo_opacity": 100,
+        "divider": false
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_Hi7LUh",
+    "contact_form_D6WiWF",
+    "logo_list_Hbdi7t"
+  ]
+}

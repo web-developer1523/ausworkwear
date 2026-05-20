@@ -1,0 +1,333 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "slideshow_CYR6i6": {
+      "type": "slideshow",
+      "blocks": {
+        "image_9PiitL": {
+          "type": "image",
+          "settings": {
+            "top_subheading": "",
+            "title": "Our Capabilities",
+            "title_size": 60,
+            "subheading": "",
+            "link": "",
+            "link_text": "",
+            "link_2": "",
+            "link_text_2": "",
+            "color_accent": "rgba(0,0,0,0)",
+            "text_align": "vertical-center horizontal-center",
+            "image": "shopify://shop_images/Ausworkwear_Safety.jpg",
+            "parallax_direction": "top",
+            "overlay_opacity": 0
+          }
+        }
+      },
+      "block_order": [
+        "image_9PiitL"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_height": "450px",
+        "mobile_height": "250px",
+        "parallax": true,
+        "style": "bars",
+        "autoplay": false,
+        "autoplay_speed": 5,
+        "lazyload_images": true
+      }
+    },
+    "rich_text_QpWJ4U": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_XjRMTh": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "title": "What We Bring to the Table"
+          }
+        },
+        "heading_JfeyTz": {
+          "type": "heading",
+          "settings": {
+            "title": "Our Capabilities"
+          }
+        },
+        "text_afdw7z": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>At Ausworkwear & Safety, we understand that whether it’s the robust demands of construction, the precision of laboratory work, or the dignified attire of corporate environments, the essence of safety and the embodiment of professionalism must never be compromised. Our extensive experience enables us to offer bespoke solutions that not only comply with the highest Australian standards of safety but also align seamlessly with the distinct brand identities of our diverse clientele.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_XjRMTh",
+        "heading_JfeyTz",
+        "text_afdw7z"
+      ],
+      "custom_css": [],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    },
+    "advanced_content_Uw3g4V": {
+      "type": "advanced-content",
+      "blocks": {
+        "image_NYq3GF": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Ausworkwear-Safety-First.jpg",
+            "link": "",
+            "width": "33%",
+            "alignment": "center"
+          }
+        },
+        "liquid_ah6Fhi": {
+          "type": "liquid",
+          "settings": {
+            "code": "<h3>Safety First</h3><p>At Ausworkwear & Safety, we are unwavering in our commitment to safety, dedicating our full attention to this critical aspect of our customers' needs.</p>\n\n<p>We provide personalised service and expert guidance. This direction ensures every client receives the precise, high-quality solutions required for their unique needs, reinforcing our role as a leder in safety and workwear solutions.</p>\n\n<a href=\"https://b6b3a7-8d.myshopify.com/collections/all\" target=\"_blank\" class=\"btn btn-primary\">\n    Start Shopping\n</a>",
+            "width": "66%",
+            "alignment": "center"
+          }
+        }
+      },
+      "block_order": [
+        "image_NYq3GF",
+        "liquid_ah6Fhi"
+      ],
+      "custom_css": [],
+      "settings": {
+        "custom-class": "",
+        "full_width": false,
+        "space_around": true,
+        "lazyload_images": true
+      }
+    },
+    "advanced_content_EHtrdg": {
+      "type": "advanced-content",
+      "blocks": {
+        "image_MUXE3p": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Procurement-Portal.jpg",
+            "link": "",
+            "width": "33%",
+            "alignment": "center"
+          }
+        },
+        "liquid_mjcQYn": {
+          "type": "liquid",
+          "settings": {
+            "code": "<h3>Uniform PPE Management System</h3><p>Our advanced procurement portal is an eCommerce ordering platform tailored for bespoke uniform and PPE supplies.</p>\n\n<p> Keep control of your inventory and regulate staff purchases through the use of staff allocations and contract pricing.</p>\n\n<a href=\"https://b6b3a7-8d.myshopify.com/pages/uniform-management-system\" target=\"_blank\" class=\"btn btn-primary\">\n    Learn More\n</a>",
+            "width": "66%",
+            "alignment": "center"
+          }
+        }
+      },
+      "block_order": [
+        "image_MUXE3p",
+        "liquid_mjcQYn"
+      ],
+      "settings": {
+        "custom-class": "",
+        "full_width": false,
+        "space_around": true,
+        "lazyload_images": true
+      }
+    },
+    "advanced_content_e3TYg3": {
+      "type": "advanced-content",
+      "blocks": {
+        "image_XwEVBC": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Ausworkwear-Embroidery-Services.jpg",
+            "link": "",
+            "width": "33%",
+            "alignment": "center"
+          }
+        },
+        "liquid_rzBj4t": {
+          "type": "liquid",
+          "settings": {
+            "code": "<h3>In-House Embroidery & Heat Seal</h3><p>Enhance and personalise your branded workwear & PPE thanks to our dedicated in-house embroidery & heat seal team.</p>\n\n<p>Ensure your employees stand our and get seen in durable and professional branding.</p>\n\n<a href=\"https://b6b3a7-8d.myshopify.com/pages/garment-decoration\" target=\"_blank\" class=\"btn btn-primary\">\n    Learn More\n</a>",
+            "width": "66%",
+            "alignment": "center"
+          }
+        }
+      },
+      "block_order": [
+        "image_XwEVBC",
+        "liquid_rzBj4t"
+      ],
+      "settings": {
+        "custom-class": "",
+        "full_width": false,
+        "space_around": true,
+        "lazyload_images": true
+      }
+    },
+    "advanced_content_8XDxKd": {
+      "type": "advanced-content",
+      "blocks": {
+        "image_B4JUbp": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Ausworkwear-Bespoke-Workwear.jpg",
+            "link": "",
+            "width": "33%",
+            "alignment": "center"
+          }
+        },
+        "liquid_rJp4aj": {
+          "type": "liquid",
+          "settings": {
+            "code": "<h3>Bespoke Workwear</h3><p>We pride ourselves on our ability to craft bespoke uniforms and workwear tailored to your brand's unique specifications.</p>\n\n<p>Our dedicated team collaborates with you to design and produce custom attire that not only meets industry standards but also encapsulates your company's identity.</p>\n\n<a href=\"https://b6b3a7-8d.myshopify.com/pages/contact-us\" target=\"_blank\" class=\"btn btn-primary\">\n    Contact Us\n</a>",
+            "width": "66%",
+            "alignment": "center"
+          }
+        }
+      },
+      "block_order": [
+        "image_B4JUbp",
+        "liquid_rJp4aj"
+      ],
+      "settings": {
+        "custom-class": "",
+        "full_width": false,
+        "space_around": true,
+        "lazyload_images": true
+      }
+    },
+    "advanced_content_6QF6hc": {
+      "type": "advanced-content",
+      "blocks": {
+        "image_VbW8U8": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Ausworkwear-Australina-Made-Uniforms.jpg",
+            "link": "",
+            "width": "33%",
+            "alignment": "center"
+          }
+        },
+        "liquid_94FGEU": {
+          "type": "liquid",
+          "settings": {
+            "code": "<h3>Australian-Made</h3><p>We are committed to supporting local craftsmanship by offering Australian-made workwear an dboots.</p>\n\n<p>By choosing our Australian-made products, you not only equip your team with superior gear but also contribute to the local economy, supporting the tradition of excellence in Australian manufacturing.</p>\n\n<a href=\"https://b6b3a7-8d.myshopify.com/pages/contact-us\" target=\"_blank\" class=\"btn btn-primary\">\n    Contact Us\n</a>",
+            "width": "66%",
+            "alignment": "center"
+          }
+        }
+      },
+      "block_order": [
+        "image_VbW8U8",
+        "liquid_94FGEU"
+      ],
+      "settings": {
+        "custom-class": "",
+        "full_width": false,
+        "space_around": true,
+        "lazyload_images": true
+      }
+    },
+    "rich_text_bdq8ej": {
+      "type": "rich-text",
+      "blocks": {
+        "text_Ncx6bW": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<h3>In-store | On-site | Online | Delivery | Click & Collect</h3><p>Ausworkwear & Safety has the largest range of Workwear, Safety Boots & PPE throughout Gippsland, Victoria. With 5 retail stores to shop from, our workwear experts are ready to help you select the right gear for any job.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_Ncx6bW"
+      ],
+      "custom_css": [
+        "{background-color: #ec2128; margin: 0px; padding: 40px;}",
+        "h3 {color: #ffffff;}"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    },
+    "text_with_icons_e4zDLa": {
+      "type": "text-with-icons",
+      "blocks": {
+        "text_block_yikn3c": {
+          "type": "text_block",
+          "settings": {
+            "icon": "truck",
+            "title": "",
+            "text": "<p><strong>Free Delivery</strong></p><p>Free traceable shipping Australia-wide on all orders over $89*</p>"
+          }
+        },
+        "text_block_hYVmBV": {
+          "type": "text_block",
+          "settings": {
+            "icon": "wallet",
+            "title": "",
+            "text": "<p><strong>Secure Payments</strong></p><p>Shop online safely thanks to AfterPay, PayPal, Zip & more</p>"
+          }
+        },
+        "text_block_iEJwYj": {
+          "type": "text_block",
+          "settings": {
+            "icon": "phone",
+            "title": "",
+            "text": "<p><strong>Customer Support</strong></p><p><a href=\"tel:1300287723\" title=\"tel:1300287723\">Call us</a> today for expert advice about fittings, embroidery & more</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_yikn3c",
+        "text_block_hYVmBV",
+        "text_block_iEJwYj"
+      ],
+      "custom_css": [
+        "{background-color: #ffffff; margin: 0px; padding: 5px;}"
+      ],
+      "settings": {
+        "title": "",
+        "align_text": "center",
+        "desktop_columns_per_row": 4,
+        "icon_color": "#f7cf0f",
+        "button_label": "",
+        "button_link": "",
+        "divider": false
+      }
+    }
+  },
+  "order": [
+    "main",
+    "slideshow_CYR6i6",
+    "rich_text_QpWJ4U",
+    "advanced_content_Uw3g4V",
+    "advanced_content_EHtrdg",
+    "advanced_content_e3TYg3",
+    "advanced_content_8XDxKd",
+    "advanced_content_6QF6hc",
+    "rich_text_bdq8ej",
+    "text_with_icons_e4zDLa"
+  ]
+}

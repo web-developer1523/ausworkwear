@@ -1,0 +1,228 @@
+<section class="size-chart">
+  <div class="page-width size-chart-container">
+    <h2>{{ section.settings.heading }}</h2>
+    <p class="desc">{{ section.settings.description }}</p>
+
+    {% for block in section.blocks %}
+      <div class="size-group">
+        {% if block.settings.title != blank %}
+        <h3>{{ block.settings.title }}</h3>
+        {% endif %}
+
+        <table class="size-table">
+          {% if block.settings.header_row != blank %}
+            <tr>
+              {% assign headers = block.settings.header_row | split: "," %}
+              {% for head in headers %}
+                <th>{{ head | strip }}</th>
+              {% endfor %}
+            </tr>
+          {% endif %}
+
+          {% if block.settings.row1 != blank %}
+            <tr>
+              {% assign row = block.settings.row1 | split: "," %}
+              {% for col in row %}
+                <td>{{ col | strip }}</td>
+              {% endfor %}
+            </tr>
+          {% endif %}
+
+          {% if block.settings.row2 != blank %}
+            <tr>
+              {% assign row = block.settings.row2 | split: "," %}
+              {% for col in row %}
+                <td>{{ col | strip }}</td>
+              {% endfor %}
+            </tr>
+          {% endif %}
+
+          {% if block.settings.row3 != blank %}
+            <tr>
+              {% assign row = block.settings.row3 | split: "," %}
+              {% for col in row %}
+                <td>{{ col | strip }}</td>
+              {% endfor %}
+            </tr>
+          {% endif %}
+
+          {% if block.settings.row4 != blank %}
+            <tr>
+              {% assign row = block.settings.row4 | split: "," %}
+              {% for col in row %}
+                <td>{{ col | strip }}</td>
+              {% endfor %}
+            </tr>
+          {% endif %}
+
+          {% if block.settings.row5 != blank %}
+            <tr>
+              {% assign row = block.settings.row5 | split: "," %}
+              {% for col in row %}
+                <td>{{ col | strip }}</td>
+              {% endfor %}
+            </tr>
+          {% endif %}
+        </table>
+      </div>
+    {% endfor %}
+  </div>
+</section>
+
+<style>
+.size-chart-container h2 {
+    margin-bottom: 15px !important;
+    font-size: 32px;
+    color: #252525;
+    font-weight: 600;
+    border-left: 4px solid #252525;
+    padding-left: 20px;
+}
+.size-chart .desc {
+    margin-bottom: 20px;
+    color: #565555;
+    font-size: 14px;
+}
+section.size-chart {
+    padding: 20px;
+}
+.size-group {
+  margin-bottom: 30px;
+}
+.size-group h3 {
+    background: #6c6c6c;
+    color: #fff;
+    padding: 5px;
+    font-size: 14px;
+    font-weight: 400;
+    margin-bottom: 1px;
+    letter-spacing: 0;
+}
+.size-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #cccccc;
+}
+.size-table th, .size-table td {
+    border: 1px solid #ddd;
+    padding: 5px;
+    text-align: center;
+    font-size: 14px !important;
+    font-weight: 400;
+}
+.size-table th {
+    background: #cccccc;
+    padding: 5px;
+    font-size: 14px !important;
+    font-weight: 400;
+}
+.size-table {
+    background: #cccccc;
+}
+.size-group {
+    margin-bottom: 5px;
+}
+@media (max-width: 991px) {
+  table.size-table {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+    white-space: nowrap;
+    -webkit-overflow-scrolling: touch;
+  }
+}
+@media (max-width: 575px){
+  .size-chart h2 {
+    
+    font-size: 25px;
+   
+}
+section.size-chart {
+    padding: 20px 0;
+}
+}
+@media (max-width:480px){
+.size-chart h2 {
+    font-size: 22px;
+}
+.size-chart h2 {
+    margin-bottom: 10px !important;
+   
+}
+}
+</style>
+
+{% schema %}
+{
+  "name": "Size Chart",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Sizing Charts"
+    },
+    {
+      "type": "textarea",
+      "id": "description",
+      "label": "Description",
+      "default": "Charts are based on standard sizing. Use as a guide only."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "table",
+      "name": "Size Table",
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Table Title",
+          "default": "Men's Size Guide"
+        },
+        {
+          "type": "textarea",
+          "id": "header_row",
+          "label": "Header Row (comma separated)",
+          "default": "Size, S, M, L, XL"
+        },
+        {
+          "type": "textarea",
+          "id": "row1",
+          "label": "Row 1",
+          "default": "Chest (cm), 92, 97, 102, 107"
+        },
+        {
+          "type": "textarea",
+          "id": "row2",
+          "label": "Row 2",
+          "default": "Chest (inch), 36, 38, 40, 42"
+        },
+        {
+          "type": "textarea",
+          "id": "row3",
+          "label": "Row 3",
+          "default": "Collar (cm), 37/38, 39/40, 41/42, 43/44"
+        },
+        {
+          "type": "textarea",
+          "id": "row4",
+          "label": "Row 4",
+          "default": "Collar (cm), 37/38, 39/40, 41/42, 43/44"
+        },
+        {
+          "type": "textarea",
+          "id": "row5",
+          "label": "Row 5",
+          "default": "Collar (cm), 37/38, 39/40, 41/42, 43/44"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Size Chart"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,165 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "collection-header": {
+      "type": "collection-header",
+      "settings": {
+        "enable": true,
+        "collection_image_enable": false,
+        "parallax": false,
+        "parallax_direction": "top"
+      }
+    },
+    "main-collection": {
+      "type": "main-collection",
+      "blocks": {
+        "collection_description": {
+          "type": "collection_description",
+          "settings": {}
+        },
+        "subcollections": {
+          "type": "subcollections",
+          "settings": {
+            "subcollections_per_row": 5
+          }
+        },
+        "product_grid": {
+          "type": "product_grid",
+          "settings": {
+            "enable_collection_count": true,
+            "per_row": 4,
+            "rows_per_page": 20,
+            "mobile_flush_grid": true
+          }
+        }
+      },
+      "block_order": [
+        "collection_description",
+        "subcollections",
+        "product_grid"
+      ],
+      "custom_css": [],
+      "settings": {
+        "enable_sidebar": true,
+        "collapsed": true,
+        "filter_style": "sidebar",
+        "enable_color_swatches": true,
+        "enable_swatch_labels": true,
+        "enable_sort": true
+      }
+    },
+    "contact_form_hbWDby": {
+      "type": "contact-form",
+      "custom_css": [
+        "{background-color: #f9f9f9; padding-top: 5px; padding-bottom: 5px;}"
+      ],
+      "settings": {
+        "title": "Need help...",
+        "text": "<p>Can't find what you're looking for?<br/>Use the form below to tell us what you're looking for and we'll be in touch very soon.</p>",
+        "show_phone": true,
+        "narrow_column": true
+      }
+    },
+    "featured_collection_LNcfTp": {
+      "type": "featured-collection",
+      "disabled": true,
+      "settings": {
+        "title": "Best Sellers",
+        "home_featured_products": "best-sellers",
+        "per_row": 5,
+        "rows": 1,
+        "mobile_scrollable": true,
+        "view_all": true,
+        "divider": false
+      }
+    },
+    "featured_collection_WiLjfL": {
+      "type": "featured-collection",
+      "name": "t:sections.featured-collection.presets.featured_collection.name",
+      "settings": {
+        "title": "Recently Added",
+        "home_featured_products": "new-products",
+        "per_row": 4,
+        "rows": 1,
+        "mobile_scrollable": true,
+        "view_all": true,
+        "divider": false
+      }
+    },
+    "faq_6wBnpU": {
+      "type": "faq",
+      "blocks": {
+        "question_ypeRqb": {
+          "type": "question",
+          "settings": {
+            "title": "1. What are essential footwear accessories for tradies?",
+            "text": "<p>Essential footwear accessories include quality work socks, insoles, boot laces, polish, and waterproofing sprays. These help extend the life of your boots, improve comfort, and keep you protected on site all day long.</p>"
+          }
+        },
+        "question_G6Lxjt": {
+          "type": "question",
+          "settings": {
+            "title": "2. Why are workwear footwear accessories important?",
+            "text": "<p>Footwear accessories support the performance and lifespan of your safety boots. The right socks reduce fatigue, cushioned insoles improve comfort, and waterproofing sprays protect against dirt, mud, and moisture — helping you stay safe and productive.</p>"
+          }
+        },
+        "question_YjE8hb": {
+          "type": "question",
+          "settings": {
+            "title": "3. Which brands make the best footwear accessories in Australia?",
+            "text": "<p>Leading brands like Blundstone, Mongrel, Steel Blue, FXD, and Hard Yakka offer durable accessories made for Aussie worksites. Their products are designed to complement certified work boots and enhance comfort, fit, and performance.</p>"
+          }
+        },
+        "question_HrUaN7": {
+          "type": "question",
+          "settings": {
+            "title": "4. How can I make my work boots last longer?",
+            "text": "<p>Keep your boots clean, dry, and conditioned. Use a waterproofing spray to repel moisture, replace worn laces, and rotate your socks and insoles regularly. Proper care prevents cracking, odour, and material breakdown, extending the life of your boots.</p>"
+          }
+        },
+        "question_d643pJ": {
+          "type": "question",
+          "settings": {
+            "title": "5. Are all boot insoles and socks the same?",
+            "text": "<p>No — different trades and environments need different support. Choose moisture-wicking socks for hot conditions, thermal socks for cold sites, and orthotic insoles if you’re on your feet all day. Comfort and breathability are key for long-term use.</p>"
+          }
+        },
+        "question_eWJTBx": {
+          "type": "question",
+          "settings": {
+            "title": "6. Where can I buy quality footwear accessories online?",
+            "text": "<p>Shop Australia’s best range of footwear accessories at AUSWORKWEAR & SAFETY. We stock premium socks, laces, insoles, boot care, and waterproofing from trusted brands — with fast delivery and tradie-tested reliability.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "question_ypeRqb",
+        "question_G6Lxjt",
+        "question_YjE8hb",
+        "question_HrUaN7",
+        "question_d643pJ",
+        "question_eWJTBx"
+      ],
+      "name": "t:sections.faq.presets.faq.name",
+      "settings": {
+        "title": "FAQs"
+      }
+    }
+  },
+  "order": [
+    "collection-header",
+    "main-collection",
+    "contact_form_hbWDby",
+    "featured_collection_LNcfTp",
+    "featured_collection_WiLjfL",
+    "faq_6wBnpU"
+  ]
+}

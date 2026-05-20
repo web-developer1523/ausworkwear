@@ -1,0 +1,138 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "size_chart_rBkcqw": {
+      "type": "size-chart",
+      "blocks": {
+        "table_dgY4Jp": {
+          "type": "table",
+          "settings": {
+            "title": "MEN'S SIZE GUIDE",
+            "header_row": "Pants & Shorts",
+            "row1": "Waist size fitting (cms),77,82,\t87,92,97,102,107,112,117,122,127,132,",
+            "row2": "Waist size fitting (inches),30\",32\",34\",36\",38\",40\",42\",44\",46\",48\",50\",52\"",
+            "row3": "",
+            "row4": "",
+            "row5": ""
+          }
+        },
+        "table_86FJQj": {
+          "type": "table",
+          "settings": {
+            "title": "",
+            "header_row": "Overalls",
+            "row1": "Waist size fitting (cms)\t,77,\t82,\t87,\t92,\t97,\t102,\t107,\t112,\t117,\t122,\t127,\t132,",
+            "row2": "Waist size fitting (inches),30\",32\",34\",36\",38\",40\",42\",44\",46\",48\",50\",52\"",
+            "row3": "",
+            "row4": "",
+            "row5": ""
+          }
+        },
+        "table_JEDpBV": {
+          "type": "table",
+          "settings": {
+            "title": "",
+            "header_row": "Shirts & Tops",
+            "row1": "Size,S,M,L,XL,2XL,3XL,4XL,5XL,6XL",
+            "row2": "Chest size fitting (cms),92,97,102,107,112,117,122,127,132",
+            "row3": "Chest size fitting (inches),36,38,40,42,44,46,48,50,52",
+            "row4": "Collar size fitting (cms),37/38,39/40,41/42,43/44,45/46,47/48,50,51,52",
+            "row5": ""
+          }
+        },
+        "table_VmL3gM": {
+          "type": "table",
+          "settings": {
+            "title": "WOMEN'S WORKWEAR SIZE GUIDE",
+            "header_row": "Pants & Shorts",
+            "row1": "Size,6,8,10,12,14,16,18,20,22,24",
+            "row2": "Waist size fitting (cms),60,65,70,75,80,85,90,95,100,105",
+            "row3": "",
+            "row4": "",
+            "row5": ""
+          }
+        },
+        "table_C6PcLa": {
+          "type": "table",
+          "settings": {
+            "title": "",
+            "header_row": "Shirts & Tops",
+            "row1": "Size,6,8,10,12,14,16,18,20,22,24",
+            "row2": "Bust size fitting (cms),80,85,90,95,100,105,110,115,120,125",
+            "row3": "",
+            "row4": "",
+            "row5": ""
+          }
+        },
+        "table_dW3FiJ": {
+          "type": "table",
+          "settings": {
+            "title": "HEADWEAR SIZE GUIDE",
+            "header_row": "",
+            "row1": "Small - 55cm,Medium - 57cm,Large - 59cm,X-Large - 61com",
+            "row2": "",
+            "row3": "",
+            "row4": "",
+            "row5": ""
+          }
+        }
+      },
+      "block_order": [
+        "table_dgY4Jp",
+        "table_86FJQj",
+        "table_JEDpBV",
+        "table_VmL3gM",
+        "table_C6PcLa",
+        "table_dW3FiJ"
+      ],
+      "name": "Size Chart",
+      "settings": {
+        "heading": "Sizing Charts",
+        "description": "Charts are based on standard sizing. Use as a guide only."
+      }
+    },
+    "size_chart_g8FXaB": {
+      "type": "size-chart",
+      "blocks": {
+        "table_JKVCfj": {
+          "type": "table",
+          "settings": {
+            "title": "CONVERSION CHART",
+            "header_row": "",
+            "row1": "AU/UK Men,3,4,4.5,5,5.5\t6,6.5,7,7.5,8,8.5,9,9.5,10,10.5,11,12,13,14,15",
+            "row2": "AU/UK Women,5,6,6.5,7,7.5,8,8.5,9,9.5,10",
+            "row3": "METRIC,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50",
+            "row4": "USA Men,4,5,5.5,6,6.5,7,7.5,8,8.5,9,9.5,10,10.5,11,11.5,12,13,14,15,16",
+            "row5": "USA Women,5, 5.5,6,6.5,7,7.5,8,8.5,9,9.5,10,10.5,11"
+          }
+        }
+      },
+      "block_order": [
+        "table_JKVCfj"
+      ],
+      "name": "Size Chart",
+      "settings": {
+        "heading": "FOOTWEAR SIZING",
+        "description": ""
+      }
+    }
+  },
+  "order": [
+    "main",
+    "size_chart_rBkcqw",
+    "size_chart_g8FXaB"
+  ]
+}

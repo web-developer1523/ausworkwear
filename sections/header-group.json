@@ -1,0 +1,101 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "type": "header",
+  "name": "t:sections.header-group.name",
+  "sections": {
+    "scrolling_text_heJBia": {
+      "type": "scrolling-text",
+      "custom_css": [
+        "{background-color: #f6cf0d; font-weight: bold; padding: 10px 0;}"
+      ],
+      "settings": {
+        "text": "Australia’s New Workwear Destination",
+        "link": "",
+        "text_size": 12,
+        "text_spacing": true,
+        "direction": "left",
+        "speed": 200
+      }
+    },
+    "header": {
+      "type": "header",
+      "blocks": {
+        "header-0": {
+          "type": "logo",
+          "settings": {
+            "logo": "shopify://shop_images/Ausworkwear_Logo_V1_reverse_9db16b89-1694-44b4-baa1-153ab217d34f.png",
+            "desktop_logo_width": 330,
+            "mobile_logo_width": 150
+          }
+        }
+      },
+      "block_order": [
+        "header-0"
+      ],
+      "settings": {
+        "main_menu_link_list": "main-menu-2-copy",
+        "hover_menu": true,
+        "mega_menu_images": true,
+        "main_menu_alignment": "center",
+        "header_style": "sticky",
+        "sticky_index": false,
+        "sticky_collection": false,
+        "toolbar_menu": "navigation-menu",
+        "toolbar_social": true,
+        "show_locale_selector": false,
+        "show_currency_selector": true,
+        "show_currency_flags": true
+      }
+    },
+    "announcement": {
+      "type": "announcement",
+      "blocks": {
+        "announcement-1": {
+          "type": "announcement",
+          "settings": {
+            "text": "14 Retail Stores",
+            "link_text": "Across Australia",
+            "link": ""
+          }
+        },
+        "announcement_gPwKAr": {
+          "type": "announcement",
+          "settings": {
+            "text": "Huge range of Boots & PPE",
+            "link_text": "Easy Returns*",
+            "link": ""
+          }
+        },
+        "announcement-0": {
+          "type": "announcement",
+          "settings": {
+            "text": "Free Shipping Australia-wide",
+            "link_text": "On all orders over $98",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "announcement-1",
+        "announcement_gPwKAr",
+        "announcement-0"
+      ],
+      "settings": {
+        "announcement_compact": true
+      }
+    }
+  },
+  "order": [
+    "scrolling_text_heJBia",
+    "header",
+    "announcement"
+  ]
+}

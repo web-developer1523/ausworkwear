@@ -1,0 +1,1086 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "slideshow_JMwTCT": {
+      "type": "slideshow",
+      "blocks": {
+        "image_dyBJtV": {
+          "type": "image",
+          "settings": {
+            "top_subheading": "",
+            "title": "Our Brands",
+            "title_size": 60,
+            "subheading": "",
+            "link": "",
+            "link_text": "",
+            "link_2": "",
+            "link_text_2": "",
+            "color_accent": "rgba(0,0,0,0)",
+            "text_align": "vertical-center horizontal-center",
+            "image": "shopify://shop_images/Ausworkwear_Safety.jpg",
+            "parallax_direction": "top",
+            "overlay_opacity": 0
+          }
+        }
+      },
+      "block_order": [
+        "image_dyBJtV"
+      ],
+      "disabled": true,
+      "settings": {
+        "custom-class": "",
+        "section_height": "450px",
+        "mobile_height": "250px",
+        "parallax": true,
+        "style": "bars",
+        "autoplay": false,
+        "autoplay_speed": 5,
+        "lazyload_images": true
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "text_columns_DgJ8kL": {
+      "type": "text-columns",
+      "blocks": {
+        "text_block_7VrziF": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/FXD-Banner.jpg",
+            "image_mask": "square",
+            "image_width": 650,
+            "title": "",
+            "text": "",
+            "button_label": "",
+            "button_link": "shopify://collections/fxd",
+            "map": "",
+            "show-map": false
+          }
+        },
+        "text_block_yzMeLJ": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/Untitled_design_5.png",
+            "image_mask": "square",
+            "image_width": 650,
+            "title": "",
+            "text": "",
+            "button_label": "",
+            "button_link": "shopify://collections/blundstone",
+            "map": "",
+            "show-map": false
+          }
+        },
+        "text_block_q47kTp": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/TRU-Workwear-Banner.jpg",
+            "image_mask": "square",
+            "image_width": 650,
+            "title": "",
+            "text": "",
+            "button_label": "",
+            "button_link": "shopify://collections/tru-workwear",
+            "map": "",
+            "show-map": false
+          }
+        }
+      },
+      "block_order": [
+        "text_block_7VrziF",
+        "text_block_yzMeLJ",
+        "text_block_q47kTp"
+      ],
+      "settings": {
+        "custom-class": "",
+        "title": "Featured Brands",
+        "align_text": "center",
+        "divider": false
+      }
+    },
+    "logo_list_DgLPqM": {
+      "type": "logo-list",
+      "blocks": {
+        "logo_image_jqwphb": {
+          "type": "logo_image",
+          "settings": {
+            "link": "shopify://collections/3m"
+          }
+        },
+        "logo_image_HPAqjA": {
+          "type": "logo_image",
+          "settings": {
+            "link": "shopify://collections/ansell"
+          }
+        },
+        "logo_image_d7BgUy": {
+          "type": "logo_image",
+          "settings": {
+            "link": "shopify://collections/anthem"
+          }
+        },
+        "logo_image_9MhG8g": {
+          "type": "logo_image",
+          "settings": {
+            "link": "shopify://collections/ariat"
+          }
+        },
+        "logo_image_Lf8fHx": {
+          "type": "logo_image",
+          "settings": {
+            "link": "shopify://collections/aussie-pacific"
+          }
+        },
+        "logo_image_7LTdHi": {
+          "type": "logo_image",
+          "settings": {
+            "link": "shopify://collections/bata"
+          }
+        },
+        "logo_image_9ik86F": {
+          "type": "logo_image",
+          "settings": {
+            "link": "shopify://collections/bisley"
+          }
+        },
+        "logo_image_caDGaG": {
+          "type": "logo_image",
+          "settings": {
+            "link": "shopify://collections/biz-care"
+          }
+        },
+        "logo_image_jCQ9R4": {
+          "type": "logo_image",
+          "settings": {
+            "link": "shopify://collections/biz-collection"
+          }
+        },
+        "logo_image_CrGWR9": {
+          "type": "logo_image",
+          "settings": {
+            "link": "shopify://collections/blistex"
+          }
+        },
+        "logo_image_XW98Gr": {
+          "type": "logo_image",
+          "settings": {
+            "link": "shopify://collections/blundstone"
+          }
+        },
+        "logo_image_fwPKfY": {
+          "type": "logo_image",
+          "settings": {
+            "link": "shopify://collections/bolle"
+          }
+        },
+        "logo_image_6JRGzp": {
+          "type": "logo_image",
+          "settings": {
+            "link": "shopify://collections/bool"
+          }
+        },
+        "logo_image_ffKpNk": {
+          "type": "logo_image",
+          "settings": {
+            "link": "shopify://collections/bushman"
+          }
+        },
+        "logo_image_TUL6bP": {
+          "type": "logo_image",
+          "settings": {
+            "link": "shopify://collections/chefworks"
+          }
+        },
+        "logo_image_7gWmzH": {
+          "type": "logo_image",
+          "settings": {
+            "link": "shopify://collections/city-collection"
+          }
+        },
+        "logo_image_CLgEJM": {
+          "type": "logo_image",
+          "settings": {
+            "link": "shopify://collections/clogger"
+          }
+        },
+        "logo_image_qWYxtd": {
+          "type": "logo_image",
+          "settings": {
+            "link": "shopify://collections/dnc"
+          }
+        },
+        "logo_image_jGbMPB": {
+          "type": "logo_image",
+          "settings": {
+            "link": "shopify://collections/dupont"
+          }
+        },
+        "logo_image_Nhwiaf": {
+          "type": "logo_image",
+          "settings": {
+            "link": "shopify://collections/fastaid"
+          }
+        },
+        "logo_image_PHwKR8": {
+          "type": "logo_image",
+          "settings": {
+            "link": "shopify://collections/flexfit"
+          }
+        },
+        "logo_image_icDzk9": {
+          "type": "logo_image",
+          "settings": {
+            "link": "shopify://collections/force360"
+          }
+        },
+        "logo_image_gewefz": {
+          "type": "logo_image",
+          "settings": {
+            "link": "shopify://collections/fxd"
+          }
+        },
+        "logo_image_znR8kd": {
+          "type": "logo_image",
+          "settings": {
+            "link": "shopify://collections/hamilton"
+          }
+        },
+        "logo_image_gHFMx9": {
+          "type": "logo_image",
+          "settings": {
+            "link": "shopify://collections/hard-yakka"
+          }
+        },
+        "logo_image_9fQdEY": {
+          "type": "logo_image",
+          "settings": {
+            "link": "shopify://collections/honeywell"
+          }
+        },
+        "logo_image_MCBRMx": {
+          "type": "logo_image",
+          "settings": {
+            "link": "shopify://collections/huski"
+          }
+        },
+        "logo_image_VXtmmJ": {
+          "type": "logo_image",
+          "settings": {
+            "link": "shopify://collections/jbs-wear"
+          }
+        },
+        "logo_image_76NfKE": {
+          "type": "logo_image",
+          "settings": {
+            "link": "shopify://collections/kinggee"
+          }
+        },
+        "logo_image_9D4pDk": {
+          "type": "logo_image",
+          "settings": {
+            "link": "shopify://collections/mack"
+          }
+        },
+        "logo_image_U9C6iR": {
+          "type": "logo_image",
+          "settings": {
+            "link": "shopify://collections/magnum"
+          }
+        },
+        "logo_image_eWyCDN": {
+          "type": "logo_image",
+          "settings": {
+            "link": "shopify://collections/mongrel"
+          }
+        },
+        "logo_image_MDCb4K": {
+          "type": "logo_image",
+          "settings": {
+            "link": "shopify://collections/nnt"
+          }
+        },
+        "logo_image_Rykz3y": {
+          "type": "logo_image",
+          "settings": {
+            "link": "shopify://collections/nxp-wrk"
+          }
+        },
+        "logo_image_JwndAz": {
+          "type": "logo_image",
+          "settings": {
+            "link": "shopify://collections/oliver"
+          }
+        },
+        "logo_image_jD7LYq": {
+          "type": "logo_image",
+          "settings": {
+            "link": "shopify://collections/portwest"
+          }
+        },
+        "logo_image_Kq8UpQ": {
+          "type": "logo_image",
+          "settings": {
+            "link": "shopify://collections/prime-mover"
+          }
+        },
+        "logo_image_pQ9yfE": {
+          "type": "logo_image",
+          "settings": {
+            "link": "shopify://collections/pro-choice"
+          }
+        },
+        "logo_image_NcaFxC": {
+          "type": "logo_image",
+          "settings": {
+            "link": "shopify://collections/rainbird"
+          }
+        },
+        "logo_image_kJx79x": {
+          "type": "logo_image",
+          "settings": {
+            "link": "shopify://collections/sqwincher"
+          }
+        },
+        "logo_image_WTidAQ": {
+          "type": "logo_image",
+          "settings": {
+            "link": "shopify://collections/steel-blue"
+          }
+        },
+        "logo_image_NMt4DB": {
+          "type": "logo_image",
+          "settings": {
+            "link": "shopify://collections/sundstrom"
+          }
+        },
+        "logo_image_YmpaG4": {
+          "type": "logo_image",
+          "settings": {
+            "link": "shopify://collections/syzmik"
+          }
+        },
+        "logo_image_efdRzr": {
+          "type": "logo_image",
+          "settings": {
+            "link": "shopify://collections/tru-workwear"
+          }
+        },
+        "logo_image_cagU8i": {
+          "type": "logo_image",
+          "settings": {
+            "link": "shopify://collections/tuffa"
+          }
+        },
+        "logo_image_weQ3MU": {
+          "type": "logo_image",
+          "settings": {
+            "link": "shopify://collections/ugly-fish"
+          }
+        },
+        "logo_image_PHHY4n": {
+          "type": "logo_image",
+          "settings": {
+            "link": "shopify://collections/uvex"
+          }
+        },
+        "logo_image_ww64ie": {
+          "type": "logo_image",
+          "settings": {
+            "link": "shopify://collections/volcom"
+          }
+        },
+        "logo_image_PdRTUJ": {
+          "type": "logo_image",
+          "settings": {
+            "link": "shopify://collections/yes-chef"
+          }
+        },
+        "logo_image_ybapKk": {
+          "type": "logo_image",
+          "settings": {
+            "link": "shopify://collections/zadie"
+          }
+        }
+      },
+      "block_order": [
+        "logo_image_jqwphb",
+        "logo_image_HPAqjA",
+        "logo_image_d7BgUy",
+        "logo_image_9MhG8g",
+        "logo_image_Lf8fHx",
+        "logo_image_7LTdHi",
+        "logo_image_9ik86F",
+        "logo_image_caDGaG",
+        "logo_image_jCQ9R4",
+        "logo_image_CrGWR9",
+        "logo_image_XW98Gr",
+        "logo_image_fwPKfY",
+        "logo_image_6JRGzp",
+        "logo_image_ffKpNk",
+        "logo_image_TUL6bP",
+        "logo_image_7gWmzH",
+        "logo_image_CLgEJM",
+        "logo_image_qWYxtd",
+        "logo_image_jGbMPB",
+        "logo_image_Nhwiaf",
+        "logo_image_PHwKR8",
+        "logo_image_icDzk9",
+        "logo_image_gewefz",
+        "logo_image_znR8kd",
+        "logo_image_gHFMx9",
+        "logo_image_9fQdEY",
+        "logo_image_MCBRMx",
+        "logo_image_VXtmmJ",
+        "logo_image_76NfKE",
+        "logo_image_9D4pDk",
+        "logo_image_U9C6iR",
+        "logo_image_eWyCDN",
+        "logo_image_MDCb4K",
+        "logo_image_Rykz3y",
+        "logo_image_JwndAz",
+        "logo_image_jD7LYq",
+        "logo_image_Kq8UpQ",
+        "logo_image_pQ9yfE",
+        "logo_image_NcaFxC",
+        "logo_image_kJx79x",
+        "logo_image_WTidAQ",
+        "logo_image_NMt4DB",
+        "logo_image_YmpaG4",
+        "logo_image_efdRzr",
+        "logo_image_cagU8i",
+        "logo_image_weQ3MU",
+        "logo_image_PHHY4n",
+        "logo_image_ww64ie",
+        "logo_image_PdRTUJ",
+        "logo_image_ybapKk"
+      ],
+      "disabled": true,
+      "custom_css": [
+        "{padding-left: 20px; padding-right: 20px;}"
+      ],
+      "settings": {
+        "title": "All Brands",
+        "logo_opacity": 100,
+        "divider": false
+      }
+    },
+    "rich_text_Era4XJ": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_88UJgm": {
+          "type": "heading",
+          "settings": {
+            "title": "All Brands"
+          }
+        }
+      },
+      "block_order": [
+        "heading_88UJgm"
+      ],
+      "settings": {
+        "custom-class": "",
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    },
+    "logo_list_tnaN3P": {
+      "type": "logo-list",
+      "blocks": {
+        "logo_image_M8zYhT": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/Ansell.png",
+            "link": "shopify://collections/ansell"
+          }
+        },
+        "logo_image_pCNHY9": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/Anthem.png",
+            "link": "shopify://collections/anthem"
+          }
+        },
+        "logo_image_YQFa4q": {
+          "type": "logo_image",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Ariat.png",
+            "link": "shopify://collections/ariat"
+          }
+        },
+        "logo_image_RBjgDH": {
+          "type": "logo_image",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Aussie-Pacific.jpg",
+            "link": "shopify://collections/aussie-pacific"
+          }
+        },
+        "logo_image_VzX8Wh": {
+          "type": "logo_image",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Bamboo.jpg",
+            "link": "shopify://collections/bamboo-textiles"
+          }
+        },
+        "logo_image_tn3GcJ": {
+          "type": "logo_image",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Bata.png",
+            "link": "shopify://collections/bata"
+          }
+        },
+        "logo_image_hncKbB": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/Bisley.jpg",
+            "link": "shopify://collections/bisley"
+          }
+        },
+        "logo_image_px3iph": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/Biz-Care.jpg",
+            "link": "shopify://collections/biz-care"
+          }
+        },
+        "logo_image_wJBBFJ": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/Biz-Collection.jpg",
+            "link": "shopify://collections/biz-collection"
+          }
+        },
+        "logo_image_UmyXaA": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/Biz-Corporates.jpg",
+            "link": "shopify://collections/biz-corporate"
+          }
+        },
+        "logo_image_7QXgxA": {
+          "type": "logo_image",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Blistex.png",
+            "link": "shopify://collections/blistex"
+          }
+        },
+        "logo_image_PaC6H8": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/Blundstone.jpg",
+            "link": "shopify://collections/blundstone"
+          }
+        },
+        "logo_image_VkT8QK": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/Bolle.png",
+            "link": "shopify://collections/bolle"
+          }
+        },
+        "logo_image_TNJKG3": {
+          "type": "logo_image",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Bool.png",
+            "link": "shopify://collections/bool"
+          }
+        },
+        "logo_image_QA3EyK": {
+          "type": "logo_image",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Bushman.png",
+            "link": "shopify://collections/bushman"
+          }
+        },
+        "logo_image_iw83Pp": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/Chef-Works.jpg",
+            "link": "shopify://collections/chefworks"
+          }
+        },
+        "logo_image_Mrztc9": {
+          "type": "logo_image",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/0fbd70e154bf05896ac0109d45d58bb9107e1b79eb2a945baea85cf09e28335f_579a1d15-ac37-40ec-b104-d61bab3260b0.png",
+            "link": "shopify://collections/cat"
+          }
+        },
+        "logo_image_RQwi99": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/City-Collection.jpg",
+            "link": "shopify://collections/city-collection"
+          }
+        },
+        "logo_image_XKrUJX": {
+          "type": "logo_image",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/CleanSpace.jpg",
+            "link": "shopify://collections/cleanspace"
+          }
+        },
+        "logo_image_jbfReM": {
+          "type": "logo_image",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Clogger.png",
+            "link": "shopify://collections/clogger"
+          }
+        },
+        "logo_image_xUnYn7": {
+          "type": "logo_image",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/DNC.jpg",
+            "link": "shopify://collections/dnc"
+          }
+        },
+        "logo_image_xVwhbM": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/Dupont.png",
+            "link": "shopify://collections/dupont"
+          }
+        },
+        "logo_image_aMpxq3": {
+          "type": "logo_image",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Fastaid.png",
+            "link": "shopify://collections/fastaid"
+          }
+        },
+        "logo_image_AnYRWM": {
+          "type": "logo_image",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Flexfit.jpg",
+            "link": "shopify://collections/flexfit"
+          }
+        },
+        "logo_image_766fKm": {
+          "type": "logo_image",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Force360.png",
+            "link": "shopify://collections/force360"
+          }
+        },
+        "logo_image_Y6JGBT": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/FXD.jpg",
+            "link": "shopify://collections/fxd"
+          }
+        },
+        "logo_image_8CrCyy": {
+          "type": "logo_image",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Hamilton.png",
+            "link": "shopify://collections/hamilton"
+          }
+        },
+        "logo_image_bp6KpQ": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/Hard-Yakka.jpg",
+            "link": "shopify://collections/hard-yakka"
+          }
+        },
+        "logo_image_nB3qAj": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/Honeywell.png",
+            "link": "shopify://collections/honeywell"
+          }
+        },
+        "logo_image_mDakGa": {
+          "type": "logo_image",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Huski.png",
+            "link": "shopify://collections/huski"
+          }
+        }
+      },
+      "block_order": [
+        "logo_image_M8zYhT",
+        "logo_image_pCNHY9",
+        "logo_image_YQFa4q",
+        "logo_image_RBjgDH",
+        "logo_image_VzX8Wh",
+        "logo_image_tn3GcJ",
+        "logo_image_hncKbB",
+        "logo_image_px3iph",
+        "logo_image_wJBBFJ",
+        "logo_image_UmyXaA",
+        "logo_image_7QXgxA",
+        "logo_image_PaC6H8",
+        "logo_image_VkT8QK",
+        "logo_image_TNJKG3",
+        "logo_image_QA3EyK",
+        "logo_image_iw83Pp",
+        "logo_image_Mrztc9",
+        "logo_image_RQwi99",
+        "logo_image_XKrUJX",
+        "logo_image_jbfReM",
+        "logo_image_xUnYn7",
+        "logo_image_xVwhbM",
+        "logo_image_aMpxq3",
+        "logo_image_AnYRWM",
+        "logo_image_766fKm",
+        "logo_image_Y6JGBT",
+        "logo_image_8CrCyy",
+        "logo_image_bp6KpQ",
+        "logo_image_nB3qAj",
+        "logo_image_mDakGa"
+      ],
+      "custom_css": [
+        "{padding-left: 20px; padding-right: 20px;}"
+      ],
+      "settings": {
+        "title": "A-H",
+        "logo_opacity": 100,
+        "divider": false
+      }
+    },
+    "logo_list_eA9jEA": {
+      "type": "logo-list",
+      "blocks": {
+        "logo_image_daxfHb": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/JBs-Wear.jpg",
+            "link": "shopify://collections/jbs-wear"
+          }
+        },
+        "logo_image_CG9pGj": {
+          "type": "logo_image",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Kaiwaka.jpg",
+            "link": "shopify://collections/kaiwaka"
+          }
+        },
+        "logo_image_BzFMMe": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/KingGee.jpg",
+            "link": "shopify://collections/kinggee"
+          }
+        },
+        "logo_image_YiibRA": {
+          "type": "logo_image",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Mack.png",
+            "link": "shopify://collections/mack"
+          }
+        },
+        "logo_image_hUXXUd": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/Magnum.jpg",
+            "link": "shopify://collections/magnum"
+          }
+        },
+        "logo_image_YWhbnP": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/Mongrel.png",
+            "link": "shopify://collections/mongrel"
+          }
+        },
+        "logo_image_h6waNy": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/NNT.jpg",
+            "link": "shopify://collections/nnt"
+          }
+        },
+        "logo_image_d3pCPc": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/NXP.WRK.jpg",
+            "link": "shopify://collections/nxp-wrk"
+          }
+        },
+        "logo_image_jTQVeJ": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/Oliver.jpg",
+            "link": "shopify://collections/oliver"
+          }
+        },
+        "logo_image_bK7jRd": {
+          "type": "logo_image",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Portwest.jpg",
+            "link": "shopify://collections/portwest"
+          }
+        },
+        "logo_image_8hLHCL": {
+          "type": "logo_image",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Prime-Mover.png",
+            "link": "shopify://collections/prime-mover"
+          }
+        },
+        "logo_image_aeV3MY": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/Pro-Choice.png",
+            "link": "shopify://collections/pro-choice"
+          }
+        },
+        "logo_image_NeGqH4": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/Rainbird.jpg",
+            "link": "shopify://collections/rainbird"
+          }
+        },
+        "logo_image_Jphmt4": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/Redback.jpg",
+            "link": "shopify://collections/redback"
+          }
+        },
+        "logo_image_BcGXXy": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/SafeStyle.jpg",
+            "link": "shopify://collections/safestyle-eyewear"
+          }
+        },
+        "logo_image_VFtygQ": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/Sqwincher.png",
+            "link": "shopify://collections/sqwincher"
+          }
+        },
+        "logo_image_imQ8Cc": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/Steel-Blue.jpg",
+            "link": "shopify://collections/steel-blue"
+          }
+        },
+        "logo_image_gwRmwG": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/Sundstrom.png",
+            "link": "shopify://collections/sundstrom"
+          }
+        },
+        "logo_image_7BwDFa": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/Syzmik.jpg",
+            "link": "shopify://collections/syzmik"
+          }
+        },
+        "logo_image_aXFnzH": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/3M.png",
+            "link": "shopify://collections/3m"
+          }
+        },
+        "logo_image_RfJQjP": {
+          "type": "logo_image",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/TRu-Workwear.png",
+            "link": "shopify://collections/tru-workwear"
+          }
+        },
+        "logo_image_4JJARg": {
+          "type": "logo_image",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Tuffa.png",
+            "link": "shopify://collections/tuffa"
+          }
+        },
+        "logo_image_rMAYxH": {
+          "type": "logo_image",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Ugly-Fish.png",
+            "link": "shopify://collections/ugly-fish"
+          }
+        },
+        "logo_image_UGKxJ6": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/Uvex.jpg",
+            "link": "shopify://collections/uvex"
+          }
+        },
+        "logo_image_RxJPfp": {
+          "type": "logo_image",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/xdmg-workwear-logo.jpg",
+            "link": "shopify://collections/x-dmg"
+          }
+        },
+        "logo_image_M6zYhx": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/Yes-Chef.jpg",
+            "link": "shopify://collections/yes-chef"
+          }
+        },
+        "logo_image_Yrac6K": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/Zadie.jpg",
+            "link": "shopify://collections/zadie"
+          }
+        }
+      },
+      "block_order": [
+        "logo_image_daxfHb",
+        "logo_image_CG9pGj",
+        "logo_image_BzFMMe",
+        "logo_image_YiibRA",
+        "logo_image_hUXXUd",
+        "logo_image_YWhbnP",
+        "logo_image_h6waNy",
+        "logo_image_d3pCPc",
+        "logo_image_jTQVeJ",
+        "logo_image_bK7jRd",
+        "logo_image_8hLHCL",
+        "logo_image_aeV3MY",
+        "logo_image_NeGqH4",
+        "logo_image_Jphmt4",
+        "logo_image_BcGXXy",
+        "logo_image_VFtygQ",
+        "logo_image_imQ8Cc",
+        "logo_image_gwRmwG",
+        "logo_image_7BwDFa",
+        "logo_image_aXFnzH",
+        "logo_image_RfJQjP",
+        "logo_image_4JJARg",
+        "logo_image_rMAYxH",
+        "logo_image_UGKxJ6",
+        "logo_image_RxJPfp",
+        "logo_image_M6zYhx",
+        "logo_image_Yrac6K"
+      ],
+      "custom_css": [
+        "{padding-left: 20px; padding-right: 20px;}"
+      ],
+      "settings": {
+        "title": "I-Z",
+        "logo_opacity": 100,
+        "divider": false
+      }
+    },
+    "rich_text_UX7Nm8": {
+      "type": "rich-text",
+      "blocks": {
+        "button_wXAgmF": {
+          "type": "button",
+          "settings": {
+            "link": "shopify://collections/all",
+            "link_text": "Start Shopping"
+          }
+        }
+      },
+      "block_order": [
+        "button_wXAgmF"
+      ],
+      "settings": {
+        "custom-class": "",
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    },
+    "rich_text_y4MQ7G": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_iAGkVk": {
+          "type": "heading",
+          "settings": {
+            "title": "About Our Brands"
+          }
+        },
+        "text_arjk9h": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>At Ausworkwear & Safety, we are dedicated to supplying premium-quality products from trusted, industry-leading brands. Our carefully curated range includes only the best in workwear, footwear, PPE, and safety gear, ensuring that you’re equipped with the most reliable and durable gear on the market. Whether you're on-site, in the office, or in the field, we understand the importance of safety, comfort, and performance, and we stand by the brands that meet our high standards.</p><p>As part of our commitment to excellence, we partner with brands that share our values of innovation, sustainability, and ethical manufacturing. </p><p>Explore our selection of trusted brands above and find the perfect gear for your needs.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_iAGkVk",
+        "text_arjk9h"
+      ],
+      "custom_css": [
+        "{background-color: #f9f9f9; padding-top: 80px; padding-bottom: 80px;}"
+      ],
+      "settings": {
+        "custom-class": "",
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    },
+    "request_demo_form_ALPGhD": {
+      "type": "request-demo-form",
+      "custom_css": [],
+      "settings": {
+        "title": "Get In Touch",
+        "text": "<p>If you're struggling to locate a particular product or brand on our wesbite, please use the form below and one of our friendly team members will reply within 24hrs (Mon-Fri).</p>",
+        "show_phone": true,
+        "narrow_column": true
+      }
+    }
+  },
+  "order": [
+    "slideshow_JMwTCT",
+    "main",
+    "text_columns_DgJ8kL",
+    "logo_list_DgLPqM",
+    "rich_text_Era4XJ",
+    "logo_list_tnaN3P",
+    "logo_list_eA9jEA",
+    "rich_text_UX7Nm8",
+    "rich_text_y4MQ7G",
+    "request_demo_form_ALPGhD"
+  ]
+}

@@ -1,0 +1,394 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "slideshow_gf6WV8": {
+      "type": "slideshow",
+      "blocks": {
+        "image_e4h8Ex": {
+          "type": "image",
+          "settings": {
+            "top_subheading": "",
+            "title": "Face Fit Testing for Respirators",
+            "title_size": 80,
+            "subheading": "Make sure your team’s mask actually seals properly. On-site or in-store face fit testing for tight-fitting respirators.",
+            "link": "https://totallyworkwearcairns.simplybook.me/v2/",
+            "link_text": "Book Face Fit Testing",
+            "link_2": "",
+            "link_text_2": "Enquire for On-Site Testing",
+            "color_accent": "rgba(0,0,0,0)",
+            "text_align": "vertical-center horizontal-center",
+            "image": "shopify://shop_images/image_4.png",
+            "parallax_direction": "top",
+            "overlay_opacity": 20
+          }
+        }
+      },
+      "block_order": [
+        "image_e4h8Ex"
+      ],
+      "name": "t:sections.slideshow.presets.hero_optional_slideshow.name",
+      "settings": {
+        "custom-class": "",
+        "section_height": "650px",
+        "mobile_height": "auto",
+        "parallax": false,
+        "style": "bars",
+        "autoplay": false,
+        "autoplay_speed": 5,
+        "lazyload_images": false
+      }
+    },
+    "text_with_icons_9gEzF6": {
+      "type": "text-with-icons",
+      "blocks": {
+        "text_block_Udej8x": {
+          "type": "text_block",
+          "settings": {
+            "icon": "ribbon",
+            "title": "",
+            "text": "<p>Certificates issued</p>"
+          }
+        },
+        "text_block_Rwfqin": {
+          "type": "text_block",
+          "settings": {
+            "icon": "truck",
+            "title": "",
+            "text": "<p>Fast bookings</p>"
+          }
+        },
+        "text_block_nCaBy3": {
+          "type": "text_block",
+          "settings": {
+            "icon": "package",
+            "title": "",
+            "text": "<p>Ideal for construction, manufacturing, trades, and warehousing</p>"
+          }
+        },
+        "text_block_iUV3pV": {
+          "type": "text_block",
+          "settings": {
+            "icon": "shield",
+            "title": "",
+            "text": "<p>Helps meet workplace <br/>safety requirements</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_Udej8x",
+        "text_block_Rwfqin",
+        "text_block_nCaBy3",
+        "text_block_iUV3pV"
+      ],
+      "name": "t:common.text_with_icons.presets.text_with_icons.name",
+      "settings": {
+        "custom-class": "cst-icon-face-pg",
+        "title": "",
+        "align_text": "center",
+        "desktop_columns_per_row": 4,
+        "icon_color": "#f7cf0f",
+        "button_label": "",
+        "button_link": "",
+        "divider": false
+      }
+    },
+    "text_and_image_iEAktj": {
+      "type": "text-and-image",
+      "name": "t:sections.text-and-image.presets.image_with_text.name",
+      "settings": {
+        "custom-class": "why-face-sec",
+        "image": "shopify://shop_images/image_4.png",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Why Face Fit Testing matters",
+        "text": "<p>If the seal fails, the protection fails.<br/>A tight-fitting respirator only works when it forms a proper seal to the wearer’s face. Face fit testing confirms the correct make, model and size for each person, reducing risk and supporting safer worksites.</p><ul><li>Confirms correct fit for each worker</li><li>Supports compliance and safety processes</li><li>Reduces discomfort, fogging, and mask failure</li><li>Helps standardise PPE across teams</li></ul>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "right",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true,
+        "lazyload_images": true
+      }
+    },
+    "text_and_image_iTnLGK": {
+      "type": "text-and-image",
+      "name": "t:sections.text-and-image.presets.image_with_text.name",
+      "settings": {
+        "custom-class": "cst-what-test-sec",
+        "image": "shopify://shop_images/image_4.png",
+        "image_mask": "none",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "What we test",
+        "text": "<p>Suitable for tight-fitting respirators<br/>We test workers who use:</p><ul><li>Half-face respirators</li><li>Full-face respirators</li><li>Disposable respirators that require a tight facial seal (where applicable)</li></ul><p><strong>Note panel (optional): </strong>Face fit testing is for <strong>tight-fitting</strong> respirators. Loose-fitting PAPRs and hoods don’t require the same fit test approach.</p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "left",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true,
+        "lazyload_images": true
+      }
+    },
+    "text_columns_rAewX6": {
+      "type": "text-columns",
+      "blocks": {
+        "text_block_P8R8tB": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/ChatGPT_Image_Feb_10_2026_04_00_24_PM.png",
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "In-store testing",
+            "text": "<p>Perfect for smaller teams or individual tradies.<br/><strong>Includes:</strong> fit assessment, test process, and documentation/certification.</p>",
+            "button_label": "Book In-Store",
+            "button_link": "",
+            "map": "",
+            "show-map": false
+          }
+        },
+        "text_block_R9PTyL": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/ChatGPT_Image_Feb_10_2026_04_02_03_PM.png",
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "On-site testing for teams",
+            "text": "<p>Best for larger crews and sites. We come to you and test staff efficiently across a booking window.<br/><strong>Includes:</strong> coordination support, group scheduling, and certification records.</p>",
+            "button_label": "Request On-Site Quote",
+            "button_link": "",
+            "map": "",
+            "show-map": false
+          }
+        }
+      },
+      "block_order": [
+        "text_block_P8R8tB",
+        "text_block_R9PTyL"
+      ],
+      "name": "t:sections.text-columns.presets.text_columns_with_images.name",
+      "settings": {
+        "custom-class": "cst-our-face-sec",
+        "title": "Our Face Fit Testing options",
+        "align_text": "center",
+        "divider": false
+      }
+    },
+    "text_columns_FLCarc": {
+      "type": "text-columns",
+      "blocks": {
+        "text_block_Ed9WhF": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/ChatGPT_Image_Feb_10_2026_04_28_37_PM.png",
+            "image_mask": "square",
+            "image_width": 650,
+            "title": "How it works",
+            "text": "<p><strong>Simple process, clear outcome</strong></p><ul><li><strong>Book a time</strong> (in-store or on-site)</li><li><strong>We run the test</strong> and identify the best-fitting respirator option</li><li><strong>You receive documentation</strong> for your records</li></ul><p><strong>Ongoing support</strong> if your team changes masks, grows, or needs retesting</p>",
+            "button_label": "",
+            "button_link": "",
+            "map": "",
+            "show-map": false
+          }
+        },
+        "text_block_UCLhHx": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/ChatGPT_Image_Feb_10_2026_04_28_32_PM.png",
+            "image_mask": "square",
+            "image_width": 650,
+            "title": "Who needs it",
+            "text": "<p>Built for industries where respiratory protection matters<br/> <strong>Industries we commonly support:</strong></p><ul><li>Construction and civil</li><li>Demolition and strip-out</li><li>Manufacturing</li><li>Warehousing and logistics</li><li>Mining and heavy industry</li><li>Trades: grinding, sanding, cutting, welding.</li><li>Facilities maintenance</li></ul>",
+            "button_label": "",
+            "button_link": "",
+            "map": "",
+            "show-map": false
+          }
+        },
+        "text_block_E8Crtn": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/ChatGPT_Image_Feb_10_2026_04_29_17_PM.png",
+            "image_mask": "square",
+            "image_width": 650,
+            "title": "When you should re-test",
+            "text": "<p>Retesting is recommended when things change<br/> <strong>Retesting may be needed if a worker:</strong></p><ul><li>Changes mask make/model/size</li><li>Has significant weight change</li><li>Has dental/facial surgery</li><li>Develops facial scarring</li><li>Changes facial hair status (beards can affect seal)</li></ul>",
+            "button_label": "",
+            "button_link": "",
+            "map": "",
+            "show-map": false
+          }
+        }
+      },
+      "block_order": [
+        "text_block_Ed9WhF",
+        "text_block_UCLhHx",
+        "text_block_E8Crtn"
+      ],
+      "name": "t:sections.text-columns.presets.text_columns_with_images.name",
+      "settings": {
+        "custom-class": "txt-col-face-pg",
+        "title": "",
+        "align_text": "left",
+        "divider": false
+      }
+    },
+    "faq_7c4dBQ": {
+      "type": "faq",
+      "blocks": {
+        "question_r8tjPa": {
+          "type": "question",
+          "settings": {
+            "title": "How long does a test take?",
+            "text": "<p>Most tests are quick per person, and we can plan efficient blocks for teams.</p>"
+          }
+        },
+        "question_x7gybB": {
+          "type": "question",
+          "settings": {
+            "title": "Do you supply respirators too?",
+            "text": "<p>Yes, we can recommend and supply suitable respirators and filters based on the result.</p>"
+          }
+        },
+        "question_WFTaYP": {
+          "type": "question",
+          "settings": {
+            "title": "Can you test an entire crew on-site?",
+            "text": "<p>Yes. We’ll propose a schedule and come to your site.</p>"
+          }
+        },
+        "question_BaMhKL": {
+          "type": "question",
+          "settings": {
+            "title": " What do we get after testing?",
+            "text": "<p>Documentation/certification for your WHS records (and a clear respirator match per worker).</p>"
+          }
+        },
+        "question_FiL7VG": {
+          "type": "question",
+          "settings": {
+            "title": "Can someone with a beard be tested?",
+            "text": "<p>Facial hair can prevent a proper seal for tight-fitting respirators. We’ll explain options during booking.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "question_r8tjPa",
+        "question_x7gybB",
+        "question_WFTaYP",
+        "question_BaMhKL",
+        "question_FiL7VG"
+      ],
+      "name": "t:sections.faq.presets.faq.name",
+      "settings": {
+        "title": "FAQs"
+      }
+    },
+    "rich_text_NpfNBW": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_yzDqTL": {
+          "type": "heading",
+          "settings": {
+            "title": "Ready to get your team tested?"
+          }
+        },
+        "text_NM6kRU": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>Book in-store or request an on-site visit for your crew.</p>"
+          }
+        },
+        "button_gGCggR": {
+          "type": "button",
+          "settings": {
+            "link": "",
+            "link_text": "Book Face Fit Testing",
+            "link1": "",
+            "link_text1": "Enquire for On-Site Testing"
+          }
+        }
+      },
+      "block_order": [
+        "heading_yzDqTL",
+        "text_NM6kRU",
+        "button_gGCggR"
+      ],
+      "name": "t:sections.rich-text.presets.rich_text.name",
+      "settings": {
+        "custom-class": "cst-book-sec",
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    },
+    "17707220479660073f": {
+      "type": "apps",
+      "blocks": {
+        "forms_inline_6P8rg9": {
+          "type": "shopify://apps/forms/blocks/inline/8744a304-fcb1-4347-b211-bb6b4759a76a",
+          "settings": {
+            "form_id": "866235",
+            "text_color": "#202020",
+            "button_background_color": "#f7cf0f",
+            "button_label_color": "#000000",
+            "links_color": "#1878b9",
+            "errors_color": "#e02229",
+            "text_alignment": "center",
+            "form_alignment": "center",
+            "padding_top": 10,
+            "padding_bottom": 24,
+            "padding_right": 0,
+            "padding_left": 0
+          }
+        }
+      },
+      "block_order": [
+        "forms_inline_6P8rg9"
+      ],
+      "settings": {
+        "full_width": false,
+        "space_around": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "slideshow_gf6WV8",
+    "text_with_icons_9gEzF6",
+    "text_and_image_iEAktj",
+    "text_and_image_iTnLGK",
+    "text_columns_rAewX6",
+    "text_columns_FLCarc",
+    "faq_7c4dBQ",
+    "rich_text_NpfNBW",
+    "17707220479660073f"
+  ]
+}

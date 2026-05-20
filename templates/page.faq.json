@@ -1,0 +1,176 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "rich_text_PfdPXH": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_nFtiBL": {
+          "type": "heading",
+          "settings": {
+            "title": "Help & Support"
+          }
+        },
+        "text_3AyrY4": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>We’re here to make your shopping experience as easy and stress-free as possible.<br/><br/>This page covers answers to our most commonly asked questions — from placing and tracking orders to returns, shipping, payments, and more.</p><p>Use the sections below to quickly find the information you need. If you can’t find what you’re looking for, feel free to <a href=\"/pages/contact-us\" title=\"Contact Us\">contact us</a> — we’re always happy to help.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_nFtiBL",
+        "text_3AyrY4"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    },
+    "faq": {
+      "type": "faq",
+      "blocks": {
+        "rich_text_DWJJeJ": {
+          "type": "rich-text",
+          "settings": {
+            "title": "Ordering",
+            "text": "",
+            "align_text": "left"
+          }
+        },
+        "faq-1": {
+          "type": "question",
+          "settings": {
+            "title": "<strong>How do I make a purchase on Ausworkwear.com.au?</strong>",
+            "text": "<p><strong>Step 1:</strong><br/>Start by finding the product you’re after. You can either browse by category using the top menu, or use the search feature in the top left corner of the screen (magnifying glass) to enter a product name, code, or brand.</p><p><strong>Step 2:</strong><br/>Once you’ve found the item you want, click <strong>Add to Cart</strong>.</p><p><strong>Step 3:</strong><br/>When you're ready to review your items, click the shopping cart icon in the top right corner of the screen. If you're happy to proceed, click <strong>Checkout</strong>.</p><p><strong>Step 4:</strong><br/>Enter your shipping details and choose your preferred shipping method. Be sure to provide a valid <strong>Phone Number</strong> in case we need to contact you about an issue relating to your order.</p><p><strong>Step 5:</strong><br/>Select your preferred payment method and enter any discount codes if applicable.</p><p><strong>Step 6:</strong><br/>Once all information is entered, click <strong>Place Order</strong>. You’ll receive an email confirming your order, along with your shipping details.</p>"
+          }
+        },
+        "question_FExnft": {
+          "type": "question",
+          "settings": {
+            "title": "<strong>Do I need to have an account before placing an order?</strong>",
+            "text": "<p>No, you don’t need an account to shop online with Ausworkwear & Safety — you can simply check out as a guest.<br/><br/>However, if you have an ABN, you can register for a Trade Account to access exclusive offers, promotions, and trade pricing on selected products.</p>"
+          }
+        },
+        "rich_text_tUCMqN": {
+          "type": "rich-text",
+          "settings": {
+            "title": "Payment",
+            "text": "",
+            "align_text": "left"
+          }
+        },
+        "faq-2": {
+          "type": "question",
+          "settings": {
+            "title": "<strong>What payment methods are accepted for online orders?</strong>",
+            "text": "<p>We accept the following payment methods for all online purchases:</p><ul><li>Credit Card (Visa, Mastercard, Amex)</li><li>PayPal</li><li>Afterpay</li><li>Zip</li><li>Shop Pay</li></ul><p>All payments are securely processed through encrypted payment gateways. Ausworkwear & Safety does not store or have access to your card details at any time. This ensures a safe and secure online shopping experience.<br/><br/>If paying by credit card, please ensure your billing address matches the address listed on your bank statement. If you’d like your order delivered to a different location, be sure to update the shipping address during checkout.<br/><br/>Once you've reviewed your order on the final checkout page, click Proceed to Payment. After completing your payment, you'll receive an email confirmation, and your order will be processed for shipping.</p>"
+          }
+        },
+        "rich_text_WfP8ey": {
+          "type": "rich-text",
+          "settings": {
+            "title": "Delivery",
+            "text": "",
+            "align_text": "left"
+          }
+        },
+        "question_CEK8Gt": {
+          "type": "question",
+          "settings": {
+            "title": "<strong>Where do you deliver to?</strong>",
+            "text": "<p>Ausworkwear & Safety delivers Australia-wide, as well as to New Zealand.</p><p>For international customers outside of Australia and New Zealand, please <a href=\"/pages/contact-us\" title=\"Contact Us\">contact us</a> before placing an order to confirm if delivery to your region is available.</p>"
+          }
+        },
+        "question_98j3B6": {
+          "type": "question",
+          "settings": {
+            "title": "<strong>How much is delivery?</strong>",
+            "text": "<p><strong>Australian Shipping</strong></p><ul><li>We offer <strong>free shipping</strong> on orders over $89 to all capital cities across Australia.</li><li>Orders under $89 will incur a <strong>flat rate fee of $12.50</strong>.</li><li><em>Please note:</em> Big & bulky items or deliveries to regional areas may incur additional charges. If applicable, you’ll be notified before dispatch.</li></ul><p><strong>New Zealand Shipping</strong></p><ul><li>All New Zealand orders incur a <strong>flat rate fee of $23.00</strong>.</li><li>Big & bulky items may attract additional charges — you’ll be advised prior to dispatch.</li></ul>"
+          }
+        },
+        "question_4cPjfD": {
+          "type": "question",
+          "settings": {
+            "title": "<strong>What is Click & Collect?</strong>",
+            "text": "<p>Click & Collect is a <strong>free service</strong> offered by Ausworkwear & Safety that lets you skip delivery times and pick up your order in person.</p><p>When placing an order online, simply select <strong>Click & Collect</strong> as your preferred delivery method at the checkout. You’ll then be able to collect your items from one of our participating <a href=\"/pages/locations\" title=\"Locations\">locations</a>.</p><p>You’ll receive a notification when your order is ready for collection.</p>"
+          }
+        },
+        "question_zdiBjT": {
+          "type": "question",
+          "settings": {
+            "title": "<strong>How can I track my order?</strong>",
+            "text": "<p>Once your order has been dispatched, you’ll receive a shipping confirmation email with a tracking number and a link to follow your delivery in real-time.</p><p>For the best tracking experience, we recommend using the <strong>Shop app</strong> — it provides live updates and notifies you every step of the way.</p><p>You can also log into your <strong>Ausworkwear & Safety</strong> account to check your order status and tracking details.</p><p>If you haven’t received your tracking email or need assistance, please <a href=\"/pages/contact-us\" title=\"Contact Us\">contact us</a> and we’ll be happy to help.</p>"
+          }
+        },
+        "rich_text_YnNFRe": {
+          "type": "rich-text",
+          "settings": {
+            "title": "Returns",
+            "text": "",
+            "align_text": "left"
+          }
+        },
+        "faq-4": {
+          "type": "question",
+          "settings": {
+            "title": "<strong>How do I make a return?</strong>",
+            "text": "<p>We have a <strong>30-day return policy</strong>, which means you have 30 days from the date you receive your item to request a return.<br/><br/>To be eligible, items must be:</p><ul><li>Unworn or unused</li><li>In their original packaging</li><li>In the same condition as when you received them</li><li>Accompanied by the original receipt or proof of purchase</li></ul><p>To start a return, please visit our <a href=\"/pages/returns-exchanges\" title=\"Returns & Exchanges\">Returns & Exchanges</a> page and follow the instructions provided.<br/><br/>Please note: Items that are damaged, used, or not in resellable condition may not be accepted. Store credits issued for approved returns are valid for 12 months. Credits not used within this time will be void. We are not responsible for returns lost or damaged in transit.</p>"
+          }
+        },
+        "question_FkamQ8": {
+          "type": "question",
+          "settings": {
+            "title": "<strong>I have received faulty or damaged items, what do I do?</strong>",
+            "text": "<p>Please refer to our <a href=\"/pages/returns-exchanges\" title=\"Returns & Exchanges\">Returns & Exchanges</a> page for more information.</p>"
+          }
+        },
+        "question_gqj4Lx": {
+          "type": "question",
+          "settings": {
+            "title": "<strong>How do I modify or cancel my online order?</strong>",
+            "text": "<p>You can modify or cancel your online order <strong>as long as it hasn’t been dispatched</strong>.<br/><br/>To request a change, please contact our friendly team during business hours (Monday to Friday) on <a href=\"tel:+611300287723\" title=\"tel:+611300287723\">1300 287 723</a> and have your order number ready.<br/><br/>If your order has already been dispatched, you may still be able to return the items, provided they are in original condition and packaging. Return freight will be at your expense, and a restocking fee may apply depending on the supplier’s terms.<br/><br/>For more details, please visit our <a href=\"/pages/returns-exchanges\" title=\"Returns & Exchanges\">Returns & Exchanges</a> page.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "rich_text_DWJJeJ",
+        "faq-1",
+        "question_FExnft",
+        "rich_text_tUCMqN",
+        "faq-2",
+        "rich_text_WfP8ey",
+        "question_CEK8Gt",
+        "question_98j3B6",
+        "question_4cPjfD",
+        "question_zdiBjT",
+        "rich_text_YnNFRe",
+        "faq-4",
+        "question_FkamQ8",
+        "question_gqj4Lx"
+      ],
+      "settings": {
+        "title": ""
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_PfdPXH",
+    "faq"
+  ]
+}

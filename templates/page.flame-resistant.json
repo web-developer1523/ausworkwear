@@ -1,0 +1,175 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "slideshow_jJnHgQ": {
+      "type": "slideshow",
+      "blocks": {
+        "image_hRTDVf": {
+          "type": "image",
+          "settings": {
+            "top_subheading": "",
+            "title": "Flame Resistant\n& Arc Rated Clothing",
+            "title_size": 60,
+            "subheading": "",
+            "link": "",
+            "link_text": "",
+            "link_2": "",
+            "link_text_2": "",
+            "color_accent": "rgba(0,0,0,0)",
+            "text_align": "vertical-center horizontal-center",
+            "image": "shopify://shop_images/Fire-Resistant-ARC-Rated-Clothing-Banner-3.jpg",
+            "parallax_direction": "top",
+            "overlay_opacity": 0
+          }
+        }
+      },
+      "block_order": [
+        "image_hRTDVf"
+      ],
+      "settings": {
+        "section_height": "450px",
+        "mobile_height": "250px",
+        "parallax": true,
+        "style": "bars",
+        "autoplay": false,
+        "autoplay_speed": 5,
+        "lazyload_images": true
+      }
+    },
+    "rich_text_MDyFJr": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_8tMaY6": {
+          "type": "heading",
+          "settings": {
+            "title": "Safety Beyond the Flames"
+          }
+        }
+      },
+      "block_order": [
+        "heading_8tMaY6"
+      ],
+      "custom_css": [
+        "{margin-bottom: 40px;}"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    },
+    "rich_text_P397Rr": {
+      "type": "rich-text",
+      "blocks": {
+        "text_Agj3Hk": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>Ausworkwear & Safety is a  specialist in Flame Resistant (FR) and Arc Rated (ARC) clothing and accessories, offering a range of safety solutions meticulously designed for the harsh environments of industries such as oil and gas, electrical, welding, and firefighting across Australia and New Zealand. Our FR and ARC products are not only crafted to resist ignition and provide sustained protection in extreme conditions but are also proudly made locally in Australia, supporting local craftmanship and ensuring quality control.</p><p></p><p>Our commitment to the highest safety standards is unwavering, with all our garments meeting rigorous certifications and standards, ensuring that we don't just meet but exceed industry requirements. The PPE1, PPE2, and NENS09 rated clothing we supply significantly reduces the risk of burns and injuries, thereby protecting workers' lives.</p><p>By partnering with Ausworkwear & Safety, you ensure compliance with the following certifications and standards:</p>"
+          }
+        },
+        "text_KWCmbA": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<ul><li>Quality Control ISO9001:2015</li><li>Wildland Firefighting AS/NZS 4824:2006</li><li>Structural Firefighting AS/NZS 4967:2009</li><li>Registered and Approved with Ethical Clothing Australia</li></ul>"
+          }
+        },
+        "text_cM7VaB": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>In addition to our safety credentials, we understand that a proper fit is crucial for both comfort and safety. Therefore, we offer bespoke in-store and on-site fittings, tailored to your team's needs. With Ausworkwear & Safety, you're not just purchasing protective gear; you're investing in a comprehensive safety service that brings peace of mind to those in hazardous work environments.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_Agj3Hk",
+        "text_KWCmbA",
+        "text_cM7VaB"
+      ],
+      "settings": {
+        "align_text": "left",
+        "narrow_column": true,
+        "divider": false
+      }
+    },
+    "rich_text_WceXnD": {
+      "type": "rich-text",
+      "blocks": {
+        "button_dyTiL9": {
+          "type": "button",
+          "settings": {
+            "link": "shopify://pages/contact-us",
+            "link_text": "REQUEST ASSISATANCE"
+          }
+        }
+      },
+      "block_order": [
+        "button_dyTiL9"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    },
+    "featured_collection_x8iRGY": {
+      "type": "featured-collection",
+      "settings": {
+        "title": "FR & ARC Products",
+        "home_featured_products": "fire-resistant-arc-flash-workwear",
+        "per_row": 4,
+        "rows": 2,
+        "mobile_scrollable": true,
+        "view_all": false,
+        "divider": false
+      }
+    },
+    "rich_text_9WfrPw": {
+      "type": "rich-text",
+      "blocks": {
+        "button_NqYd9y": {
+          "type": "button",
+          "settings": {
+            "link": "shopify://collections/flame-resistant",
+            "link_text": "VIEW ALL"
+          }
+        }
+      },
+      "block_order": [
+        "button_NqYd9y"
+      ],
+      "custom_css": [
+        "{margin-top: -60px;}"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    }
+  },
+  "order": [
+    "main",
+    "slideshow_jJnHgQ",
+    "rich_text_MDyFJr",
+    "rich_text_P397Rr",
+    "rich_text_WceXnD",
+    "featured_collection_x8iRGY",
+    "rich_text_9WfrPw"
+  ]
+}

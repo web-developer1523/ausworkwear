@@ -1,0 +1,205 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "slideshow_amUjVH": {
+      "type": "slideshow",
+      "blocks": {
+        "image_kTQ8UV": {
+          "type": "image",
+          "settings": {
+            "top_subheading": "",
+            "title": "",
+            "title_size": 80,
+            "subheading": "",
+            "link": "",
+            "link_text": "",
+            "link_2": "",
+            "link_text_2": "",
+            "color_accent": "rgba(0,0,0,0)",
+            "text_align": "vertical-center horizontal-center",
+            "image": "shopify://shop_images/Add_a_heading_2_99575312-01b4-4b2f-af9b-cb4a72daf47b.png",
+            "image_mobile": "shopify://shop_images/unnamed_7.png",
+            "parallax_direction": "top",
+            "overlay_opacity": 0
+          }
+        }
+      },
+      "block_order": [
+        "image_kTQ8UV"
+      ],
+      "name": "t:sections.slideshow.presets.hero_optional_slideshow.name",
+      "settings": {
+        "custom-class": "",
+        "section_height": "natural",
+        "mobile_height": "auto",
+        "parallax": false,
+        "style": "bars",
+        "autoplay": false,
+        "autoplay_speed": 5,
+        "lazyload_images": true
+      }
+    },
+    "rich_text_fkhLcN": {
+      "type": "rich-text",
+      "blocks": {
+        "text_wMMaJk": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<h2>Join the Ausworkwear & Safety Team</h2><p>At AusWorkwear & Safety, we’re always on the lookout for great people who share our passion for helping tradies, businesses, and communities stay safe and look good on the job. Whether you’re after flexible casual work or a steady part-time role, we offer a friendly team environment, great staff discounts, and real opportunities to grow.</p><p>If you’ve got a positive attitude, enjoy working with people, and take pride in great customer service — we’d love to hear from you.</p>"
+          }
+        },
+        "text_4zaLry": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<h2>Current Opportunities </h2><h3>Casual Retail Assistant – Morwell</h3><p>We’re looking for an energetic team member to join our Morwell store. You’ll be assisting customers, maintaining stock, and ensuring our store looks its best.<br/> <strong>Requirements:</strong> Must be available to work Saturdays.<br/> <strong>Type:</strong> Casual<br/> <strong>Location:</strong> Morwell, VIC<br/> [<strong>Apply Now</strong>] - EMAIL LINK TO - office@bundarapark.com.au</p><h3>Permanent Part-Time Retail Assistant – Yatala</h3><p>Join our friendly Yatala team in a steady part-time role. You’ll work closely with customers and help keep the store running smoothly.<br/> <strong>Schedule:</strong> Monday, Tuesday, Wednesday 7am–3pm, plus every second Saturday<br/> <strong>Type:</strong> Permanent Part-Time<br/> <strong>Location:</strong> Yatala, QLD<br/> [<strong>Apply Now</strong>] EMAIL LINK TO - office@bundarapark.com.au</p><h3>Casual Retail Assistant – Slacks Creek / Macgregor</h3><p>We have casual retail positions available across our Slacks Creek and Macgregor stores over the Christmas–New Year period. Great for those wanting flexible hours during the summer season.<br/> <strong>Type:</strong> Casual (Christmas / New Year)<br/> <strong>Location:</strong> Slacks Creek / Macgregor, QLD<br/> [<strong>Apply Now</strong>] EMAIL LINK TO - office@bundarapark.com.au</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_wMMaJk",
+        "text_4zaLry"
+      ],
+      "name": "t:sections.rich-text.presets.rich_text.name",
+      "settings": {
+        "custom-class": "career-page-richtext",
+        "align_text": "left",
+        "narrow_column": false,
+        "divider": false
+      }
+    },
+    "logo_list_wKkzER": {
+      "type": "logo-list",
+      "blocks": {
+        "logo_image_WEmCaa": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/Linkedin-Logo-e1660320077673.png",
+            "link": "https://www.linkedin.com/company/ausworkwear-&-safety"
+          }
+        }
+      },
+      "block_order": [
+        "logo_image_WEmCaa"
+      ],
+      "name": "t:sections.logo-list.presets.logo_list.name",
+      "settings": {
+        "title": "Follow us on",
+        "logo_opacity": 100,
+        "divider": false
+      }
+    },
+    "faq_M4dfah": {
+      "type": "faq",
+      "blocks": {
+        "question_rWdKT9": {
+          "type": "question",
+          "settings": {
+            "title": "1. What types of roles are available at AusWorkwear & Safety?",
+            "text": "<p>We regularly offer <strong>casual and part-time retail positions</strong> across our store network. Roles include customer service, sales support, merchandising, and stock management. Each position provides hands-on retail experience in a supportive team environment.</p>"
+          }
+        },
+        "question_8YVMgj": {
+          "type": "question",
+          "settings": {
+            "title": "2. Do I need retail experience to apply?",
+            "text": "<p>Previous retail or customer service experience is helpful but not essential. We look for <strong>positive attitude, reliability, and a willingness to learn.</strong> Full training is provided for all team members.</p>"
+          }
+        },
+        "question_zBxQED": {
+          "type": "question",
+          "settings": {
+            "title": "3. How do I apply for a job?",
+            "text": "<p>To apply, email your <strong>CV and a short cover note</strong> to careers@ausworkwear.com.au. Make sure to include the <strong>role and store location</strong> you’re applying for. You can also drop your CV into your nearest AusWorkwear & Safety store.</p>"
+          }
+        },
+        "question_7JBL3m": {
+          "type": "question",
+          "settings": {
+            "title": "4. Where are AusWorkwear & Safety stores located?",
+            "text": "<p>We have stores across <strong>Victoria, Queensland, and New South Wales</strong>, including locations like Morwell, Yatala, Slacks Creek, and Macgregor. Check our Store Locator to find one near you.</p>"
+          }
+        },
+        "question_gem4Tn": {
+          "type": "question",
+          "settings": {
+            "title": "5. What’s it like working at AusWorkwear & Safety?",
+            "text": "<p>Our team culture is friendly, supportive, and hands-on. You’ll be helping tradies, businesses, and locals stay equipped and compliant. Staff enjoy <strong>flexible hours, product discounts, and opportunities to grow</strong> within the company.</p>"
+          }
+        },
+        "question_KUB9VC": {
+          "type": "question",
+          "settings": {
+            "title": "6. Do you offer seasonal or holiday work?",
+            "text": "<p>Yes. We often have <strong>casual Christmas and New Year roles</strong> available across multiple locations — perfect for students or anyone looking for extra hours during the holiday season.</p>"
+          }
+        },
+        "question_3mYKgM": {
+          "type": "question",
+          "settings": {
+            "title": "7. Can I work weekends only?",
+            "text": "<p>Some stores, like <strong>Morwell</strong>, specifically require <strong>Saturday availability.</strong> If you’re only available weekends, mention that in your application — we’ll do our best to match you to suitable shifts.</p>"
+          }
+        },
+        "question_y8KHpx": {
+          "type": "question",
+          "settings": {
+            "title": "8. Will I receive training?",
+            "text": "<p>Absolutely. All new team members complete an <strong>on-site induction and product training</strong> to help you learn our brands, safety standards, and customer service approach.</p>"
+          }
+        },
+        "question_nd8cUH": {
+          "type": "question",
+          "settings": {
+            "title": "9. Is there room to grow within the company?",
+            "text": "<p>Yes. Many of our store managers started as casual retail assistants. We’re part of Australia’s largest independent workwear network, offering great pathways into <strong>management, merchandising, and B2B sales roles.</strong></p>"
+          }
+        },
+        "question_Q4n4At": {
+          "type": "question",
+          "settings": {
+            "title": "10. How will I know if my application has been received?",
+            "text": "<p>Once you email your application, our hiring team or store manager will review it and contact shortlisted applicants directly to arrange an interview.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "question_rWdKT9",
+        "question_8YVMgj",
+        "question_zBxQED",
+        "question_7JBL3m",
+        "question_gem4Tn",
+        "question_KUB9VC",
+        "question_3mYKgM",
+        "question_y8KHpx",
+        "question_nd8cUH",
+        "question_Q4n4At"
+      ],
+      "name": "t:sections.faq.presets.faq.name",
+      "settings": {
+        "title": "Frequently Asked Questions"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "slideshow_amUjVH",
+    "rich_text_fkhLcN",
+    "logo_list_wKkzER",
+    "faq_M4dfah"
+  ]
+}

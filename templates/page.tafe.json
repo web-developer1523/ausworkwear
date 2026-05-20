@@ -1,0 +1,144 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "slideshow_eHDQ3G": {
+      "type": "slideshow",
+      "blocks": {
+        "image_LmDF9Y": {
+          "type": "image",
+          "settings": {
+            "top_subheading": "",
+            "title": "",
+            "title_size": 80,
+            "subheading": "",
+            "link": "",
+            "link_text": "",
+            "link_2": "",
+            "link_text_2": "",
+            "color_accent": "rgba(0,0,0,0)",
+            "text_align": "vertical-center horizontal-center",
+            "image": "shopify://shop_images/TAFE_BANNER_1905_x_550_px_1902_x_720_px.png",
+            "parallax_direction": "top",
+            "overlay_opacity": 0
+          }
+        }
+      },
+      "block_order": [
+        "image_LmDF9Y"
+      ],
+      "custom_css": [],
+      "name": "t:sections.slideshow.presets.hero_optional_slideshow.name",
+      "settings": {
+        "custom-class": "",
+        "section_height": "natural",
+        "mobile_height": "250px",
+        "parallax": false,
+        "style": "bars",
+        "autoplay": false,
+        "autoplay_speed": 5,
+        "lazyload_images": true
+      }
+    },
+    "rich_text_47TcGt": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_qNBtJc": {
+          "type": "heading",
+          "settings": {
+            "title": " GEAR UP FOR YOUR TRADE JOURNEY"
+          }
+        }
+      },
+      "block_order": [
+        "heading_qNBtJc"
+      ],
+      "name": "t:sections.rich-text.presets.rich_text.name",
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    },
+    "rich_text_9rDxjt": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_4zBhTE": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "title": " GEAR UP FOR YOUR TRADE JOURNEY"
+          }
+        },
+        "text_CnVnEB": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<h3>Win a $500 Tradie Starter Pack!</h3><p>Starting your trade career? We’ve got your back.</p><p>Ausworkwear & Safety is giving TAFE students the ultimate head start — a $500 Tradie Starter Pack packed with quality gear to kick off your apprenticeship in style and safety.</p><h3><strong>What You’ll Win</strong></h3><p>Get kitted out with workwear and safety essentials from top brands like FXD, Blundstone, and Steel Blue. </p><p>Whether you’re on the tools or in training, we’ll make sure you look the part and stay protected.</p><h3><strong>How to Enter</strong></h3><p>Fill out the quick entry form below </p><p>Keep an eye on your inbox - you could be our next winner!</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_4zBhTE",
+        "text_CnVnEB"
+      ],
+      "name": "t:sections.rich-text.presets.rich_text.name",
+      "settings": {
+        "align_text": "left",
+        "narrow_column": true,
+        "divider": false
+      }
+    },
+    "contact_form_4VPaEk": {
+      "type": "contact-form",
+      "name": "t:sections.contact-form.presets.contact_form.name",
+      "settings": {
+        "title": "",
+        "text": "",
+        "show_phone": false,
+        "narrow_column": true
+      }
+    },
+    "rich_text_feCgi3": {
+      "type": "rich-text",
+      "blocks": {
+        "text_JrfEeY": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<h3>Why Ausworkwear & Safety?</h3><p>We’ve been outfitting Australia’s tradies for over 25 years, from the job site to the workshop, we know what it takes to get the job done.</p><p>With stores across VIC, NSW and QLD plus our new online store, we make gearing up easy, wherever your trade takes you.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_JrfEeY"
+      ],
+      "name": "t:sections.rich-text.presets.rich_text.name",
+      "settings": {
+        "align_text": "left",
+        "narrow_column": true,
+        "divider": false
+      }
+    }
+  },
+  "order": [
+    "main",
+    "slideshow_eHDQ3G",
+    "rich_text_47TcGt",
+    "rich_text_9rDxjt",
+    "contact_form_4VPaEk",
+    "rich_text_feCgi3"
+  ]
+}

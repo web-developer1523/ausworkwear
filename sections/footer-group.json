@@ -1,0 +1,170 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "type": "footer",
+  "name": "t:sections.footer-group.name",
+  "sections": {
+    "rich_text_VQYMRk": {
+      "type": "rich-text",
+      "blocks": {
+        "text_az7hh6": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": false,
+            "text": "<p><strong>ALL PRICES INCLUDE GST & ARE SUBJECT TO CHANGE WITHOUT NOTICE. DELIVERY FEES MAY APPLY. </strong><a href=\"/policies/shipping-policy\" title=\"Shipping Policy\"><strong>[ MORE ]</strong></a></p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_az7hh6"
+      ],
+      "custom_css": [
+        "{background-color: #ed1f26; font-size: 12px; margin: 0px; padding: 10px;}"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    },
+    "footer-promotions": {
+      "type": "footer-promotions",
+      "blocks": {
+        "footer-promotions-0": {
+          "type": "promotion",
+          "settings": {
+            "enable_image": true,
+            "image_mask": "none",
+            "title": "Site-wide promotion",
+            "text": "<p>Use this section to promote content throughout every page of your site. Add images for further impact.</p>",
+            "button_label": "Optional button",
+            "button_link": ""
+          }
+        },
+        "footer-promotions-1": {
+          "type": "promotion",
+          "settings": {
+            "enable_image": true,
+            "image_mask": "none",
+            "title": "Site-wide promotion",
+            "text": "<p>Use this section to promote content throughout every page of your site. Add images for further impact.</p>",
+            "button_label": "Optional button",
+            "button_link": ""
+          }
+        },
+        "footer-promotions-2": {
+          "type": "promotion",
+          "settings": {
+            "enable_image": true,
+            "image_mask": "none",
+            "title": "Site-wide promotion",
+            "text": "<p>Use this section to promote content throughout every page of your site. Add images for further impact.</p>",
+            "button_label": "Optional button",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "footer-promotions-0",
+        "footer-promotions-1",
+        "footer-promotions-2"
+      ],
+      "disabled": true,
+      "settings": {
+        "hide_homepage": false
+      }
+    },
+    "footer": {
+      "type": "footer",
+      "blocks": {
+        "footer-0": {
+          "type": "logo_social",
+          "disabled": true,
+          "settings": {
+            "logo": "shopify://shop_images/2025-AWW-Logo-White-Text.png",
+            "desktop_logo_height": 70,
+            "container_width": 20
+          }
+        },
+        "footer-1": {
+          "type": "menu",
+          "settings": {
+            "show_footer_title": true,
+            "menu": "ausworkwear",
+            "container_width": 20
+          }
+        },
+        "menu_pezJL9": {
+          "type": "menu",
+          "settings": {
+            "show_footer_title": true,
+            "menu": "profile",
+            "container_width": 20
+          }
+        },
+        "menu_fpMBLU": {
+          "type": "menu",
+          "settings": {
+            "show_footer_title": true,
+            "menu": "support",
+            "container_width": 20
+          }
+        },
+        "menu_wGXraB": {
+          "type": "menu",
+          "settings": {
+            "show_footer_title": true,
+            "menu": "legal",
+            "container_width": 20
+          }
+        },
+        "menu_7dTRtV": {
+          "type": "menu",
+          "settings": {
+            "show_footer_title": true,
+            "menu": "popular-workwear",
+            "container_width": 25
+          }
+        },
+        "newsletter_6bjdhf": {
+          "type": "newsletter",
+          "settings": {
+            "show_footer_title": true,
+            "title": "Sign up and save",
+            "text": "<p>Subscribe to get special offers, free giveaways, and once-in-a-lifetime deals.</p>",
+            "container_width": 25
+          }
+        }
+      },
+      "block_order": [
+        "footer-0",
+        "footer-1",
+        "menu_pezJL9",
+        "menu_fpMBLU",
+        "menu_wGXraB",
+        "menu_7dTRtV",
+        "newsletter_6bjdhf"
+      ],
+      "settings": {
+        "show_locale_selector": false,
+        "show_currency_selector": true,
+        "show_currency_flags": true,
+        "show_payment_icons": true,
+        "show_copyright": true,
+        "copyright_text": "| ABN: 85 004 688 475"
+      }
+    }
+  },
+  "order": [
+    "rich_text_VQYMRk",
+    "footer-promotions",
+    "footer"
+  ]
+}

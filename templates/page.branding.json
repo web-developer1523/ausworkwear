@@ -1,0 +1,316 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "slideshow_67dgJw": {
+      "type": "slideshow",
+      "blocks": {
+        "image_nXQaLp": {
+          "type": "image",
+          "settings": {
+            "top_subheading": "",
+            "title": "",
+            "title_size": 80,
+            "subheading": "",
+            "link": "",
+            "link_text": "",
+            "link_2": "",
+            "link_text_2": "",
+            "color_accent": "rgba(0,0,0,0)",
+            "text_align": "vertical-center horizontal-center",
+            "image": "shopify://shop_images/CUSTOM_PROMO_Instagram_Post_45_1.png",
+            "parallax_direction": "top",
+            "overlay_opacity": 0
+          }
+        }
+      },
+      "block_order": [
+        "image_nXQaLp"
+      ],
+      "name": "t:sections.slideshow.presets.hero_optional_slideshow.name",
+      "settings": {
+        "custom-class": "",
+        "section_height": "450px",
+        "mobile_height": "auto",
+        "parallax": true,
+        "style": "bars",
+        "autoplay": true,
+        "autoplay_speed": 5,
+        "lazyload_images": true
+      }
+    },
+    "rich_text_fggNiU": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_gyzNCa": {
+          "type": "heading",
+          "settings": {
+            "title": "Custom Branded Workwear"
+          }
+        },
+        "text_3e7trP": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>At AusWorkwear & Safety, we make it easy to kit out your crew with professional                                    branded uniforms.</p><p>From helping you choose the right gear to applying your logo, we handle the whole process. Whether you’re ordering for a small team or rolling out uniforms across multiple sites, we simplify the process so you can focus on running your business.</p><p>Our team will guide you through the best workwear options based on your industry, budget and branding requirements. Once you’ve selected your garments, we apply your logo using high-quality branding methods including embroidery, screen printing and heat transfer.<br/></p><p><strong>The result?</strong><br/>Clean, professional uniforms your team will be proud to wear.</p>"
+          }
+        },
+        "button_eJ8Txg": {
+          "type": "button",
+          "settings": {
+            "link": "",
+            "link_text": "Get a Free Quote",
+            "link1": "",
+            "link_text1": ""
+          }
+        }
+      },
+      "block_order": [
+        "heading_gyzNCa",
+        "text_3e7trP",
+        "button_eJ8Txg"
+      ],
+      "name": "t:sections.rich-text.presets.rich_text.name",
+      "settings": {
+        "custom-class": "rich-btranding",
+        "align_text": "left",
+        "narrow_column": true,
+        "divider": false
+      }
+    },
+    "text_and_image_AqEekU": {
+      "type": "text-and-image",
+      "name": "t:sections.text-and-image.presets.image_with_text.name",
+      "settings": {
+        "custom-class": "",
+        "image": "shopify://shop_images/k55018_ona_1.webp",
+        "image_mask": "none",
+        "image2": "shopify://shop_images/k55018_ona_2.webp",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Embroidery",
+        "text": "<p>Embroidery stitches your logo directly into the garment using coloured thread.</p><p><strong>Why choose embroidery<br/><br/>Pros                                                                          <br/></strong>• Extremely durable<br/>• Professional, premium finish<br/>• Perfect for chest logos on polos, shirts and jackets</p><p><strong>Things to consider<br/></strong>• Not ideal for very detailed logos<br/>• Limited to thread colour options</p><p>Turnaround times are typically 5–7 business days depending on quantity.</p><p>Pricing varies depending on logo size, stitch count and order quantity.</p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "right",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true,
+        "lazyload_images": true
+      }
+    },
+    "text_and_image_cJehUh": {
+      "type": "text-and-image",
+      "name": "t:sections.text-and-image.presets.image_with_text.name",
+      "settings": {
+        "custom-class": "",
+        "image": "shopify://shop_images/P413US_Talent_Black_Grey_01_DJbuURR.jpg",
+        "image_mask": "none",
+        "image2": "shopify://shop_images/P413US_Talent_Black_Red_01_7snI0yX.jpg",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Screen Printing",
+        "text": "<p>Screen printing applies ink directly onto the garment to reproduce your logo.</p><p><strong>Why choose screen printing</strong></p><p><strong>Pros<br/></strong>• Great for larger logos<br/>• Accurate colour matching<br/>• Perfect for high-volume orders</p><p><strong>Things to consider<br/></strong>• Setup required for each design<br/>• Best suited for larger runs</p><p>Screen printing is ideal for t-shirts, hoodies and promotional uniforms.</p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "left",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true,
+        "lazyload_images": true
+      }
+    },
+    "text_and_image_TWHWmE": {
+      "type": "text-and-image",
+      "name": "t:sections.text-and-image.presets.image_with_text.name",
+      "settings": {
+        "custom-class": "",
+        "image": "shopify://shop_images/images.jpg",
+        "image_mask": "none",
+        "image2": "shopify://shop_images/P313LS_bProduct_Ash_Black_01_skJkMXj.jpg",
+        "image2_mask": "none",
+        "subtitle": "",
+        "title": "Heat Transfer",
+        "text": "<p>Heat transfer uses specialised film that is pressed onto garments using heat and pressure.</p><p><strong>Why choose heat transfer</strong></p><p><strong>Pros<br/></strong>• Perfect for small runs<br/>• Great for detailed logos and multi-colour designs<br/>• Clean modern finish</p><p><strong>Things to consider<br/></strong>• Not as durable as embroidery for heavy industrial use</p><p><strong>This method works well for sportswear, lightweight uniforms and quick turnaround jobs.</strong></p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "50",
+        "layout": "right",
+        "divider": false,
+        "top_padding": true,
+        "bottom_padding": true,
+        "lazyload_images": true
+      }
+    },
+    "rich_text_MFzUaN": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_nefVWM": {
+          "type": "heading",
+          "settings": {
+            "title": "How the Process Works"
+          }
+        },
+        "text_YEzWPE": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p><strong>1. Choose Your Workwear</strong></p><p>Select from leading brands like FXD, Hard Yakka, King Gee, Bisley and more.<br/>Our team can recommend the best garments for your industry.</p><p><strong>2. Send Us Your Logo</strong></p><p>Upload your logo or send it through. We’ll prepare a digital mock-up showing exactly how it will look on the garment.</p><p><strong>3. Approve Your Mock-up</strong></p><p>Once you’re happy with the placement and sizing, we move your order into production.</p><p><strong>4. Delivered to Your Door</strong></p><p>Your branded uniforms are completed and shipped straight to your site or office.</p><p><strong>Get Your Team Looking the Part</strong></p><p>Professional branded uniforms help your team stand out on site and build trust with customers.<br/><br/><strong>Minimum Order Quantities</strong></p><p>Minimum quantities may apply for decorated garments depending on the branding method.</p><p>Our team will confirm pricing, branding setup and turnaround times when preparing your quote.</p><p><em><strong>Get in touch with the AusWorkwear team today for a free quote.</strong></em></p>"
+          }
+        },
+        "button_UW9gBd": {
+          "type": "button",
+          "settings": {
+            "link": "",
+            "link_text": "Get a Free Quote!",
+            "link1": "",
+            "link_text1": ""
+          }
+        }
+      },
+      "block_order": [
+        "heading_nefVWM",
+        "text_YEzWPE",
+        "button_UW9gBd"
+      ],
+      "name": "t:sections.rich-text.presets.rich_text.name",
+      "settings": {
+        "custom-class": "rich-btranding",
+        "align_text": "left",
+        "narrow_column": true,
+        "divider": false
+      }
+    },
+    "text_columns_M7jxCm": {
+      "type": "text-columns",
+      "blocks": {
+        "text_block_UVaQFT": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/k55018_ona_1.webp",
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "",
+            "text": "",
+            "button_label": "",
+            "button_link": "",
+            "map": "",
+            "show-map": false
+          }
+        },
+        "text_block_Ekf9Gh": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/k55018_yna_4.jpg",
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "",
+            "text": "",
+            "button_label": "",
+            "button_link": "",
+            "map": "",
+            "show-map": false
+          }
+        },
+        "text_block_3rjWXN": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/k55018_ona_2.webp",
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "",
+            "text": "",
+            "button_label": "",
+            "button_link": "",
+            "map": "",
+            "show-map": false
+          }
+        }
+      },
+      "block_order": [
+        "text_block_UVaQFT",
+        "text_block_Ekf9Gh",
+        "text_block_3rjWXN"
+      ],
+      "disabled": true,
+      "name": "t:sections.text-columns.presets.text_columns_with_images.name",
+      "settings": {
+        "custom-class": "brandig-column",
+        "title": "",
+        "align_text": "center",
+        "divider": false
+      }
+    },
+    "slider_image_BH6498": {
+      "type": "slider-image",
+      "blocks": {
+        "image_WF7mez": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/k55018_ona_1.webp"
+          }
+        },
+        "image_n73VMG": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/k55018_yna_4.jpg"
+          }
+        },
+        "image_VfHfEh": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/k55018_yna_1.webp"
+          }
+        },
+        "image_c8YTki": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/k55018_ona_1.webp"
+          }
+        }
+      },
+      "block_order": [
+        "image_WF7mez",
+        "image_n73VMG",
+        "image_VfHfEh",
+        "image_c8YTki"
+      ],
+      "name": "Branding Image Slider",
+      "settings": {}
+    }
+  },
+  "order": [
+    "main",
+    "slideshow_67dgJw",
+    "rich_text_fggNiU",
+    "text_and_image_AqEekU",
+    "text_and_image_cJehUh",
+    "text_and_image_TWHWmE",
+    "rich_text_MFzUaN",
+    "text_columns_M7jxCm",
+    "slider_image_BH6498"
+  ]
+}

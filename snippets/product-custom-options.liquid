@@ -1,0 +1,876 @@
+{% comment %}
+  Custom Product Options Snippet
+  Only shows for products using custom_product template
+  Includes: Logo Design, Front Logo Upload, Back Logo Upload (conditional), Notes
+{% endcomment %}
+
+<div class="product-custom-options" data-custom-options>
+  <h3 class="product-custom-options__title">Customization Options</h3>
+  
+  {% comment %} Logo Design Option {% endcomment %}
+  <div class="product-custom-options__field">
+    <label for="custom-logo-design-{{ form_id }}" class="product-custom-options__label">
+      LOGO DESIGN <span class="required">*</span>
+    </label>
+    <select 
+      id="custom-logo-design-{{ form_id }}" 
+      name="properties[Logo Design]"
+      class="product-custom-options__select"
+      required
+      data-logo-design-select>
+      <option value="">Choose an option</option>
+      <option value="Same Logo for front left chest and back">Same Logo for front left chest and back</option>
+      <option value="Different Logo for front left chest and back">Different Logo for front left chest and back</option>
+    </select>
+  </div>
+
+  {% comment %} Front Logo Upload {% endcomment %}
+  <div class="product-custom-options__field">
+    <label for="custom-logo-front-{{ form_id }}" class="product-custom-options__label">
+      FRONT LOGO UPLOAD <span class="required">*</span>
+    </label>
+    <div class="product-custom-options__file-upload-area" data-file-upload-area="front">
+      <input 
+        type="file" 
+        id="custom-logo-front-{{ form_id }}" 
+        accept=".jpg,.jpeg,.jpe,.gif,.png,.pdf"
+        class="product-custom-options__file-input"
+        data-logo-front-input
+        required>
+      <div class="product-custom-options__dropzone" data-dropzone="front">
+        <p class="product-custom-options__dropzone-text">Drop files here to upload</p>
+        <p class="product-custom-options__file-name" data-front-file-name>or click to browse</p>
+      </div>
+      <div class="product-custom-options__upload-instructions">
+        <p>Upload your logo as a high-res PNG with a transparent background (minimum 300 DPI for best print quality)</p>
+        <p class="product-custom-options__file-constraints">
+          <span>Max file size: 1 MB</span>
+          <span>Permitted file types: jpg jpeg jpe gif png pdf</span>
+        </p>
+      </div>
+    </div>
+    <div class="product-custom-options__preview" data-front-preview></div>
+    <div class="product-custom-options__error" data-front-error></div>
+  </div>
+
+  {% comment %} Back Logo Upload (Conditional) {% endcomment %}
+  <div class="product-custom-options__field product-custom-options__field--back" data-back-logo-field style="display: none;">
+    <label for="custom-logo-back-{{ form_id }}" class="product-custom-options__label">
+      BACK LOGO UPLOAD <span class="required">*</span>
+    </label>
+    <div class="product-custom-options__file-upload-area" data-file-upload-area="back">
+      <input 
+        type="file" 
+        id="custom-logo-back-{{ form_id }}" 
+        accept=".jpg,.jpeg,.jpe,.gif,.png,.pdf"
+        class="product-custom-options__file-input"
+        data-logo-back-input>
+      <div class="product-custom-options__dropzone" data-dropzone="back">
+        <p class="product-custom-options__dropzone-text">Drop files here to upload</p>
+        <p class="product-custom-options__file-name" data-back-file-name>or click to browse</p>
+      </div>
+      <div class="product-custom-options__upload-instructions">
+        <p>Upload your logo as a high-res PNG with a transparent background (minimum 300 DPI for best print quality)</p>
+        <p class="product-custom-options__file-constraints">
+          <span>Max file size: 1 MB</span>
+          <span>Permitted file types: jpg jpeg jpe gif png pdf</span>
+        </p>
+      </div>
+    </div>
+    <div class="product-custom-options__preview" data-back-preview></div>
+    <div class="product-custom-options__error" data-back-error></div>
+  </div>
+
+  {% comment %} Notes Field {% endcomment %}
+  <div class="product-custom-options__field">
+    <label for="custom-notes-{{ form_id }}" class="product-custom-options__label">
+      NOTES
+    </label>
+    <textarea 
+      id="custom-notes-{{ form_id }}" 
+      name="properties[Design Notes]"
+      class="product-custom-options__textarea"
+      rows="4"
+      placeholder="Provide any additional design instructions here."></textarea>
+  </div>
+
+</div>
+
+<style>
+  .product-custom-options {
+    margin: 20px 0;
+    padding: 20px;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    background-color: #f9f9f9;
+  }
+
+  .product-custom-options__title {
+    margin: 0 0 20px 0;
+    font-size: 1.2em;
+    font-weight: 600;
+    color: #333;
+  }
+
+  .product-custom-options__field {
+    margin-bottom: 20px;
+  }
+
+  .product-custom-options__field:last-child {
+    margin-bottom: 0;
+  }
+
+  .product-custom-options__label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: #333;
+    font-size: 0.95em;
+  }
+
+  .product-custom-options__label .required {
+    color: #e74c3c;
+  }
+
+  .product-custom-options__select {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 1em;
+    background-color: #fff;
+    cursor: pointer;
+    transition: border-color 0.3s;
+  }
+
+  .product-custom-options__select:focus {
+    outline: none;
+    border-color: #333;
+  }
+
+  .product-custom-options__file-upload-area {
+    position: relative;
+  }
+
+  .product-custom-options__file-input {
+    position: absolute;
+    width: 0.1px;
+    height: 0.1px;
+    opacity: 0;
+    overflow: hidden;
+    z-index: -1;
+  }
+
+  .product-custom-options__dropzone {
+    border: 2px dashed #ddd;
+    border-radius: 4px;
+    padding: 40px 20px;
+    text-align: center;
+    background-color: #fff;
+    cursor: pointer;
+    transition: border-color 0.3s, background-color 0.3s;
+  }
+
+  .product-custom-options__dropzone:hover {
+    border-color: #333;
+    background-color: #f9f9f9;
+  }
+
+  .product-custom-options__dropzone.drag-over {
+    border-color: #333;
+    background-color: #f0f0f0;
+  }
+
+  .product-custom-options__dropzone-text {
+    margin: 0 0 8px 0;
+    font-size: 1em;
+    color: #333;
+    font-weight: 500;
+  }
+
+  .product-custom-options__file-name {
+    color: #666;
+    font-size: 0.9em;
+    margin: 0;
+  }
+
+  .product-custom-options__upload-instructions {
+    margin-top: 12px;
+    font-size: 0.85em;
+    color: #666;
+    line-height: 1.5;
+  }
+
+  .product-custom-options__upload-instructions p {
+    margin: 0 0 8px 0;
+  }
+
+  .product-custom-options__file-constraints {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    font-size: 0.9em;
+  }
+
+  .product-custom-options__error {
+    margin-top: 8px;
+    color: #e74c3c;
+    font-size: 0.85em;
+    display: none;
+  }
+
+  .product-custom-options__error.active {
+    display: block;
+  }
+
+  .product-custom-options__textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 1em;
+    font-family: inherit;
+    resize: vertical;
+    transition: border-color 0.3s;
+  }
+
+  .product-custom-options__textarea:focus {
+    outline: none;
+    border-color: #333;
+  }
+
+  .product-custom-options__preview {
+    margin-top: 10px;
+    display: none;
+  }
+
+  .product-custom-options__preview img {
+    max-width: 200px;
+    max-height: 200px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 5px;
+    background-color: #fff;
+  }
+
+  .product-custom-options__preview.active {
+    display: block;
+  }
+</style>
+
+<script>
+  (function() {
+    console.log('Custom options script: Starting initialization');
+    const formId = '{{ form_id }}';
+    console.log('Custom options script: Form ID is', formId);
+    const logoDesignSelect = document.querySelector('[data-logo-design-select]');
+    console.log('Custom options script: Logo design select found?', !!logoDesignSelect);
+    const logoFrontInput = document.querySelector('[data-logo-front-input]');
+    const logoBackInput = document.querySelector('[data-logo-back-input]');
+    const backLogoField = document.querySelector('[data-back-logo-field]');
+    const frontPreview = document.querySelector('[data-front-preview]');
+    const backPreview = document.querySelector('[data-back-preview]');
+    const frontFileName = document.querySelector('[data-front-file-name]');
+    const backFileName = document.querySelector('[data-back-file-name]');
+    
+    // In-memory values to store final logo URLs (line item properties)
+    let frontLogoUrl = '';
+    let backLogoUrl = '';
+
+    // File validation constants
+    const MAX_FILE_SIZE = 1048576; // 1 MB in bytes
+    const ALLOWED_FILE_TYPES = ['image/jpeg', 'image/jpg', 'image/jpe', 'image/gif', 'image/png', 'application/pdf'];
+    const ALLOWED_EXTENSIONS = ['.jpg', '.jpeg', '.jpe', '.gif', '.png', '.pdf'];
+
+    // File validation function
+    function validateFile(file, errorElement) {
+      let isValid = true;
+      let errorMessage = '';
+
+      // Check file size
+      if (file.size > MAX_FILE_SIZE) {
+        isValid = false;
+        errorMessage = 'File size exceeds 1 MB limit. Please upload a smaller file.';
+      }
+
+      // Check file type
+      const fileExtension = '.' + file.name.split('.').pop().toLowerCase();
+      const isValidType = ALLOWED_FILE_TYPES.includes(file.type) || ALLOWED_EXTENSIONS.includes(fileExtension);
+      
+      if (!isValidType) {
+        isValid = false;
+        if (errorMessage) {
+          errorMessage += ' ';
+        }
+        errorMessage += 'Invalid file type. Allowed types: jpg, jpeg, jpe, gif, png, pdf';
+      }
+
+      // Display error
+      if (errorElement) {
+        if (isValid) {
+          errorElement.textContent = '';
+          errorElement.classList.remove('active');
+        } else {
+          errorElement.textContent = errorMessage;
+          errorElement.classList.add('active');
+        }
+      }
+
+      return isValid;
+    }
+
+    // Show/hide back logo field based on logo design selection
+    if (logoDesignSelect) {
+      logoDesignSelect.addEventListener('change', function() {
+        const value = this.value;
+        // Show back logo field only if "Different Logo for front left chest and back" is selected
+        if (backLogoField) {
+          if (value === 'Different Logo for front left chest and back') {
+            backLogoField.style.display = 'block';
+            if (logoBackInput) {
+              logoBackInput.setAttribute('required', 'required');
+            }
+          } else {
+            backLogoField.style.display = 'none';
+            if (logoBackInput) {
+              logoBackInput.value = '';
+              logoBackInput.removeAttribute('required');
+            }
+            if (backPreview) {
+              backPreview.innerHTML = '';
+              backPreview.classList.remove('active');
+            }
+            if (backFileName) {
+              backFileName.textContent = 'or click to browse';
+            }
+            const backError = document.querySelector('[data-back-error]');
+            if (backError) {
+              backError.textContent = '';
+              backError.classList.remove('active');
+            }
+          }
+        }
+      });
+    }
+
+    // Upload file to imgbb.com and get a shareable URL (similar to your other site)
+    function uploadFileToHosting(file, propertyName, fileNameElement, previewElement, errorElement) {
+      // Show uploading status
+      if (fileNameElement) {
+        fileNameElement.textContent = 'Uploading... 0%';
+      }
+
+      // Clear previous error
+      if (errorElement) {
+        errorElement.textContent = '';
+        errorElement.classList.remove('active');
+      }
+
+      const formData = new FormData();
+      formData.append('image', file);
+
+      const xhr = new XMLHttpRequest();
+      // Use the same API key you shared from your other site
+      xhr.open('POST', 'https://api.imgbb.com/1/upload?key=56478c48ce18718619cc037158224a0d', true);
+
+      // Upload progress
+      xhr.upload.onprogress = function(e) {
+        if (!fileNameElement) return;
+        if (e.lengthComputable) {
+          const percent = Math.round((e.loaded / e.total) * 100);
+          fileNameElement.textContent = 'Uploading... ' + percent + '%';
+        } else {
+          fileNameElement.textContent = 'Uploading...';
+        }
+      };
+
+      // Upload complete
+      xhr.onload = function() {
+        if (xhr.status === 200) {
+          let response = null;
+          try {
+            response = JSON.parse(xhr.responseText);
+          } catch (e) {
+            console.error('imgbb response parse error', e);
+          }
+
+          if (response && response.data && response.data.url) {
+            const imageURL = response.data.url;
+
+            // Store the URL in memory so we can add it as a line item property
+            if (propertyName === 'Front Logo') {
+              frontLogoUrl = imageURL;
+            } else if (propertyName === 'Back Logo') {
+              backLogoUrl = imageURL;
+            }
+
+            if (fileNameElement) {
+              fileNameElement.textContent = file.name + ' ✓';
+            }
+
+            // Show preview
+            if (previewElement && file.type.startsWith('image/')) {
+              previewElement.innerHTML = '<img src=\"' + imageURL + '\" alt=\"Logo preview\">';
+              previewElement.classList.add('active');
+            }
+          } else {
+            console.error('imgbb upload failed', response);
+            if (errorElement) {
+              errorElement.textContent = 'Upload failed. Please try again.';
+              errorElement.classList.add('active');
+            }
+            if (fileNameElement) {
+              fileNameElement.textContent = 'Upload failed';
+            }
+          }
+        } else {
+          console.error('imgbb HTTP error', xhr.status);
+          if (errorElement) {
+            errorElement.textContent = 'Upload error. Please try again.';
+            errorElement.classList.add('active');
+          }
+          if (fileNameElement) {
+            fileNameElement.textContent = 'Upload error';
+          }
+        }
+      };
+
+      // Network error
+      xhr.onerror = function() {
+        console.error('imgbb network error');
+        if (errorElement) {
+          errorElement.textContent = 'Network error. Please try again.';
+          errorElement.classList.add('active');
+        }
+        if (fileNameElement) {
+          fileNameElement.textContent = 'Network error';
+        }
+      };
+
+      xhr.send(formData);
+    }
+
+    // Handle file selection and validation
+    function handleFileSelect(file, inputElement, fileNameElement, previewElement, errorElement, dropzone, propertyName) {
+      if (!file) {
+        if (fileNameElement) {
+          fileNameElement.textContent = 'or click to browse';
+        }
+        if (previewElement) {
+          previewElement.innerHTML = '';
+          previewElement.classList.remove('active');
+        }
+        if (errorElement) {
+          errorElement.textContent = '';
+          errorElement.classList.remove('active');
+        }
+        // Clear stored URL
+        if (propertyName === 'Front Logo') {
+          frontLogoUrl = '';
+        } else if (propertyName === 'Back Logo') {
+          backLogoUrl = '';
+        }
+        return;
+      }
+
+      // Validate file
+      if (!validateFile(file, errorElement)) {
+        inputElement.value = '';
+        if (fileNameElement) {
+          fileNameElement.textContent = 'or click to browse';
+        }
+        if (previewElement) {
+          previewElement.innerHTML = '';
+          previewElement.classList.remove('active');
+        }
+        // Clear stored URL
+        if (propertyName === 'Front Logo') {
+          frontLogoUrl = '';
+        } else if (propertyName === 'Back Logo') {
+          backLogoUrl = '';
+        }
+        return;
+      }
+
+      // Update file name
+      if (fileNameElement) {
+        fileNameElement.textContent = file.name;
+      }
+
+      // Upload file to get a shareable URL
+      uploadFileToHosting(file, propertyName, fileNameElement, previewElement, errorElement);
+    }
+
+    // Drag and drop handlers
+    function setupDragAndDrop(dropzone, inputElement, fileNameElement, previewElement, errorElement, propertyName) {
+      if (!dropzone || !inputElement) return;
+
+      ['dragenter', 'dragover', 'dragleave', 'drop'].forEach(eventName => {
+        dropzone.addEventListener(eventName, preventDefaults, false);
+      });
+
+      function preventDefaults(e) {
+        e.preventDefault();
+        e.stopPropagation();
+      }
+
+      ['dragenter', 'dragover'].forEach(eventName => {
+        dropzone.addEventListener(eventName, function() {
+          dropzone.classList.add('drag-over');
+        }, false);
+      });
+
+      ['dragleave', 'drop'].forEach(eventName => {
+        dropzone.addEventListener(eventName, function() {
+          dropzone.classList.remove('drag-over');
+        }, false);
+      });
+
+      dropzone.addEventListener('drop', function(e) {
+        const dt = e.dataTransfer;
+        const files = dt.files;
+        if (files.length > 0) {
+          inputElement.files = files;
+          const propName = inputElement === logoFrontInput ? 'Front Logo' : 'Back Logo';
+          handleFileSelect(files[0], inputElement, fileNameElement, previewElement, errorElement, dropzone, propName);
+        }
+      }, false);
+
+      dropzone.addEventListener('click', function() {
+        inputElement.click();
+      });
+    }
+
+    // Create hidden fields to store the final logo URL as line item properties
+    const productForm = document.getElementById(formId);
+    if (productForm) {
+      // Hidden property for front logo URL
+      frontLogoBase64Field = document.createElement('input');
+      frontLogoBase64Field.type = 'hidden';
+      frontLogoBase64Field.id = 'front-logo-url';
+      frontLogoBase64Field.name = 'properties[Front Logo]';
+      productForm.appendChild(frontLogoBase64Field);
+      
+      // Hidden property for back logo URL
+      backLogoBase64Field = document.createElement('input');
+      backLogoBase64Field.type = 'hidden';
+      backLogoBase64Field.id = 'back-logo-url';
+      backLogoBase64Field.name = 'properties[Back Logo]';
+      productForm.appendChild(backLogoBase64Field);
+    }
+
+    // Handle front logo file
+    const frontDropzone = document.querySelector('[data-dropzone="front"]');
+    const frontError = document.querySelector('[data-front-error]');
+    
+    if (logoFrontInput) {
+      logoFrontInput.addEventListener('change', function(e) {
+        handleFileSelect(e.target.files[0], logoFrontInput, frontFileName, frontPreview, frontError, frontDropzone, 'Front Logo');
+      });
+      
+      if (frontDropzone) {
+        setupDragAndDrop(frontDropzone, logoFrontInput, frontFileName, frontPreview, frontError, 'Front Logo');
+      }
+    }
+
+    // Handle back logo file
+    const backDropzone = document.querySelector('[data-dropzone="back"]');
+    const backError = document.querySelector('[data-back-error]');
+    
+    if (logoBackInput) {
+      logoBackInput.addEventListener('change', function(e) {
+        handleFileSelect(e.target.files[0], logoBackInput, backFileName, backPreview, backError, backDropzone, 'Back Logo');
+      });
+      
+      if (backDropzone) {
+        setupDragAndDrop(backDropzone, logoBackInput, backFileName, backPreview, backError, 'Back Logo');
+      }
+    }
+
+    // Handle file uploads and form submission
+    // We need to run BEFORE the theme's AJAX handler serializes the form
+    // Wait for form to be available (it might be created dynamically)
+    function findProductForm() {
+      // Try multiple selectors since form might not have ID yet
+      let productForm = document.querySelector('#{{ form_id }}');
+      if (!productForm) {
+        productForm = document.querySelector('form.product-single__form');
+      }
+      if (!productForm) {
+        productForm = document.querySelector('form[action*="/cart/add"]');
+      }
+      if (!productForm) {
+        // Look for form containing the variant select
+        const variantSelect = document.querySelector('[data-product-select]');
+        if (variantSelect) {
+          productForm = variantSelect.closest('form');
+        }
+      }
+      return productForm;
+    }
+    
+    // Function to add properties to form (defined outside so it can be used by overrides)
+    function addPropertiesToForm(form) {
+      const productForm = form || findProductForm();
+      console.log('Custom options: addPropertiesToForm() called', !!productForm);
+      if (!productForm) {
+        console.error('Custom options: No product form found!');
+        return;
+      }
+      
+      // Also ensure Logo Design and Design Notes are in the form
+      // They might be outside the form element
+      if (logoDesignSelect && logoDesignSelect.value) {
+        const existingLogoDesign = productForm.querySelector('input[name="properties[Logo Design]"]');
+        if (!existingLogoDesign && !productForm.contains(logoDesignSelect)) {
+          const hiddenInput = document.createElement('input');
+          hiddenInput.type = 'hidden';
+          hiddenInput.name = 'properties[Logo Design]';
+          hiddenInput.value = logoDesignSelect.value;
+          productForm.appendChild(hiddenInput);
+          console.log('Custom options: Added Logo Design property (from outside form)', hiddenInput.value);
+        }
+      }
+      
+      const notesTextarea = document.querySelector('[name="properties[Design Notes]"]');
+      if (notesTextarea && notesTextarea.value && !productForm.contains(notesTextarea)) {
+        const existingNotes = productForm.querySelector('input[name="properties[Design Notes]"]');
+        if (!existingNotes) {
+          const hiddenInput = document.createElement('input');
+          hiddenInput.type = 'hidden';
+          hiddenInput.name = 'properties[Design Notes]';
+          hiddenInput.value = notesTextarea.value;
+          productForm.appendChild(hiddenInput);
+          console.log('Custom options: Added Design Notes property (from outside form)', hiddenInput.value);
+        }
+      }
+      
+      // Add logo URL properties from in-memory values
+      const existingFront = productForm.querySelector('input[name="properties[Front Logo]"]');
+      if (existingFront) existingFront.remove();
+      const existingBack = productForm.querySelector('input[name="properties[Back Logo]"]');
+      if (existingBack) existingBack.remove();
+      
+      if (frontLogoUrl) {
+        const hiddenFront = document.createElement('input');
+        hiddenFront.type = 'hidden';
+        hiddenFront.name = 'properties[Front Logo]';
+        hiddenFront.value = frontLogoUrl;
+        productForm.appendChild(hiddenFront);
+        console.log('Custom options: Added Front Logo property from memory:', frontLogoUrl);
+      }
+      
+      if (backLogoUrl) {
+        const hiddenBack = document.createElement('input');
+        hiddenBack.type = 'hidden';
+        hiddenBack.name = 'properties[Back Logo]';
+        hiddenBack.value = backLogoUrl;
+        productForm.appendChild(hiddenBack);
+        console.log('Custom options: Added Back Logo property from memory:', backLogoUrl);
+      }
+        
+        // Debug: Log all properties in form
+        const allProperties = productForm.querySelectorAll('[name^="properties["]');
+        console.log('Custom options: All properties in form:', allProperties.length);
+        allProperties.forEach(function(input) {
+          console.log('  -', input.name, '=', input.value.substring(0, 50));
+        });
+        
+        // Also serialize form data to see what will be sent
+        const formData = new FormData(productForm);
+        console.log('Custom options: FormData contents:');
+        for (let [key, value] of formData.entries()) {
+          if (key.startsWith('properties[')) {
+            console.log('  FormData:', key, '=', value.substring(0, 100));
+          }
+        }
+    }
+    
+    // Wait for DOM to be ready and form to exist
+    function initializeFormHandlers() {
+      const productForm = findProductForm();
+      console.log('Custom options script: Product form found?', !!productForm, 'Form ID:', '{{ form_id }}');
+      
+      if (!productForm) {
+        console.warn('Custom options: Form not found, will retry...');
+        // Retry after a short delay
+        setTimeout(initializeFormHandlers, 100);
+        return;
+      }
+      
+      const addToCartButton = productForm.querySelector('[data-add-to-cart], .add-to-cart, button[type="submit"]');
+      console.log('Custom options script: Add to cart button found?', !!addToCartButton);
+      
+      // Create a closure to use this specific form
+      const addProps = function() {
+        addPropertiesToForm(productForm);
+      };
+      
+      // Override theme's serialize function to ensure our properties are included
+      if (window.theme && window.theme.utils && window.theme.utils.serialize && !window.theme.utils.serialize._customOptionsOverridden) {
+        const originalSerialize = window.theme.utils.serialize;
+        window.theme.utils.serialize = function(form) {
+          // Ensure properties are added before serialization
+          if (form === productForm) {
+            addProps();
+          }
+          // Call original serialize
+          const serialized = originalSerialize.call(this, form);
+          // Log what's being sent
+          if (form === productForm) {
+            console.log('Custom options: Serialized form data:', serialized.substring(0, 500));
+            const propertiesInSerialized = serialized.match(/properties%5B[^\]]+%5D=[^&]*/g);
+            if (propertiesInSerialized) {
+              console.log('Custom options: Properties in serialized data:', propertiesInSerialized.length);
+              propertiesInSerialized.forEach(function(prop) {
+                console.log('  Serialized:', decodeURIComponent(prop).substring(0, 100));
+              });
+            } else {
+              console.warn('Custom options: NO PROPERTIES FOUND IN SERIALIZED DATA!');
+            }
+          }
+          return serialized;
+        };
+        window.theme.utils.serialize._customOptionsOverridden = true;
+        console.log('Custom options: Overrode theme.utils.serialize');
+      }
+      
+      // Also intercept fetch to see what's actually being sent
+      if (window.fetch && !window.fetch._customOptionsOverridden) {
+        const originalFetch = window.fetch;
+        window.fetch = function(url, options) {
+          if (options && options.body && typeof options.body === 'string' && url.includes('/cart/add')) {
+            console.log('Custom options: Fetch intercepted - URL:', url);
+            console.log('Custom options: Fetch body:', options.body.substring(0, 500));
+            const propertiesInBody = options.body.match(/properties%5B[^\]]+%5D=[^&]*/g);
+            if (propertiesInBody) {
+              console.log('Custom options: Properties in fetch body:', propertiesInBody.length);
+            } else {
+              console.error('Custom options: NO PROPERTIES IN FETCH BODY!');
+            }
+          }
+          return originalFetch.apply(this, arguments);
+        };
+        window.fetch._customOptionsOverridden = true;
+        console.log('Custom options: Overrode window.fetch');
+      }
+      
+      // Hook into button click to add properties BEFORE form submission
+      if (addToCartButton) {
+        addToCartButton.addEventListener('click', function(e) {
+          console.log('Custom options: Add to cart button clicked');
+          // Add properties immediately when button is clicked
+          addProps();
+          
+          // Verify properties are in form.elements
+          setTimeout(function() {
+            const formElements = Array.from(productForm.elements);
+            const propertyElements = formElements.filter(function(el) {
+              return el.name && el.name.startsWith('properties[');
+            });
+            console.log('Custom options: Properties in form.elements:', propertyElements.length);
+            propertyElements.forEach(function(el) {
+              console.log('  form.elements:', el.name, '=', el.value.substring(0, 50));
+            });
+          }, 50);
+        }, true); // Use capture phase to run before other handlers
+      }
+      
+      // Also hook into form submit as backup (use capture phase to run first)
+      productForm.addEventListener('submit', function(e) {
+        console.log('Custom options: Form submit intercepted');
+        // Add properties before form is serialized
+        addProps();
+        
+        // Double-check properties are in form before serialization
+        const formElements = Array.from(productForm.elements);
+        const propertyElements = formElements.filter(function(el) {
+          return el.name && el.name.startsWith('properties[');
+        });
+        console.log('Custom options: Properties in form.elements at submit:', propertyElements.length);
+        propertyElements.forEach(function(el) {
+          console.log('  Submit - form.elements:', el.name, '=', el.value.substring(0, 50));
+        });
+        // Validate required fields
+        if (logoDesignSelect && !logoDesignSelect.value) {
+          e.preventDefault();
+          alert('Please select a Logo Design option.');
+          logoDesignSelect.focus();
+          return false;
+        }
+
+        // Validate front logo
+        if (logoFrontInput && !logoFrontInput.files.length) {
+          e.preventDefault();
+          if (frontError) {
+            frontError.textContent = 'Please upload a Front Logo file.';
+            frontError.classList.add('active');
+          } else {
+            alert('Please upload a Front Logo file.');
+          }
+          if (frontDropzone) {
+            frontDropzone.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          }
+          return false;
+        }
+
+        // Validate front logo file if uploaded
+        if (logoFrontInput && logoFrontInput.files.length) {
+          const frontFile = logoFrontInput.files[0];
+          if (!validateFile(frontFile, frontError)) {
+            e.preventDefault();
+            if (frontDropzone) {
+              frontDropzone.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            }
+            return false;
+          }
+        }
+
+        // Validate back logo if required
+        const isDifferentLogo = logoDesignSelect && logoDesignSelect.value === 'Different Logo for front left chest and back';
+        if (isDifferentLogo) {
+          if (logoBackInput && !logoBackInput.files.length) {
+            e.preventDefault();
+            if (backError) {
+              backError.textContent = 'Please upload a Back Logo file.';
+              backError.classList.add('active');
+            } else {
+              alert('Please upload a Back Logo file.');
+            }
+            if (backDropzone) {
+              backDropzone.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            }
+            return false;
+          }
+
+          // Validate back logo file if uploaded
+          if (logoBackInput && logoBackInput.files.length) {
+            const backFile = logoBackInput.files[0];
+            if (!validateFile(backFile, backError)) {
+              e.preventDefault();
+              if (backDropzone) {
+                backDropzone.scrollIntoView({ behavior: 'smooth', block: 'center' });
+              }
+              return false;
+            }
+          }
+        }
+
+        // Properties are already added by addPropertiesToForm() function
+        // Let the form submit normally - don't prevent default
+      }, true); // Use capture phase
+    }
+    
+    // Initialize when DOM is ready
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', initializeFormHandlers);
+    } else {
+      // DOM already loaded, but wait a bit for form to be created
+      setTimeout(initializeFormHandlers, 100);
+    }
+    
+    // Also try after a delay in case form is created dynamically
+    setTimeout(initializeFormHandlers, 500);
+    setTimeout(initializeFormHandlers, 1000);
+  })();
+</script>

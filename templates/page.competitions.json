@@ -1,0 +1,126 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "rich_text_f3cqpP": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_PPfJjc": {
+          "type": "heading",
+          "settings": {
+            "title": "Competitions"
+          }
+        },
+        "text_QqHY9m": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>At Ausworkwear & Safety, we take online safety seriously. This page has been created to provide a secure and transparent space for all current and upcoming competitions run by us. If you’ve seen a giveaway or promotion claiming to be from Ausworkwear & Safety elsewhere, especially on social media or via text/email, and it’s <strong>not </strong>listed here, it’s likely a scam.</p><p>If in doubt, please feel free to <a href=\"/pages/contact-us\" title=\"Contact Us\">contact us</a> directly for clarification.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_PPfJjc",
+        "text_QqHY9m"
+      ],
+      "name": "t:sections.rich-text.presets.rich_text.name",
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    },
+    "rich_text_zqjVXQ": {
+      "type": "rich-text",
+      "blocks": {
+        "text_wfDfgj": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p><strong>Please note:</strong> We currently do not have any active competitions running. Be sure to check back here or follow our official social media accounts for updates on future promotions.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_wfDfgj"
+      ],
+      "name": "t:sections.rich-text.presets.rich_text.name",
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    },
+    "contact_form_rnY9fw": {
+      "type": "contact-form",
+      "disabled": true,
+      "name": "t:sections.contact-form.presets.contact_form.name",
+      "settings": {
+        "title": "Contact Us",
+        "text": "",
+        "show_phone": true,
+        "narrow_column": true
+      }
+    },
+    "logo_list_LUKcjE": {
+      "type": "logo-list",
+      "blocks": {
+        "logo_image_X9g7xT": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/Instagram.png",
+            "link": "https://instagram.com/ausworkwear"
+          }
+        },
+        "logo_image_pBqAwk": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/Facebook.png",
+            "link": "https://facebook.com/ausworkwear"
+          }
+        },
+        "logo_image_9xBpB6": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/LinkedIn.png",
+            "link": "https://www.linkedin.com/company/ausworkwear-&-safety"
+          }
+        }
+      },
+      "block_order": [
+        "logo_image_X9g7xT",
+        "logo_image_pBqAwk",
+        "logo_image_9xBpB6"
+      ],
+      "custom_css": [
+        "{background-color: #f9f9f9; margin: 0px; padding: 60px;}",
+        "img {width: auto; height: 100px; /* Keeps the aspect ratio */}"
+      ],
+      "name": "t:sections.logo-list.presets.logo_list.name",
+      "settings": {
+        "title": "Follow Us",
+        "logo_opacity": 100,
+        "divider": false
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_f3cqpP",
+    "rich_text_zqjVXQ",
+    "contact_form_rnY9fw",
+    "logo_list_LUKcjE"
+  ]
+}

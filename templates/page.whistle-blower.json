@@ -1,0 +1,49 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "rich_text_UpCEkF": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_FEWE83": {
+          "type": "heading",
+          "settings": {
+            "title": "Whistleblower Policy"
+          }
+        },
+        "text_JJg9qb": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": false,
+            "text": "<h3>Purpose & Scope</h3><p>Ausworkwear & Safety is committed to maintaining the highest standards of integrity, ethics, and transparency. We encourage employees, contractors, and stakeholders to report any suspected wrongdoing, including unethical, illegal, or fraudulent activities, without fear of retaliation. This policy outlines the protections and procedures for whistleblowers to ensure that all concerns are addressed appropriately.</p><h3>Coverage</h3><p>This policy applies to all employees, contractors, and representatives of Ausworkwear & Safety, including those at all locations under the Ausworkwear & Safety banner or its associated trading entities.</p><h3>Definitions</h3><p><strong>Whistleblower</strong></p><p>An individual who reports suspected wrongdoing, including unethical, illegal, or fraudulent activities.<br/><br/><strong>Wrongdoing</strong></p><p>Any action or omission that is illegal, unethical, or in violation of company policies. This includes, but is not limited to, fraud, corruption, bribery, harassment, discrimination, and safety violations.</p><h3>Protections for Whistleblowers</h3><p><strong>Confidentiality</strong></p><p>All reports will be treated with the utmost confidentiality. The identity of the whistleblower will not be disclosed without their consent, except where required by law.<br/><br/><strong>Non-Retaliation</strong><br/><br/>Ausworkwear & Safety strictly prohibits any form of retaliation against whistleblowers. Any employee found to have engaged in retaliatory actions will face disciplinary action, up to and including termination of employment.<br/><br/><strong>Immunity</strong><br/><br/>Whistleblowers are protected from disciplinary action, legal proceedings, or other repercussions as long as the report is made in good faith, even if it is later found to be unsubstantiated.</p><h3>Reporting Procedure</h3><p><strong>Making a Report</strong></p><ul><li>Whistleblowers can report suspected wrongdoing verbally or in writing to their manager, the Group General Manager, or directly to the Managing Director.</li><li>If the whistleblower is uncomfortable reporting internally, they may contact an external whistleblower service or legal advisor.<br/>Information to Include</li><li>A detailed description of the suspected wrongdoing.</li><li>Names of individuals involved and any witnesses.</li><li>Dates, times, and locations of the incidents.</li><li>Any supporting evidence or documentation.<br/>Anonymous Reporting</li><li>Whistleblowers may choose to report anonymously. However, providing contact information may assist in the investigation process.<br/></li></ul>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_FEWE83",
+        "text_JJg9qb"
+      ],
+      "settings": {
+        "align_text": "left",
+        "narrow_column": true,
+        "divider": false
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_UpCEkF"
+  ]
+}

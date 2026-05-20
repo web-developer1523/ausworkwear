@@ -1,0 +1,306 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "sales_point_B7L6kx": {
+          "type": "sales_point",
+          "disabled": true,
+          "settings": {
+            "icon": "truck",
+            "text": "Free Shipping over $89*"
+          }
+        },
+        "sales_point_ThK8Ef": {
+          "type": "sales_point",
+          "disabled": true,
+          "settings": {
+            "icon": "shield",
+            "text": "30 Day Returns"
+          }
+        },
+        "separator": {
+          "type": "separator",
+          "settings": {}
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "variant_labels": true,
+            "picker_type": "button",
+            "product_dynamic_variants_enable": true,
+            "color_swatches": true
+          }
+        },
+        "quantity_selector_EH33V4": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "inventory_status": {
+          "type": "inventory_status",
+          "settings": {
+            "inventory_threshold": 2,
+            "inventory_transfers_enable": false
+          }
+        },
+        "custom_options": {
+          "type": "custom_options",
+          "settings": {}
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": false,
+            "surface_pickup_enable": true,
+            "show_gift_card_recipient": false
+          }
+        },
+        "klaviyo_email_marketing_sms_form_embed_block_BdwrUq": {
+          "type": "shopify://apps/klaviyo-email-marketing-sms/blocks/form-embed-block/2632fe16-c075-4321-a88b-50b567f42507",
+          "settings": {
+            "formId": ""
+          }
+        },
+        "size_chart_3kc6tN": {
+          "type": "size_chart",
+          "settings": {
+            "size_chart": "size-guides"
+          }
+        },
+        "complementary_products_Dxa3QY": {
+          "type": "complementary_products",
+          "settings": {
+            "product_complementary_heading": "You May Like This",
+            "complementary_count": 2,
+            "per_slide": 2,
+            "control_type": "dots",
+            "image_style": "default"
+          }
+        }
+      },
+      "block_order": [
+        "price",
+        "sales_point_B7L6kx",
+        "sales_point_ThK8Ef",
+        "separator",
+        "variant_picker",
+        "quantity_selector_EH33V4",
+        "inventory_status",
+        "custom_options",
+        "buy_buttons",
+        "klaviyo_email_marketing_sms_form_embed_block_BdwrUq",
+        "size_chart_3kc6tN",
+        "complementary_products_Dxa3QY"
+      ],
+      "custom_css": [
+        ".product-single__vendor-logo {max-height: 50px; width: auto; display: inline-block; margin-bottom: 10px;}"
+      ],
+      "settings": {
+        "sku_enable": true,
+        "image_position": "left",
+        "image_size": "medium",
+        "product_zoom_enable": false,
+        "thumbnail_position": "below",
+        "thumbnail_height": "flexible",
+        "thumbnail_arrows": true,
+        "mobile_layout": "full",
+        "enable_video_looping": true,
+        "product_video_style": "muted"
+      }
+    },
+    "sub": {
+      "type": "product-full-width",
+      "blocks": {
+        "description_GJbwXd": {
+          "type": "description",
+          "settings": {
+            "is_tab": false
+          }
+        }
+      },
+      "block_order": [
+        "description_GJbwXd"
+      ],
+      "custom_css": [],
+      "settings": {
+        "max_width": true
+      }
+    },
+    "advanced_content_YKdUQa": {
+      "type": "advanced-content",
+      "blocks": {
+        "image_q4Bwct": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/shop-pay-banner-1.png",
+            "link": "https://shop.app/shop-pay",
+            "width": "33%",
+            "alignment": "center"
+          }
+        },
+        "image_9fjH6j": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/afterpay-banner-1.png",
+            "link": "shopify://pages/afterpay-pay-it-in-4-interest-free",
+            "width": "33%",
+            "alignment": "center"
+          }
+        },
+        "image_kfqbEg": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/zip-banner-1.png",
+            "link": "shopify://pages/zip",
+            "width": "33%",
+            "alignment": "center"
+          }
+        }
+      },
+      "block_order": [
+        "image_q4Bwct",
+        "image_9fjH6j",
+        "image_kfqbEg"
+      ],
+      "settings": {
+        "custom-class": "",
+        "full_width": false,
+        "space_around": true,
+        "lazyload_images": true
+      }
+    },
+    "product-recommendations": {
+      "type": "product-recommendations",
+      "settings": {
+        "product_recommendations_heading": "Related Products",
+        "related_count": 4,
+        "products_per_row": 4
+      }
+    },
+    "recently-viewed": {
+      "type": "recently-viewed",
+      "settings": {
+        "recent_count": 4
+      }
+    },
+    "collection-return": {
+      "type": "collection-return",
+      "settings": {}
+    },
+    "text_with_icons_UaTf3X": {
+      "type": "text-with-icons",
+      "blocks": {
+        "text_block_HeQ7bq": {
+          "type": "text_block",
+          "settings": {
+            "icon": "truck",
+            "title": "",
+            "text": "<p><strong>Free Delivery</strong></p><p>Free traceable shipping Australia-wide on all orders over $65*</p>"
+          }
+        },
+        "text_block_qKVCW8": {
+          "type": "text_block",
+          "settings": {
+            "icon": "wallet",
+            "title": "",
+            "text": "<p><strong>Secure Payments</strong></p><p>Shop online safely thanks to AfterPay, PayPal, ZipPay & more</p>"
+          }
+        },
+        "text_block_B6p94B": {
+          "type": "text_block",
+          "settings": {
+            "icon": "phone",
+            "title": "",
+            "text": "<p><strong>Customer Support</strong></p><p><a href=\"tel:1300287723\" title=\"tel:1300287723\">Call us</a> today for expert advice about fittings, embroidery & more</p>"
+          }
+        },
+        "text_block_BFgACq": {
+          "type": "text_block",
+          "settings": {
+            "icon": "bills",
+            "title": "",
+            "text": "<p><strong>Low Price Guarantee</strong></p><p>Find a better price elsewhere & we'll match it!*</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_HeQ7bq",
+        "text_block_qKVCW8",
+        "text_block_B6p94B",
+        "text_block_BFgACq"
+      ],
+      "disabled": true,
+      "custom_css": [
+        "{background-color: #ffffff; margin: 0px; padding: 5px;}"
+      ],
+      "settings": {
+        "title": "",
+        "align_text": "center",
+        "desktop_columns_per_row": 4,
+        "icon_color": "#f7cf0f",
+        "button_label": "",
+        "button_link": "",
+        "divider": false
+      }
+    },
+    "contact_form_MmLzL3": {
+      "type": "contact-form",
+      "custom_css": [
+        "{background-color: #f9f9f9; margin: 0px; padding: 20px;}"
+      ],
+      "settings": {
+        "title": "Bulk Price Request",
+        "text": "<p><strong>Looking to order in bulk?</strong> Let’s work out the best deal for you!<br/>Simply fill out this form with the product code and quantity, and we’ll get back to you with a great price.</p>",
+        "show_phone": false,
+        "narrow_column": true
+      }
+    },
+    "advanced_content_k6aYjN": {
+      "type": "advanced-content",
+      "blocks": {
+        "liquid_6zkAzz": {
+          "type": "liquid",
+          "settings": {
+            "code": "<p><strong>Product Disclaimer</strong>:</p.>\n<p>At Ausworkwear & Safety, we care about our customers and strive to ensure all product images, descriptions, and pricing are accurate and up to date. However, product details may change from time to time, and there may be slight delays in updates.</p>\n\n<p>Online pricing may vary from in-store pricing, particularly across our QLD and NSW retail locations. We reserve the right to adjust pricing and promotional offers independently across channels. If you have any concerns, please contact us for the most current information.</p>",
+            "width": "100%",
+            "alignment": "center"
+          }
+        }
+      },
+      "block_order": [
+        "liquid_6zkAzz"
+      ],
+      "custom_css": [],
+      "settings": {
+        "custom-class": "",
+        "full_width": false,
+        "space_around": true,
+        "lazyload_images": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "sub",
+    "advanced_content_YKdUQa",
+    "product-recommendations",
+    "recently-viewed",
+    "collection-return",
+    "text_with_icons_UaTf3X",
+    "contact_form_MmLzL3",
+    "advanced_content_k6aYjN"
+  ]
+}

@@ -1,0 +1,551 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "rich_text_QeEyd6": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_ARUeVQ": {
+          "type": "heading",
+          "settings": {
+            "title": "Ethical Sourcing & Sustainability"
+          }
+        },
+        "text_eHKjqQ": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>At Ausworkwear & Safety, we’re committed to doing business the right way—by putting people and the planet first. As a proudly accredited <a href=\"https://ethicalclothingaustralia.org.au/ethical-manufacturer/ausworkwear-safety/\" target=\"_blank\" title=\"https://ethicalclothingaustralia.org.au/ethical-manufacturer/ausworkwear-safety/\"><strong>Ethical Clothing Australia</strong></a> supplier, we ensure fair labour practices, responsible manufacturing, and transparency across our supply chains. This certification reflects our dedication to supporting Australian jobs, maintaining high-quality standards, and upholding workers' rights.</p><p>Beyond ethical sourcing, we’re actively working to reduce our environmental footprint. Our head office, warehouse, and embroidery department are <strong>powered by solar energy</strong>, significantly lowering our reliance on non-renewable power sources. We’ve also introduced <strong>water-harvesting systems</strong> to help conserve water and support sustainability across our operations.</p><p>From sustainable packaging initiatives to our ongoing push for locally made products, we’re continuously evolving our practices to ensure a more ethical and environmentally conscious future. When you choose Ausworkwear & Safety, you're supporting a company that stands for integrity, sustainability, and positive impact.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_ARUeVQ",
+        "text_eHKjqQ"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    },
+    "text_columns_xgqBEK": {
+      "type": "text-columns",
+      "blocks": {
+        "text_block_CecTTn": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/Untitled_design_1.png",
+            "image_mask": "rounded",
+            "image_width": 150,
+            "title": "",
+            "text": "<h4>Renewable Energy Initiatives</h4><p>We maintain <strong>182kW of solar power capacity</strong> across five locations, storing surplus energy with <strong>22.1kW of battery storage</strong> to reduce dependency on non-renewable sources.</p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "text_block_H7z7cL": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/Untitled_design_2.png",
+            "image_mask": "rounded",
+            "image_width": 150,
+            "title": "",
+            "text": "<h4>Water Conservation</h4><p>We can harvest up to <strong>80,000 litres of rainwater</strong> in our storage tanks located at our Morwell headquarters to reduce reliance on municipal water supplies.</p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "text_block_mc3r8M": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/Untitled_design_3.png",
+            "image_mask": "rounded",
+            "image_width": 150,
+            "title": "",
+            "text": "<h4>Uniform & Boot Recycling</h4><p>We assist our clients with recycling old uniforms which are securely turned into industrial cleaning cloths and insultation materials.  To date, we have also helped recycle over <strong>20,000 pairs of boots</strong>.</p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "text_block_CecTTn",
+        "text_block_H7z7cL",
+        "text_block_mc3r8M"
+      ],
+      "custom_css": [
+        "{padding-left: 40px; padding-right: 40px; padding-bottom: 20px;}"
+      ],
+      "settings": {
+        "title": "",
+        "align_text": "center",
+        "divider": false
+      }
+    },
+    "rich_text_Mk84Xr": {
+      "type": "rich-text",
+      "blocks": {
+        "text_xH4cdF": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<h3><em>\"The greatest threat to our planet is the belief that someone else will save it.\" - Robert Swan</em></h3>"
+          }
+        }
+      },
+      "block_order": [
+        "text_xH4cdF"
+      ],
+      "custom_css": [
+        "{background-color: #f7cf0f; padding: 40px 0;}"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    },
+    "text_columns_jJ3fFA": {
+      "type": "text-columns",
+      "blocks": {
+        "text_block_mTp7xJ": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/Australian-Government-Logo.jpg",
+            "image_mask": "none",
+            "image_width": 350,
+            "title": "Modern Slavery Act",
+            "text": "<p>The Australian government introduced the Modern Slavery Act to combat slavery within business supply chains. Companies with an annual turnover of $100 million or more are mandated to comply. As a supplier to such companies, Ausworkwear & Safety conducts annual audits of our supply chain and reports any risks of modern slavery, ensuring ethical and transparent practices.</p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "text_block_QDw3Be": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image_mask": "none",
+            "image_width": 350,
+            "title": "Ethical Clothing Australia",
+            "text": "<p>Ausworkwear & Safety is accredited by Ethical Clothing Australia, a non-profit organisation that audits Australian clothing suppliers to ensure fair and safe working conditions. Their rigorous audit process safeguards local workers throughout the entire supply chain, including subcontractors, ensuring they work safely, receive fair wages, and obtain all legal entitlements.</p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "text_block_Ed7wT7": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/Victorian-State-Government-Logo.jpg",
+            "image_mask": "none",
+            "image_width": 350,
+            "title": "Ethical Suppliers Register",
+            "text": "<p>Ausworkwear & Safety is proudly registered with the Victorian Government Ethical Supplier Register. This register lists local manufacturers of clothing, workwear, and PPE that have undergone rigorous third-party audits of their supply chains. Being listed signifies that we meet the high standards required to provide uniforms for government departments, ensuring ethical and responsible business practices.</p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "text_block_mTp7xJ",
+        "text_block_QDw3Be",
+        "text_block_Ed7wT7"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "align_text": "left",
+        "divider": false
+      }
+    },
+    "text_columns_8JCmDH": {
+      "type": "text-columns",
+      "blocks": {
+        "text_block_idJjkV": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/SA8000-Certification-Consultant-Accreditation-Logo.jpg",
+            "image_mask": "none",
+            "image_width": 350,
+            "title": "Social Accountability International",
+            "text": "<p>Ausworkwear & Safety has implemented an offshore supplier code of practice to ensure that all international manufacturers we engage meet SA8000 standards for social responsibility and workplace practices. The SA8000 Standard is grounded in internationally recognised standards of decent work, such as the Universal Declaration of Human Rights, ILO conventions, and national laws. This standard employs a management-systems approach to social performance, emphasising continual improvement over checklist-style auditing.</p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "text_block_WNpDPk": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/Recycling-Programs.jpg",
+            "image_mask": "none",
+            "image_width": 350,
+            "title": "Workwear Recycling Initiatives",
+            "text": "<p>Ausworkwear & Safety is committed to sustainability and responsible environmental practices. Our recycling initiatives include a comprehensive boot, PPE and clothing recycling programs, ensuring that worn-out uniforms, footwear and equipment are recycled responsibly, reducing waste and environmental impact. By partnering with specialised recycling facilities, we transform used materials into new, usable products, contributing to a circular economy. Our dedication to sustainability underscores our commitment to providing high-quality, ethically sourced, and environmentally friendly workwear solutions.</p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "text_block_YUB8Lc": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/Environmental-Footprint.jpg",
+            "image_mask": "none",
+            "image_width": 350,
+            "title": "Environmental Footprint Reduction",
+            "text": "<p>At Ausworkwear & Safety, we are dedicated to minimising our environmental impact. To achieve this, we have installed solar panels that provide electricity for our office, showroom, and warehouse. This sustainable energy solution significantly reduces our carbon footprint and reliance on non-renewable energy sources. By harnessing solar power, we demonstrate our commitment to environmental stewardship and sustainable business practices, ensuring a greener future for generations to come.</p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "text_block_idJjkV",
+        "text_block_WNpDPk",
+        "text_block_YUB8Lc"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "align_text": "left",
+        "divider": false
+      }
+    },
+    "faq_aX3qpH": {
+      "type": "faq",
+      "blocks": {
+        "rich_text_DJ36rG": {
+          "type": "rich-text",
+          "settings": {
+            "title": "",
+            "text": "<p>At Ausworkwear & Safety, we have implemented several initiatives to enhance both the environment and the communities we serve. As a family business with strong moral core beliefs, we place great value on being a responsible corporate citizen with a lasting positive impact.<br/><br/>Some of our initiatives include:</p>",
+            "align_text": "left"
+          }
+        },
+        "question_q8bUUE": {
+          "type": "question",
+          "settings": {
+            "title": "Charity Contributions",
+            "text": "<p>Use this text to answer questions in as much detail as possible for your customers.</p>"
+          }
+        },
+        "question_Ucaibm": {
+          "type": "question",
+          "settings": {
+            "title": "Not-for-profit Sporting Clubs",
+            "text": "<p>Use this text to answer questions in as much detail as possible for your customers.</p>"
+          }
+        },
+        "question_3mL6jd": {
+          "type": "question",
+          "settings": {
+            "title": "Indigenous Consultant",
+            "text": "<p>Use this text to answer questions in as much detail as possible for your customers.</p>"
+          }
+        },
+        "question_t4rBbp": {
+          "type": "question",
+          "settings": {
+            "title": "Water Conservation",
+            "text": "<p>Use this text to answer questions in as much detail as possible for your customers.</p>"
+          }
+        },
+        "question_dGpywF": {
+          "type": "question",
+          "settings": {
+            "title": "Employee Wellness Programs",
+            "text": "<p>Use this text to answer questions in as much detail as possible for your customers.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "rich_text_DJ36rG",
+        "question_q8bUUE",
+        "question_Ucaibm",
+        "question_3mL6jd",
+        "question_t4rBbp",
+        "question_dGpywF"
+      ],
+      "disabled": true,
+      "custom_css": [
+        "{margin-top: -80px; background-color: #f9f9f9; padding: 60px 0;}"
+      ],
+      "settings": {
+        "title": "Other Initiatives"
+      }
+    },
+    "advanced_content_DGVH7j": {
+      "type": "advanced-content",
+      "blocks": {
+        "image_FU4gq9": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Australian-Government-Logo.jpg",
+            "link": "",
+            "width": "25%",
+            "alignment": "center"
+          }
+        },
+        "liquid_UMtGAa": {
+          "type": "liquid",
+          "settings": {
+            "code": "<h3>Modern Slavery Act</h3><p>The Australian government introduced the Modern Slavery Act to combat slavery within business supply chains. Companies with an annual turnover of $100 million or more are mandated to comply. As a supplier to such companies, Ausworkwear & Safety conducts annual audits of our supply chain and reports any risks of modern slavery, ensuring ethical and transparent practices.</p>",
+            "width": "50%",
+            "alignment": "center"
+          }
+        }
+      },
+      "block_order": [
+        "image_FU4gq9",
+        "liquid_UMtGAa"
+      ],
+      "custom_css": [
+        "{margin-left: 200px;}"
+      ],
+      "settings": {
+        "full_width": false,
+        "space_around": true,
+        "lazyload_images": true
+      }
+    },
+    "advanced_content_BRNTRC": {
+      "type": "advanced-content",
+      "blocks": {
+        "image_Qja7tC": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Ethical-Clothing-Australia.jpg",
+            "link": "",
+            "width": "25%",
+            "alignment": "center"
+          }
+        },
+        "liquid_WUYKkh": {
+          "type": "liquid",
+          "settings": {
+            "code": "<h3>Ethical Clothing Australia</h3><p>Ausworkwear & Safety is accredited by Ethical Clothing Australia, a non-profit organisation that audits Australian clothing suppliers to ensure fair and safe working conditions. Their rigorous audit process safeguards local workers throughout the entire supply chain, including subcontractors, ensuring they work safely, receive fair wages, and obtain all legal entitlements.</p>",
+            "width": "50%",
+            "alignment": "center"
+          }
+        }
+      },
+      "block_order": [
+        "image_Qja7tC",
+        "liquid_WUYKkh"
+      ],
+      "custom_css": [
+        "{margin-left: 200px;}"
+      ],
+      "settings": {
+        "full_width": false,
+        "space_around": true,
+        "lazyload_images": true
+      }
+    },
+    "advanced_content_jkwYjH": {
+      "type": "advanced-content",
+      "blocks": {
+        "image_4PKiFg": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Victorian-State-Government-Logo.jpg",
+            "link": "",
+            "width": "25%",
+            "alignment": "center"
+          }
+        },
+        "liquid_DUWNgJ": {
+          "type": "liquid",
+          "settings": {
+            "code": "<h3>Ethical Suppliers Register</h3><p>Ausworkwear & Safety is proudly registered with the Victorian Government Ethical Supplier Register. This register lists local manufacturers of clothing, workwear, and PPE that have undergone rigorous third-party audits of their supply chains. Being listed signifies that we meet the high standards required to provide uniforms for government departments, ensuring ethical and responsible business practices.</p>",
+            "width": "50%",
+            "alignment": "center"
+          }
+        }
+      },
+      "block_order": [
+        "image_4PKiFg",
+        "liquid_DUWNgJ"
+      ],
+      "custom_css": [
+        "{margin-left: 200px;}"
+      ],
+      "settings": {
+        "full_width": false,
+        "space_around": true,
+        "lazyload_images": true
+      }
+    },
+    "advanced_content_n9DrYB": {
+      "type": "advanced-content",
+      "blocks": {
+        "image_UwHUL7": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Australian-Packaging-Covenant-Organisation-Logo.jpg",
+            "link": "",
+            "width": "25%",
+            "alignment": "center"
+          }
+        },
+        "liquid_7B4w7h": {
+          "type": "liquid",
+          "settings": {
+            "code": "<h3>APCO Membership</h3><p>Ausworkwear & Safety is proud to be a member of the Australian Packaging Covenant Organisation (APCO), reinforcing our commitment to sustainable packaging and responsible business practices. Through our membership, we actively work towards reducing packaging waste, improving recyclability, and minimising our environmental footprint. By partnering with APCO, we ensure that our supply chain aligns with industry best practices, helping create a more sustainable future.</p>",
+            "width": "50%",
+            "alignment": "center"
+          }
+        }
+      },
+      "block_order": [
+        "image_UwHUL7",
+        "liquid_7B4w7h"
+      ],
+      "custom_css": [
+        "{margin-left: 200px;}"
+      ],
+      "settings": {
+        "full_width": false,
+        "space_around": true,
+        "lazyload_images": true
+      }
+    },
+    "advanced_content_RVEhAB": {
+      "type": "advanced-content",
+      "blocks": {
+        "image_MnLyD6": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/SA8000-Certification-Consultant-Accreditation-Logo.jpg",
+            "link": "",
+            "width": "25%",
+            "alignment": "center"
+          }
+        },
+        "liquid_fHhntg": {
+          "type": "liquid",
+          "settings": {
+            "code": "<h3>Social Accountability International</h3><p>Ausworkwear & Safety has implemented an offshore supplier code of practice to ensure that all international manufacturers we engage meet SA8000 standards for social responsibility and workplace practices. The SA8000 Standard is grounded in internationally recognised standards of decent work, such as the Universal Declaration of Human Rights, ILO conventions, and national laws. This standard employs a management-systems approach to social performance, emphasising continual improvement over checklist-style auditing.</p>",
+            "width": "50%",
+            "alignment": "center"
+          }
+        }
+      },
+      "block_order": [
+        "image_MnLyD6",
+        "liquid_fHhntg"
+      ],
+      "custom_css": [
+        "{margin-left: 200px;}"
+      ],
+      "settings": {
+        "full_width": false,
+        "space_around": true,
+        "lazyload_images": true
+      }
+    },
+    "advanced_content_YdrLFA": {
+      "type": "advanced-content",
+      "blocks": {
+        "image_bJhGKj": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Recycling-Programs.jpg",
+            "link": "",
+            "width": "25%",
+            "alignment": "center"
+          }
+        },
+        "liquid_EUDAeN": {
+          "type": "liquid",
+          "settings": {
+            "code": "<h3>Workwear Recycling Initiatives</h3><p>Ausworkwear & Safety is committed to sustainability and responsible environmental practices. Our recycling initiatives include a comprehensive <strong> boot, PPE and clothing recycling programs</strong>, ensuring that worn-out uniforms, footwear and equipment are recycled responsibly, reducing waste and environmental impact. By partnering with specialised recycling facilities, we transform used materials into new, usable products, contributing to a circular economy. Our dedication to sustainability underscores our commitment to providing high-quality, ethically sourced, and environmentally friendly workwear solutions.</p>",
+            "width": "50%",
+            "alignment": "center"
+          }
+        }
+      },
+      "block_order": [
+        "image_bJhGKj",
+        "liquid_EUDAeN"
+      ],
+      "custom_css": [
+        "{margin-left: 200px;}"
+      ],
+      "settings": {
+        "full_width": false,
+        "space_around": true,
+        "lazyload_images": true
+      }
+    },
+    "advanced_content_pCaC84": {
+      "type": "advanced-content",
+      "blocks": {
+        "image_gDTmQ9": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Environmental-Footprint.jpg",
+            "link": "",
+            "width": "25%",
+            "alignment": "center"
+          }
+        },
+        "liquid_L889er": {
+          "type": "liquid",
+          "settings": {
+            "code": "<h3>Environmental Footprint Reduction</h3><p>We dedicated to minimising our environmental impact. To achieve this, we have <strong>182kW of solar power capacity</strong> and <strong>22.1kW of battery storage</strong> across our 5 locations to reduce depndency on non-renewable sources. We also harvest <strong>80,000 litres of rainwater</strong> at our Morwell headquarters to reducer reliance on municipal water suplpies. By harnessing solar power and utilising rainwater, we are able to demonstrate our commitment to environmental stewardship and sustainable business practices, ensuring a greener future for generations to come.</p>",
+            "width": "50%",
+            "alignment": "center"
+          }
+        }
+      },
+      "block_order": [
+        "image_gDTmQ9",
+        "liquid_L889er"
+      ],
+      "custom_css": [
+        "{margin-left: 200px;}"
+      ],
+      "settings": {
+        "full_width": false,
+        "space_around": true,
+        "lazyload_images": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_QeEyd6",
+    "text_columns_xgqBEK",
+    "rich_text_Mk84Xr",
+    "text_columns_jJ3fFA",
+    "text_columns_8JCmDH",
+    "faq_aX3qpH",
+    "advanced_content_DGVH7j",
+    "advanced_content_BRNTRC",
+    "advanced_content_jkwYjH",
+    "advanced_content_n9DrYB",
+    "advanced_content_RVEhAB",
+    "advanced_content_YdrLFA",
+    "advanced_content_pCaC84"
+  ]
+}

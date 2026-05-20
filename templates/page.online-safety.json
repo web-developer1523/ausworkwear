@@ -1,0 +1,236 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "rich_text_HKna6k": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_hRBAR9": {
+          "type": "heading",
+          "settings": {
+            "title": "Online Safety & Scam Alerts"
+          }
+        }
+      },
+      "block_order": [
+        "heading_hRBAR9"
+      ],
+      "name": "t:sections.rich-text.presets.rich_text.name",
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    },
+    "rich_text_7TiMhh": {
+      "type": "rich-text",
+      "blocks": {
+        "text_KTT7jf": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>We are aware of online scams impersonating well-known retailers, including <strong>Ausworkwear & Safety</strong>, and we urge our customers to remain vigilant. These scams may involve emails, SMS messages, phone calls, social media posts, fake websites, fraudulent competitions or surveys, and other unsolicited contact using the Ausworkwear & Safety name or logo without our permission.<br/><br/>These scam offers often aim to:</p><ul><li>Collect your personal or financial details</li><li>Request payment for fake goods, services, or prizes</li><li>Redirect you to fraudulent websites that may look legitimate</li></ul><p><strong>Ausworkwear & Safety will never ask for your personal or banking information via unsolicited communication.</strong><br/><br/>If you receive suspicious contact or see an offer that seems too good to be true, please do not engage. All legitimate promotions or competitions will be listed on our official <a href=\"/pages/competitions\" title=\"Competitions\">competitions</a> page.<br/><br/>If you're ever unsure, contact our <a href=\"/pages/contact-us\" title=\"Contact Us\">Customer Service Team</a> directly to confirm the legitimacy of an offer or communication.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_KTT7jf"
+      ],
+      "name": "t:sections.rich-text.presets.rich_text.name",
+      "settings": {
+        "align_text": "left",
+        "narrow_column": true,
+        "divider": false
+      }
+    },
+    "rich_text_RLfnKb": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_MJG3pg": {
+          "type": "heading",
+          "settings": {
+            "title": "Our Social Media Accounts"
+          }
+        }
+      },
+      "block_order": [
+        "heading_MJG3pg"
+      ],
+      "name": "t:sections.rich-text.presets.rich_text.name",
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    },
+    "rich_text_FxkKKU": {
+      "type": "rich-text",
+      "blocks": {
+        "text_xcmfrz": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p><strong>Facebook</strong><br/><a href=\"https://facebook.com/ausworkwear\" target=\"_blank\" title=\"https://facebook.com/ausworkwear\">https://facebook.com/ausworkwear</a><br/><br/><strong>Instagram</strong><br/><a href=\"https://instagram.com/ausworkwear\" target=\"_blank\" title=\"https://instagram.com/ausworkwear\">https://instagram.com/ausworkwear</a><br/><br/><strong>LinkedIn</strong><br/><a href=\"https://www.linkedin.com/company/ausworkwear-&-safety\" target=\"_blank\" title=\"https://www.linkedin.com/company/ausworkwear-&-safety\">https://www.linkedin.com/company/ausworkwear-&-safety</a></p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_xcmfrz"
+      ],
+      "name": "t:sections.rich-text.presets.rich_text.name",
+      "settings": {
+        "align_text": "left",
+        "narrow_column": true,
+        "divider": false
+      }
+    },
+    "rich_text_qyV9dJ": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_7PweAB": {
+          "type": "heading",
+          "settings": {
+            "title": "Our Website URL"
+          }
+        }
+      },
+      "block_order": [
+        "heading_7PweAB"
+      ],
+      "name": "t:sections.rich-text.presets.rich_text.name",
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    },
+    "rich_text_KDiWFG": {
+      "type": "rich-text",
+      "blocks": {
+        "text_TP7Trc": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>Ausworkwear & Safety has only one official website: <a href=\"https://www.ausworkwear.com.au\" title=\"https://www.ausworkwear.com.au\">https://www.ausworkwear.com.au</a></p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_TP7Trc"
+      ],
+      "name": "t:sections.rich-text.presets.rich_text.name",
+      "settings": {
+        "align_text": "left",
+        "narrow_column": true,
+        "divider": false
+      }
+    },
+    "rich_text_A8eNcR": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_CjMteX": {
+          "type": "heading",
+          "settings": {
+            "title": "Privacy"
+          }
+        }
+      },
+      "block_order": [
+        "heading_CjMteX"
+      ],
+      "name": "t:sections.rich-text.presets.rich_text.name",
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    },
+    "rich_text_dbGnD3": {
+      "type": "rich-text",
+      "blocks": {
+        "text_WnVUY8": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>Ausworkwear & Safety takes the security of our customers’ and team members’ personal information very seriously and you can find out more about how we collect and manage your personal information by reading our <a href=\"/policies/privacy-policy\" title=\"Privacy Policy\">privacy policy</a>.<br/><br/></p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_WnVUY8"
+      ],
+      "name": "t:sections.rich-text.presets.rich_text.name",
+      "settings": {
+        "align_text": "left",
+        "narrow_column": true,
+        "divider": false
+      }
+    },
+    "rich_text_wWLirx": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_adVN3J": {
+          "type": "heading",
+          "settings": {
+            "title": "Report A Scam"
+          }
+        }
+      },
+      "block_order": [
+        "heading_adVN3J"
+      ],
+      "name": "t:sections.rich-text.presets.rich_text.name",
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    },
+    "rich_text_RF9FnL": {
+      "type": "rich-text",
+      "blocks": {
+        "text_bG99pt": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>For Australian customers, the Australian Government has Scamwatch, where you can report these issues to the National Anti-Scam Centre. Scamwatch also provides guidance on how you can stay protected. The webpage also includes links to information about how to stay safe online and avoid being exposed to online scams. If you are unsure of a communication or social media page's authenticity or wish to report a scam passing off as Ausworkwear & Safety, please <a href=\"/pages/contact-us\" title=\"Contact Us\">contact us</a>.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_bG99pt"
+      ],
+      "name": "t:sections.rich-text.presets.rich_text.name",
+      "settings": {
+        "align_text": "left",
+        "narrow_column": true,
+        "divider": false
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_HKna6k",
+    "rich_text_7TiMhh",
+    "rich_text_RLfnKb",
+    "rich_text_FxkKKU",
+    "rich_text_qyV9dJ",
+    "rich_text_KDiWFG",
+    "rich_text_A8eNcR",
+    "rich_text_dbGnD3",
+    "rich_text_wWLirx",
+    "rich_text_RF9FnL"
+  ]
+}

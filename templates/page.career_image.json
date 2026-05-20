@@ -1,0 +1,197 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "image_kFdLwd": {
+      "type": "image",
+      "custom_css": [],
+      "name": "image",
+      "settings": {
+        "image": "shopify://shop_images/Screenshot_2025-10-06_at_12.40.20_pm.png"
+      }
+    },
+    "rich_text_eVJhVh": {
+      "type": "rich-text",
+      "blocks": {
+        "text_gMx3Ht": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": false,
+            "text": "<p>For over 40 years, Career Image has been a trusted name in professional and corporate uniforms across Australia. As a sub-brand of Ausworkwear & Safety, Career Image combines decades of tailoring expertise with modern design and performance fabrics to deliver apparel that looks sharp, feels comfortable, and performs all day.</p><p>From front-of-house teams and customer service staff to management and executives, Career Image provides coordinated uniform solutions that elevate brand presentation and employee confidence. Our collection spans business shirts, suiting, chinos, skirts, and outerwear — all designed for comfort, durability, and effortless style.</p><p>Built on the same values that have made Ausworkwear & Safety a leader in workwear and PPE, Career Image stands for quality, consistency, and confidence in every stitch. Whether outfitting a small team or a nationwide workforce, we help businesses look as professional as they perform.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_gMx3Ht"
+      ],
+      "name": "t:sections.rich-text.presets.rich_text.name",
+      "settings": {
+        "align_text": "center",
+        "narrow_column": false,
+        "divider": false
+      }
+    },
+    "featured_collection_yBYKPC": {
+      "type": "featured-collection",
+      "name": "t:sections.featured-collection.presets.featured_collection.name",
+      "settings": {
+        "title": "Featured collection",
+        "home_featured_products": "biz-collection",
+        "per_row": 4,
+        "rows": 1,
+        "mobile_scrollable": true,
+        "view_all": true,
+        "divider": false
+      }
+    },
+    "logo_list_zYFmd3": {
+      "type": "logo-list",
+      "blocks": {
+        "logo_image_dw4KzG": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/NNT.jpg",
+            "link": "shopify://collections/nnt"
+          }
+        },
+        "logo_image_bKb7nc": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/City-Collection.jpg",
+            "link": "shopify://collections/city-collection"
+          }
+        },
+        "logo_image_eMKAdG": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/Biz-Corporates.jpg",
+            "link": "shopify://collections/biz-corporate"
+          }
+        }
+      },
+      "block_order": [
+        "logo_image_dw4KzG",
+        "logo_image_bKb7nc",
+        "logo_image_eMKAdG"
+      ],
+      "name": "t:sections.logo-list.presets.logo_list.name",
+      "settings": {
+        "title": "Career Image Brands",
+        "logo_opacity": 100,
+        "divider": false
+      }
+    },
+    "promo_grid_QyGncB": {
+      "type": "promo-grid",
+      "blocks": {
+        "advanced_wn4C4x": {
+          "type": "advanced",
+          "settings": {
+            "subheading": "",
+            "heading": "",
+            "textarea": "",
+            "cta_text1": "Corporates",
+            "cta_link1": "",
+            "cta_text2": "",
+            "cta_link2": "",
+            "image": "shopify://shop_images/Add_a_heading.png",
+            "video_url": "",
+            "width": "50",
+            "height": 500,
+            "text_size": 100,
+            "text_align": "vertical-center horizontal-center",
+            "color_accent": "rgba(0,0,0,0)",
+            "boxed": false,
+            "framed": false
+          }
+        },
+        "advanced_Vaj8ML": {
+          "type": "advanced",
+          "settings": {
+            "subheading": "",
+            "heading": "",
+            "textarea": "",
+            "cta_text1": "Business Casuals",
+            "cta_link1": "",
+            "cta_text2": "",
+            "cta_link2": "",
+            "image": "shopify://shop_images/Add_a_heading_1.png",
+            "video_url": "",
+            "width": "50",
+            "height": 500,
+            "text_size": 100,
+            "text_align": "vertical-center horizontal-center",
+            "color_accent": "rgba(0,0,0,0)",
+            "boxed": false,
+            "framed": false
+          }
+        },
+        "advanced_JQWpmf": {
+          "type": "advanced",
+          "settings": {
+            "subheading": "",
+            "heading": "",
+            "textarea": "",
+            "cta_text1": "Scrubs",
+            "cta_link1": "",
+            "cta_text2": "",
+            "cta_link2": "",
+            "image": "shopify://shop_images/Add_a_heading_2.png",
+            "video_url": "",
+            "width": "50",
+            "height": 500,
+            "text_size": 120,
+            "text_align": "vertical-center horizontal-center",
+            "color_accent": "rgba(0,0,0,0)",
+            "boxed": false,
+            "framed": false
+          }
+        }
+      },
+      "block_order": [
+        "advanced_wn4C4x",
+        "advanced_Vaj8ML",
+        "advanced_JQWpmf"
+      ],
+      "name": "t:sections.promo-grid.presets.promotional_grid.name",
+      "settings": {
+        "full_width": false,
+        "gutter_size": 20,
+        "space_above": true,
+        "space_below": true,
+        "lazyload_images": true
+      }
+    },
+    "contact_form_YLn3t9": {
+      "type": "contact-form",
+      "name": "t:sections.contact-form.presets.contact_form.name",
+      "settings": {
+        "title": "Contact us for your corporate uniform requirements",
+        "text": "",
+        "show_phone": false,
+        "narrow_column": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_kFdLwd",
+    "rich_text_eVJhVh",
+    "featured_collection_yBYKPC",
+    "logo_list_zYFmd3",
+    "promo_grid_QyGncB",
+    "contact_form_YLn3t9"
+  ]
+}
